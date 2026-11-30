@@ -46,3 +46,13 @@ https://government\.se/information-material/2026/02/swedens-ai-strategy/
 # strategy page loads and reads normally in a browser (verified by hand,
 # 30 November 2026). Only this page is excluded — other MDIA links pass.
 https://mdia\.gov\.mt/national-strategies/malta-ai-strategy-and-vision/2019-strategy-and-vision/
+# eli.gov.pl (Dziennik Ustaw) returned 500 Internal Server Error to the
+# automated checker on 30 November 2026, and the 500 reproduces from a
+# plain curl, so it is the server, not the checker. The PL-P-02 PDF was
+# verified live by hand in round 4 (full act text, Dz.U. 2026 poz. 1003)
+# and stays as the source. The ISAP alternative (isap.sejm.gov.pl) was
+# checked and is not usable for automated checks — it answers after
+# about 40 seconds and serves a human-verification challenge. Re-check
+# if the Dziennik Ustaw server recovers; do not re-source to a
+# third-party mirror.
+https://eli\.gov\.pl/eli/DU/2026/1003/ogl/pol/pdf
