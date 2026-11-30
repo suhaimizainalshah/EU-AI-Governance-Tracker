@@ -28,3 +28,11 @@ https://www\.recht\.bund\.de/eli/bund/bgbl-1/2026/223
 # Silicon Republic) was found covering the story — the original is a
 # Politico interview — so the dataconomy link stays as the source.
 https://dataconomy\.com/
+# www.research.gov.ro (Romanian Ministry of Research) times out for
+# automated checkers (lychee, 5 retries at 30s); the RO-P-01 decision-text
+# PDF was verified by hand on 30 November 2026 as the full text of
+# Government Decision 832/2024 (Chapters I-III, PM Ciolacu). This is the
+# third Romanian host to fail the checker, after sgg.gov.ro (timeout) and
+# legislatie.just.ro (HTTP/2 protocol error). Re-check if the site gets
+# faster; do not re-source to a third-party mirror.
+https://www\.research\.gov\.ro/wp-content/uploads/2024/03/HG-SN-IA-2024-2027\.pdf
