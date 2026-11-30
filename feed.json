@@ -81,6 +81,13 @@
    "title": "Link-check fixes on PR #12: SI-P-01 re-sourced to the pisrs.si official text (ZAKO9225) after the Official Gazette site's SSL certificate…",
    "content_text": "Link-check fixes on PR #12: SI-P-01 re-sourced to the pisrs.si official text (ZAKO9225) after the Official Gazette site's SSL certificate expired; RO-P-01 re-sourced to the Government Decision 832/2024 annexes on legislatie.just.ro (confidence now high) after the SGG substantiation-note PDF timed out; the LT-P-01 ministry PDF and the DE-P-02 Federal Law Gazette page are verified live but block or time out for automated checkers, so both are excluded in .lycheeignore with comments. No counts changed.",
    "date_published": "2026-11-30T12:00:00+00:00"
+  },
+  {
+   "id": "https://suhaimizainalshah.github.io/EU-AI-Governance-Tracker/index.html#tab=updates-2026-11-30-RO-P-01;IE-R-04",
+   "url": "https://aibenar.dev/EU-AI-Governance-Tracker/index.html#tab=updates",
+   "title": "Link-check fixes, second round (PR #12): RO-P-01 re-sourced again — the legislatie.just.ro annexes failed lychee with an HTTP/2 protocol …",
+   "content_text": "Link-check fixes, second round (PR #12): RO-P-01 re-sourced again — the legislatie.just.ro annexes failed lychee with an HTTP/2 protocol error, so the source is now the Government Decision 832/2024 text on the Ministry of Research site (research.gov.ro), verified by hand. IE-R-04's dataconomy.com source returns 403 to automated checkers (no mainstream outlet — RTE, Irish Times, The Journal, Silicon Republic — was found covering the story; the original is a Politico interview); the URL is excluded in .lycheeignore with a comment, the article having been verified by hand. No counts changed.",
+   "date_published": "2026-11-30T12:00:00+00:00"
   }
  ]
 }

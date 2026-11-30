@@ -22,3 +22,9 @@ https://eimin\.lrv\.lt/uploads/eimin/documents/files/DI_strategija_ENG\(1\)\.pdf
 # and reads normally in a browser (verified by hand, 30 November 2026).
 # Re-check if the site gets faster; do not re-source to a third-party mirror.
 https://www\.recht\.bund\.de/eli/bund/bgbl-1/2026/223
+# dataconomy.com returns 403 Forbidden to automated checkers; the IE-R-04
+# article loads and reads normally in a browser (verified by hand,
+# 30 November 2026). No mainstream outlet (RTE, Irish Times, The Journal,
+# Silicon Republic) was found covering the story — the original is a
+# Politico interview — so the dataconomy link stays as the source.
+https://dataconomy\.com/

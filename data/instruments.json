@@ -890,14 +890,14 @@
   "names_risk": "no",
   "issuer": "Government of Romania (Ministry of Research, Innovation and Digitalisation; Authority for the Digitalisation of Romania)",
   "summary": "The strategy promotes trustworthy AI adoption across the economy and society, built around six objectives spanning skills, infrastructure and reusable data, research, technology transfer, societal uptake and governance. An inter-ministerial commission coordinates implementation, with an action plan assigning measures across ministries.",
-  "source_title": "Hotararea Guvernului nr. 832/2024 — annexes (National AI Strategy 2024-2027), Portal Legislativ (legislatie.just.ro)",
-  "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/286251",
+  "source_title": "Hotararea Guvernului nr. 832/2024 (Government Decision approving the National AI Strategy 2024-2027), research.gov.ro (Ministry of Research)",
+  "source_url": "https://www.research.gov.ro/wp-content/uploads/2024/03/HG-SN-IA-2024-2027.pdf",
   "more_sources": "https://www.ancom.ro/en/about-us/media-en/press-releases/artificial-intelligence-act-in-romania-current-state-of-the-implementation-framework/",
   "confidence": "high",
   "verified_on": "2026-11-30",
   "next_milestone": "National AI Act implementing law still being drafted (per ANCOM 24 July 2026)",
   "next_check": "2027-03-31",
-  "notes": "Approved by Government Decision No. 832/2024 (Monitorul Oficial nr. 730 bis, 25 July 2024); source re-sourced 30 Nov 2026 to the decision's annexes on the official legislation portal (legislatie.just.ro) after the SGG substantiation-note PDF timed out for automated checks. No standalone domestic AI law is in force; competent authorities were designated by government memorandum of 12 Mar 2026 only."
+  "notes": "Approved by Government Decision No. 832/2024 (Monitorul Oficial nr. 730 bis, 25 July 2024). Source re-sourced twice on 30 Nov 2026: the SGG substantiation-note PDF timed out for automated checks, then the legislatie.just.ro annexes failed lychee with an HTTP/2 protocol error; the source is now the decision text on the Ministry of Research site (research.gov.ro), verified by hand. No standalone domestic AI law is in force; competent authorities were designated by government memorandum of 12 Mar 2026 only."
  },
  {
   "id": "SI-P-01",
