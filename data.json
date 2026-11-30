@@ -2665,14 +2665,14 @@
    "names_risk": "no",
    "issuer": "Government of Romania (Ministry of Research, Innovation and Digitalisation; Authority for the Digitalisation of Romania)",
    "summary": "The strategy promotes trustworthy AI adoption across the economy and society, built around six objectives spanning skills, infrastructure and reusable data, research, technology transfer, societal uptake and governance. An inter-ministerial commission coordinates implementation, with an action plan assigning measures across ministries.",
-   "source_title": "Note of substantiation for the Government Decision approving the National AI Strategy 2024-2027",
-   "source_url": "https://sgg.gov.ro/1/wp-content/uploads/2024/07/NF-39.pdf",
+   "source_title": "Hotararea Guvernului nr. 832/2024 — annexes (National AI Strategy 2024-2027), Portal Legislativ (legislatie.just.ro)",
+   "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/286251",
    "more_sources": "https://www.ancom.ro/en/about-us/media-en/press-releases/artificial-intelligence-act-in-romania-current-state-of-the-implementation-framework/",
-   "confidence": "medium",
+   "confidence": "high",
    "verified_on": "2026-11-30",
    "next_milestone": "National AI Act implementing law still being drafted (per ANCOM 24 July 2026)",
    "next_check": "2027-03-31",
-   "notes": "Approved by Government Decision No. 832/2024; source is the official substantiation note from the General Secretariat of the Government, not the decision text itself, hence medium confidence. No standalone domestic AI law is in force; competent authorities were designated by government memorandum of 12 Mar 2026 only."
+   "notes": "Approved by Government Decision No. 832/2024 (Monitorul Oficial nr. 730 bis, 25 July 2024); source re-sourced 30 Nov 2026 to the decision's annexes on the official legislation portal (legislatie.just.ro) after the SGG substantiation-note PDF timed out for automated checks. No standalone domestic AI law is in force; competent authorities were designated by government memorandum of 12 Mar 2026 only."
   },
   {
    "id": "SI-P-01",
@@ -2690,14 +2690,14 @@
    "names_risk": "no",
    "issuer": "National Assembly of the Republic of Slovenia",
    "summary": "The act names the competent authorities for supervising the EU AI Act in Slovenia, with five market surveillance authorities and AKOS as the single point of contact. It also sets out offences and fines, creates a national AI ethics council and provides for regulatory sandboxes.",
-   "source_title": "Act on the Implementation of Regulation (EU) on harmonised rules on artificial intelligence (ZIUDHPUI), Official Gazette RS No. 85/2025 item 3035",
-   "source_url": "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2025-01-3035",
+   "source_title": "Act on the Implementation of Regulation (EU) 2024/1689 (ZIUDHPUI), pisrs.si official text (ZAKO9225), Official Gazette RS No. 85/2025 item 3035",
+   "source_url": "https://pisrs.si/api/datoteke/integracije/393613844",
    "more_sources": "https://www.gov.si/assets/ministrstva/MNZJU/MDP/Dokumenti/Umetna-inteligenca/NsUI2030_ang.pdf",
    "confidence": "high",
    "verified_on": "2026-11-30",
    "next_milestone": "Action plan for the National AI Strategy until 2030 due by 5 Dec 2026",
    "next_check": "2027-03-31",
-   "notes": "Published in the Official Gazette 6 Nov 2025 and verified against the full gazette text. National AI Strategy until 2030 (NsUI 2030) adopted 5 Mar 2026; the implementing law is the stronger row and is used here."
+   "notes": "Published in the Official Gazette 6 Nov 2025 (RS No. 85/2025 item 3035). Source re-sourced 30 Nov 2026 to the pisrs.si official text after the Gazette site's SSL certificate expired; verified against the full act text. National AI Strategy until 2030 (NsUI 2030) adopted 5 Mar 2026; the implementing law is the stronger row and is used here."
   },
   {
    "id": "MT-P-01",
@@ -3153,6 +3153,11 @@
    "date": "2026-11-30",
    "change": "Update 2026-11-30 (manual run ahead of the scheduled 2 Dec update): 6 new incidents (EU-I-02 AI-generated cyber campaign against the Commission, with the EU Academy leak; FR-I-02 mushroom poisonings; ES-I-01 Galicia synthetic image; ES-I-02 PP AI campaign video; DE-I-01 Quantum Systems drone grounding; IT-I-02 Naples fake bank transfer), 13 new responses (EU-R-03–EU-R-08 incl. OpenAI/Anthropic RFI replies, Scientific Panel meeting, EDPB 2027 enforcement topic and the CERT-EU ARTEX warning; FR-R-02 CNIL Fnac Darty €7m; FR-R-03 ANSES warning; IE-R-04 DPC Grok Bot suspension; NL-R-04 AP camera-glasses advice; SE-R-02 IMY Arbetsförmedlingen supervision; ES-R-01 JEC ruling; ES-R-02 AEPD recruitment warning), 19 new instruments (MT-P-01 Malta strategy; PT-P-02 Portugal ANIA; SE-P-01/SE-P-02 Sweden 2018 and 2026 strategies; GR-P-01 Greece Law 5321/2026; IE-P-02 Irish AI Act 2026; FI-P-02 Finnish Supervision Act; PL-P-02 Polish AI Systems Act; DK-P-02 Bill L 99; EU-P-11 FRIA draft template; EU-P-12 ENISA/CERT-EU code-review advisory; plus BE-P-01, BG-P-01, CY-P-01, HU-P-01, LV-P-01, LT-P-01, RO-P-01 strategies and SI-P-01 Slovenian AI Act implementation law), DE-P-02 re-sourced to the Federal Law Gazette, PT-P-01 marked superseded, and all 19 EU AI Factories now listed on the Compute tab (6 added: IT4LIA, AI2F, SLAIF, Gaia, RO AI Factory, 1HealthAI). Counts now 13 incidents, 29 responses, 48 instruments; 25 member states covered, only Croatia and Slovakia still without a verified row. Backlog: 4 of 6 items cleared (Malta, Portugal ANIA, DE-P-02 source, Sweden); Finland strategy URL still 403.",
    "rows": "EU-I-02;FR-I-02;ES-I-01;ES-I-02;DE-I-01;IT-I-02;EU-R-03;EU-R-04;EU-R-05;EU-R-06;EU-R-07;EU-R-08;FR-R-02;FR-R-03;IE-R-04;NL-R-04;SE-R-02;ES-R-01;ES-R-02;MT-P-01;PT-P-02;SE-P-01;SE-P-02;GR-P-01;IE-P-02;FI-P-02;PL-P-02;DK-P-02;EU-P-11;EU-P-12;BE-P-01;BG-P-01;CY-P-01;HU-P-01;LV-P-01;LT-P-01;RO-P-01;SI-P-01;DE-P-02;PT-P-01;AIF-IT-01;AIF-FR-01;AIF-SI-01;AIF-PL-02;AIF-RO-01;AIF-ES-02"
+  },
+  {
+   "date": "2026-11-30",
+   "change": "Link-check fixes on PR #12: SI-P-01 re-sourced to the pisrs.si official text (ZAKO9225) after the Official Gazette site's SSL certificate expired; RO-P-01 re-sourced to the Government Decision 832/2024 annexes on legislatie.just.ro (confidence now high) after the SGG substantiation-note PDF timed out; the LT-P-01 ministry PDF and the DE-P-02 Federal Law Gazette page are verified live but block or time out for automated checkers, so both are excluded in .lycheeignore with comments. No counts changed.",
+   "rows": "SI-P-01;RO-P-01;LT-P-01;DE-P-02"
   }
  ],
  "events": [

@@ -890,14 +890,14 @@
   "names_risk": "no",
   "issuer": "Government of Romania (Ministry of Research, Innovation and Digitalisation; Authority for the Digitalisation of Romania)",
   "summary": "The strategy promotes trustworthy AI adoption across the economy and society, built around six objectives spanning skills, infrastructure and reusable data, research, technology transfer, societal uptake and governance. An inter-ministerial commission coordinates implementation, with an action plan assigning measures across ministries.",
-  "source_title": "Note of substantiation for the Government Decision approving the National AI Strategy 2024-2027",
-  "source_url": "https://sgg.gov.ro/1/wp-content/uploads/2024/07/NF-39.pdf",
+  "source_title": "Hotararea Guvernului nr. 832/2024 — annexes (National AI Strategy 2024-2027), Portal Legislativ (legislatie.just.ro)",
+  "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/286251",
   "more_sources": "https://www.ancom.ro/en/about-us/media-en/press-releases/artificial-intelligence-act-in-romania-current-state-of-the-implementation-framework/",
-  "confidence": "medium",
+  "confidence": "high",
   "verified_on": "2026-11-30",
   "next_milestone": "National AI Act implementing law still being drafted (per ANCOM 24 July 2026)",
   "next_check": "2027-03-31",
-  "notes": "Approved by Government Decision No. 832/2024; source is the official substantiation note from the General Secretariat of the Government, not the decision text itself, hence medium confidence. No standalone domestic AI law is in force; competent authorities were designated by government memorandum of 12 Mar 2026 only."
+  "notes": "Approved by Government Decision No. 832/2024 (Monitorul Oficial nr. 730 bis, 25 July 2024); source re-sourced 30 Nov 2026 to the decision's annexes on the official legislation portal (legislatie.just.ro) after the SGG substantiation-note PDF timed out for automated checks. No standalone domestic AI law is in force; competent authorities were designated by government memorandum of 12 Mar 2026 only."
  },
  {
   "id": "SI-P-01",
@@ -915,14 +915,14 @@
   "names_risk": "no",
   "issuer": "National Assembly of the Republic of Slovenia",
   "summary": "The act names the competent authorities for supervising the EU AI Act in Slovenia, with five market surveillance authorities and AKOS as the single point of contact. It also sets out offences and fines, creates a national AI ethics council and provides for regulatory sandboxes.",
-  "source_title": "Act on the Implementation of Regulation (EU) on harmonised rules on artificial intelligence (ZIUDHPUI), Official Gazette RS No. 85/2025 item 3035",
-  "source_url": "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2025-01-3035",
+  "source_title": "Act on the Implementation of Regulation (EU) 2024/1689 (ZIUDHPUI), pisrs.si official text (ZAKO9225), Official Gazette RS No. 85/2025 item 3035",
+  "source_url": "https://pisrs.si/api/datoteke/integracije/393613844",
   "more_sources": "https://www.gov.si/assets/ministrstva/MNZJU/MDP/Dokumenti/Umetna-inteligenca/NsUI2030_ang.pdf",
   "confidence": "high",
   "verified_on": "2026-11-30",
   "next_milestone": "Action plan for the National AI Strategy until 2030 due by 5 Dec 2026",
   "next_check": "2027-03-31",
-  "notes": "Published in the Official Gazette 6 Nov 2025 and verified against the full gazette text. National AI Strategy until 2030 (NsUI 2030) adopted 5 Mar 2026; the implementing law is the stronger row and is used here."
+  "notes": "Published in the Official Gazette 6 Nov 2025 (RS No. 85/2025 item 3035). Source re-sourced 30 Nov 2026 to the pisrs.si official text after the Gazette site's SSL certificate expired; verified against the full act text. National AI Strategy until 2030 (NsUI 2030) adopted 5 Mar 2026; the implementing law is the stronger row and is used here."
  },
  {
   "id": "MT-P-01",
