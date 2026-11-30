@@ -64,3 +64,11 @@ https://eli\.gov\.pl/eli/DU/2026/1003/ogl/pol/pdf
 # this repo, as the ASEAN tracker already does. Re-check if GitHub
 # stops returning 503 to automated requests.
 ^https://github\.com/suhaimizainalshah/
+
+# interoperable-europe.ec.europa.eu returns 429 Too Many Requests to the
+# automated checker (lychee, 5 retries at 10s, 30 November 2026, run
+# 46377905251); the Burokratt case-study page loads normally in a browser
+# and returns 200 to curl (verified by hand, 30 November 2026). Only this
+# page is excluded. Re-check if the host stops rate-limiting automated
+# requests; do not re-source to a third-party mirror.
+https://interoperable-europe\.ec\.europa\.eu/collection/open-source-observatory-osor/document/digital-public-services-based-open-source-case-study-burokratt
