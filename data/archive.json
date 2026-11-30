@@ -1,14 +1,49 @@
 {
  "about": "Archived copies of this tracker's sources, in the Internet Archive's Wayback Machine. Updated by scripts/archive_sources.py.",
- "updated": "2026-11-26",
- "sources": 74,
- "archived": 60,
+ "updated": "2026-11-30",
+ "sources": 139,
+ "archived": 119,
  "links": {
+  "http://digital.gov.pt/pt/documentos/resolucao-do-conselho-de-ministros-2-2026": {
+   "checked": "2026-11-30",
+   "attempts": 1,
+   "error": "The target server returned a service unavailable error for http://digital.gov.pt/pt/documentos/resolucao-do-conselho-de-ministros-2-2026. (HTTP status=503)"
+  },
   "http://www.imy.se/en/about-us/arkiv/nyhetsarkiv/police-unlawfully-used-facial-recognition-app/": {
    "snapshot": "https://web.archive.org/web/20261031094627/http://www.imy.se/en/about-us/arkiv/nyhetsarkiv/police-unlawfully-used-facial-recognition-app/",
    "timestamp": "20261031094627",
    "checked": "2026-11-26",
    "how": "already in the archive"
+  },
+  "https://ai-hungary.com/files/e8/dd/e8dd79bd380a40c9890dd2fb01dd771b.pdf": {
+   "snapshot": "https://web.archive.org/web/20251218134314/https://ai-hungary.com/files/e8/dd/e8dd79bd380a40c9890dd2fb01dd771b.pdf",
+   "timestamp": "20251218134314",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
+  "https://akadalymentes.2015-2019.kormany.hu/en/ministry-for-innovation-and-technology/news/hungary-would-like-to-benefit-from-the-opportunities-afforded-by-artificial-intelligence": {
+   "snapshot": "https://web.archive.org/web/20260120051817/https://akadalymentes.2015-2019.kormany.hu/en/ministry-for-innovation-and-technology/news/hungary-would-like-to-benefit-from-the-opportunities-afforded-by-artificial-intelligence",
+   "timestamp": "20260120051817",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
+  "https://audiovisual.ec.europa.eu/en/media/video/I-298222": {
+   "snapshot": "https://web.archive.org/web/20261128150809/https://audiovisual.ec.europa.eu/en/media/video/I-298222",
+   "timestamp": "20261128150809",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
+  "https://audiovisual.ec.europa.eu/en/media/video/I-298395": {
+   "snapshot": "https://web.archive.org/web/20261124174018/https://audiovisual.ec.europa.eu/en/media/video/I-298395",
+   "timestamp": "20261124174018",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
+  "https://audiovisual.ec.europa.eu/en/media/video/I-298550": {
+   "snapshot": "https://web.archive.org/web/20261130060205/https://audiovisual.ec.europa.eu/en/media/video/I-298550",
+   "timestamp": "20261130060205",
+   "checked": "2026-11-30",
+   "how": "saved by this tracker"
   },
   "https://autoriteitpersoonsgegevens.nl/documenten/boete-belastingdienst-kinderopvangtoeslag": {
    "snapshot": "https://web.archive.org/web/20261029215803/https://autoriteitpersoonsgegevens.nl/documenten/boete-belastingdienst-kinderopvangtoeslag",
@@ -28,22 +63,58 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://bo.digital.gov.pt/api/assets/etic/6c8282d1-dd2d-438a-a60c-b8582c4858bb/": {
+   "snapshot": "https://web.archive.org/web/20261121222805/https://bo.digital.gov.pt/api/assets/etic/6c8282d1-dd2d-438a-a60c-b8582c4858bb/",
+   "timestamp": "20261121222805",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
+  "https://bosa.belgium.be/en/themes/digital-administration/digital-strategy-and-policy/national-convergence-plan-development": {
+   "snapshot": "https://web.archive.org/web/20260722163228/https://bosa.belgium.be/en/themes/digital-administration/digital-strategy-and-policy/national-convergence-plan-development",
+   "timestamp": "20260722163228",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
   "https://commission.europa.eu/topics/competitiveness/competitiveness-coordination-tool-projects/ai-gigafactories_en": {
    "snapshot": "https://web.archive.org/web/20261104133329/https://commission.europa.eu/topics/competitiveness/competitiveness-coordination-tool-projects/ai-gigafactories_en",
    "timestamp": "20261104133329",
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://cyelcor.com/news/cyprus-national-ai-strategy-2032-approved-businesses/": {
+   "snapshot": "https://web.archive.org/web/20261130055145/https://cyelcor.com/news/cyprus-national-ai-strategy-2032-approved-businesses/",
+   "timestamp": "20261130055145",
+   "checked": "2026-11-30",
+   "how": "saved by this tracker"
+  },
   "https://data.consilium.europa.eu/doc/document/ST-13444-2026-INIT/en/pdf": {
    "checked": "2026-11-26",
    "attempts": 1,
    "error": "Save Page Now did not confirm a copy (HTTP 401)"
+  },
+  "https://dataconomy.com/2026/11/17/irish-regulator-halts-xs-ai-training-with-agent-collected/": {
+   "snapshot": "https://web.archive.org/web/20261118113317/https://dataconomy.com/2026/11/17/irish-regulator-halts-xs-ai-training-with-agent-collected/",
+   "timestamp": "20261118113317",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
+  "https://datagovernancesignal.com/news/imy-opens-inquiry-into-swedish-public-employment-service-s-ai-tool-for/": {
+   "snapshot": "https://web.archive.org/web/20261130060507/https://datagovernancesignal.com/news/imy-opens-inquiry-into-swedish-public-employment-service-s-ai-tool-for/",
+   "timestamp": "20261130060507",
+   "checked": "2026-11-30",
+   "how": "saved by this tracker"
   },
   "https://dataprotection.ie/en/news-media/latest-news/data-protection-commission-announces-commencement-inquiry-x-internet-unlimited-company-xiuc": {
    "snapshot": "https://web.archive.org/web/20261110081244/https://dataprotection.ie/en/news-media/latest-news/data-protection-commission-announces-commencement-inquiry-x-internet-unlimited-company-xiuc",
    "timestamp": "20261110081244",
    "checked": "2026-11-26",
    "how": "already in the archive"
+  },
+  "https://dealroom.co/news/172584-a-hacked-software-update-grounded-quantum-systems-drones-in-the-german-m/": {
+   "snapshot": "https://web.archive.org/web/20261130054603/https://dealroom.co/news/172584-a-hacked-software-update-grounded-quantum-systems-drones-in-the-german-m/",
+   "timestamp": "20261130054603",
+   "checked": "2026-11-30",
+   "how": "saved by this tracker"
   },
   "https://digital-skills-jobs.europa.eu/sites/default/files/2023-10/Artificial%20Intelligence%20Mission%20Austria%202030_AIM_AT_2030.pdf": {
    "snapshot": "https://web.archive.org/web/20260705005410/https://digital-skills-jobs.europa.eu/sites/default/files/2023-10/Artificial%20Intelligence%20Mission%20Austria%202030_AIM_AT_2030.pdf",
@@ -69,11 +140,23 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://digital-strategy.ec.europa.eu/en/news/ai-act-scientific-panel-holds-second-regular-meeting": {
+   "snapshot": "https://web.archive.org/web/20261126135133/https://digital-strategy.ec.europa.eu/en/news/ai-act-scientific-panel-holds-second-regular-meeting",
+   "timestamp": "20261126135133",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
   "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-code-practice-marking-and-labelling-ai-generated-content": {
    "snapshot": "https://web.archive.org/web/20261116053011/https://digital-strategy.ec.europa.eu/en/news/commission-publishes-code-practice-marking-and-labelling-ai-generated-content",
    "timestamp": "20261116053011",
    "checked": "2026-11-26",
    "how": "already in the archive"
+  },
+  "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act": {
+   "snapshot": "https://web.archive.org/web/20261130060026/https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act",
+   "timestamp": "20261130060026",
+   "checked": "2026-11-30",
+   "how": "saved by this tracker"
   },
   "https://digital-strategy.ec.europa.eu/en/news/eu-announces-ai-factories-antennas-across-member-states-and-partner-countries": {
    "snapshot": "https://web.archive.org/web/20261116012945/https://digital-strategy.ec.europa.eu/en/news/eu-announces-ai-factories-antennas-across-member-states-and-partner-countries",
@@ -127,6 +210,24 @@
    "timestamp": "20260127210755",
    "checked": "2026-11-26",
    "how": "already in the archive"
+  },
+  "https://ec.europa.eu/eusurvey/runner/FRIAconsultation": {
+   "snapshot": "https://web.archive.org/web/20261130060121/https://ec.europa.eu/eusurvey/runner/FRIAconsultation",
+   "timestamp": "20261130060121",
+   "checked": "2026-11-30",
+   "how": "saved by this tracker"
+  },
+  "https://eimin.lrv.lt/uploads/eimin/documents/files/DI_strategija_ENG(1).pdf": {
+   "snapshot": "https://web.archive.org/web/20260729105724/https://eimin.lrv.lt/uploads/eimin/documents/files/DI_strategija_ENG(1).pdf",
+   "timestamp": "20260729105724",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
+  "https://eli.gov.pl/eli/DU/2026/1003/ogl/pol/pdf": {
+   "snapshot": "https://web.archive.org/web/20261130055830/https://eli.gov.pl/api/acts/DU/2026/1003/text.pdf",
+   "timestamp": "20261130055830",
+   "checked": "2026-11-30",
+   "how": "saved by this tracker"
   },
   "https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en": {
    "snapshot": "https://web.archive.org/web/20261105171220/https://energy.ec.europa.eu/topics/energy-efficiency/energy-efficiency-targets-directive-and-rules/energy-efficiency-directive/energy-performance-data-centres_en",
@@ -182,6 +283,30 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://gonaples.blog/article/alleged-ai-assisted-fake-papers-used-to-dodge-naples-fines-4682": {
+   "snapshot": "https://web.archive.org/web/20261130054751/https://gonaples.blog/article/alleged-ai-assisted-fake-papers-used-to-dodge-naples-fines-4682",
+   "timestamp": "20261130054751",
+   "checked": "2026-11-30",
+   "how": "saved by this tracker"
+  },
+  "https://governance.news/en/a-spanish-people-s-party-leader-will-sue-the-socialists-over-an-ai-made-image-1el563v": {
+   "snapshot": "https://web.archive.org/web/20261130054138/https://governance.news/en/a-spanish-people-s-party-leader-will-sue-the-socialists-over-an-ai-made-image-1el563v",
+   "timestamp": "20261130054138",
+   "checked": "2026-11-30",
+   "how": "saved by this tracker"
+  },
+  "https://government.se/information-material/2026/02/swedens-ai-strategy/": {
+   "snapshot": "https://web.archive.org/web/20261125074744/https://government.se/information-material/2026/02/swedens-ai-strategy/",
+   "timestamp": "20261125074744",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
+  "https://government.se/press-releases/2026/02/swedens-first-comprehensive-ai-strategy-aims-for-top-10-ranking/": {
+   "snapshot": "https://web.archive.org/web/20261005172254/https://government.se/press-releases/2026/02/swedens-first-comprehensive-ai-strategy-aims-for-top-10-ranking/",
+   "timestamp": "20261005172254",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
   "https://innovative-initiatives.public.lu/sites/default/files/2020-09/AI_EN_0.pdf": {
    "snapshot": "https://web.archive.org/web/20260517095550/https://innovative-initiatives.public.lu/sites/default/files/2020-09/AI_EN_0.pdf",
    "timestamp": "20260517095550",
@@ -200,6 +325,12 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://knowledge4policy.ec.europa.eu/sites/default/files/sweden-ai-strategy-report.pdf": {
+   "snapshot": "https://web.archive.org/web/20250805150642/https://knowledge4policy.ec.europa.eu/sites/default/files/sweden-ai-strategy-report.pdf",
+   "timestamp": "20250805150642",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
   "https://linc.cnil.fr/en/rage-against-flock-surveillance-company-heart-controversies-united-states": {
    "checked": "2026-11-26",
    "attempts": 1,
@@ -209,6 +340,23 @@
    "checked": "2026-11-26",
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://mdia.gov.mt/national-strategies/malta-ai-strategy-and-vision/2019-strategy-and-vision/": {
+   "snapshot": "https://web.archive.org/web/20250810222212/https://mdia.gov.mt/national-strategies/malta-ai-strategy-and-vision/2019-strategy-and-vision/",
+   "timestamp": "20250810222212",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
+  "https://mdia.gov.mt/national-strategies/malta-ai-strategy-and-vision/2025-strategy-and-vision/": {
+   "snapshot": "https://web.archive.org/web/20260722011017/https://mdia.gov.mt/national-strategies/malta-ai-strategy-and-vision/2025-strategy-and-vision/",
+   "timestamp": "20260722011017",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
+  "https://mdia.gov.mt/news/mdia-showcased-maltas-ai-strategy-at-world-summit-ai/": {
+   "checked": "2026-11-30",
+   "attempts": 1,
+   "error": "The target server blocks access to https://mdia.gov.mt/news/mdia-showcased-maltas-ai-strategy-at-world-summit-ai/. (HTTP status=403)"
   },
   "https://minefi.hosting.augure.com/Augure_Minefi/r/ContenuEnLigne/Download?id=334FD34F-7844-497E-9551-79EDFF3B2EEF&filename=1645%20-%20DP%20-%20Strat%C3%A9gie%20Nationale%20pour%20l%27IA%202%C3%A8me%20phase.pdf": {
    "snapshot": "https://web.archive.org/web/20240831194758/https://minefi.hosting.augure.com/Augure_Minefi/r/ContenuEnLigne/Download?id=334FD34F-7844-497E-9551-79EDFF3B2EEF&filename=1645%20-%20DP%20-%20Strat%C3%A9gie%20Nationale%20pour%20l%27IA%202%C3%A8me%20phase.pdf",
@@ -228,16 +376,76 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://mundo-ia.es/article/la-conspiraci%C3%B3n-del": {
+   "snapshot": "https://web.archive.org/web/20261130054523/https://mundo-ia.es/article/la-conspiraci%C3%B3n-del",
+   "timestamp": "20261130054523",
+   "checked": "2026-11-30",
+   "how": "saved by this tracker"
+  },
   "https://oecd.ai/en/dashboards/policy-initiatives/ai-portugal-2030-national-strategy-for-ai-1250": {
    "snapshot": "https://web.archive.org/web/20251231120224/https://oecd.ai/en/dashboards/policy-initiatives/ai-portugal-2030-national-strategy-for-ai-1250",
    "timestamp": "20251231120224",
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://oecd.ai/en/incidents/2026-11-24-0068": {
+   "snapshot": "https://web.archive.org/web/20261130054648/https://oecd.ai/en/incidents/2026-11-24-0068",
+   "timestamp": "20261130054648",
+   "checked": "2026-11-30",
+   "how": "saved by this tracker"
+  },
+  "https://pisrs.si/api/datoteke/integracije/393613844": {
+   "snapshot": "https://web.archive.org/web/20251126033347/https://pisrs.si/api/datoteke/integracije/393613844",
+   "timestamp": "20251126033347",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
+  "https://regulations.ai/regulations/RAI-FI-NA-SUMMARY-2026": {
+   "snapshot": "https://web.archive.org/web/20260414224725/https://regulations.ai/regulations/RAI-FI-NA-SUMMARY-2026",
+   "timestamp": "20260414224725",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
+  "https://strategy.bg/index.php/bg/strategy-documents/1356/export": {
+   "snapshot": "https://web.archive.org/web/20261130055041/https://strategy.bg/index.php/bg/strategy-documents/1356/export",
+   "timestamp": "20261130055041",
+   "checked": "2026-11-30",
+   "how": "saved by this tracker"
+  },
+  "https://warningshots.ai/i/spain-pp-deepfake-campaign-ad/": {
+   "snapshot": "https://web.archive.org/web/20261130054400/https://warningshots.ai/i/spain-pp-deepfake-campaign-ad/",
+   "timestamp": "20261130054400",
+   "checked": "2026-11-30",
+   "how": "saved by this tracker"
+  },
+  "https://www.aipolicydesk.com/blog/poland-ai-act-kribsi-enforcement-complaints-fines-2026": {
+   "snapshot": "https://web.archive.org/web/20261130055856/https://www.aipolicydesk.com/blog/poland-ai-act-kribsi-enforcement-complaints-fines-2026",
+   "timestamp": "20261130055856",
+   "checked": "2026-11-30",
+   "how": "saved by this tracker"
+  },
+  "https://www.ancom.ro/en/about-us/media-en/press-releases/artificial-intelligence-act-in-romania-current-state-of-the-implementation-framework/": {
+   "snapshot": "https://web.archive.org/web/20261129112626/https://www.ancom.ro/en/about-us/media-en/press-releases/artificial-intelligence-act-in-romania-current-state-of-the-implementation-framework/",
+   "timestamp": "20261129112626",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
+  "https://www.anses.fr/fr/actualite/cueillette-consommation-champignons-attention-aux-risques-dintoxications": {
+   "snapshot": "https://web.archive.org/web/20261103015022/https://www.anses.fr/fr/actualite/cueillette-consommation-champignons-attention-aux-risques-dintoxications",
+   "timestamp": "20261103015022",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
   "https://www.autoriteitpersoonsgegevens.nl/actueel/boete-belastingdienst-voor-zwarte-lijst-fsv": {
    "snapshot": "https://web.archive.org/web/20261031100415/https://www.autoriteitpersoonsgegevens.nl/actueel/boete-belastingdienst-voor-zwarte-lijst-fsv",
    "timestamp": "20261031100415",
    "checked": "2026-11-26",
+   "how": "already in the archive"
+  },
+  "https://www.autoriteitpersoonsgegevens.nl/en/current/ap-advises-against-purchasing-ai-camera-glasses-serious-risks-for-users-and-bystanders": {
+   "snapshot": "https://web.archive.org/web/20261126010237/https://www.autoriteitpersoonsgegevens.nl/en/current/ap-advises-against-purchasing-ai-camera-glasses-serious-risks-for-users-and-bystanders",
+   "timestamp": "20261126010237",
+   "checked": "2026-11-30",
    "how": "already in the archive"
   },
   "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-18911": {
@@ -258,6 +466,18 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://www.cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex": {
+   "snapshot": "https://web.archive.org/web/20261125104814/https://www.cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex",
+   "timestamp": "20261125104814",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
+  "https://www.cnil.fr/en/sanction-app-cookies-fnac": {
+   "snapshot": "https://web.archive.org/web/20261126133307/https://www.cnil.fr/en/sanction-app-cookies-fnac",
+   "timestamp": "20261126133307",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
   "https://www.cnil.fr/sites/default/files/atoms/files/decision_ndeg_medp-2021-002.pdf": {
    "checked": "2026-11-26",
    "attempts": 1,
@@ -268,6 +488,12 @@
    "timestamp": "20261105171051",
    "checked": "2026-11-26",
    "how": "already in the archive"
+  },
+  "https://www.dailysweden.com/article/imy-investigates-jobseeker-ai-arbetsformedlingen": {
+   "snapshot": "https://web.archive.org/web/20261130060633/https://www.dailysweden.com/article/imy-investigates-jobseeker-ai-arbetsformedlingen",
+   "timestamp": "20261130060633",
+   "checked": "2026-11-30",
+   "how": "saved by this tracker"
   },
   "https://www.dataprotection.ie/en/news-media/press-releases/data-protection-commission-opens-investigation-x-xiuc": {
    "snapshot": "https://web.archive.org/web/20261117191056/https://www.dataprotection.ie/en/news-media/press-releases/data-protection-commission-opens-investigation-x-xiuc",
@@ -280,6 +506,12 @@
    "timestamp": "20261001022920",
    "checked": "2026-11-26",
    "how": "already in the archive"
+  },
+  "https://www.datatilsynet.dk/presse-og-nyheder/nyhedsarkiv/2026/nov/datatilsynets-hoeringssvar-til-ai-hjemmelsloven": {
+   "snapshot": "https://web.archive.org/web/20261130055949/https://www.datatilsynet.dk/presse-og-nyheder/nyhedsarkiv/2026/nov/datatilsynets-hoeringssvar-til-ai-hjemmelsloven",
+   "timestamp": "20261130055949",
+   "checked": "2026-11-30",
+   "how": "saved by this tracker"
   },
   "https://www.dpa.gr/sites/default/files/2022-08/35_2022%20anonym_EN_FINAL.pdf": {
    "snapshot": "https://web.archive.org/web/20261022185750/https://www.dpa.gr/sites/default/files/2022-08/35_2022%20anonym_EN_FINAL.pdf",
@@ -297,6 +529,12 @@
    "snapshot": "https://web.archive.org/web/20261102145752/https://www.edpb.europa.eu/news/ai-the-italian-supervisory-authority-fines-company-behind-chatbot-replika_en",
    "timestamp": "20261102145752",
    "checked": "2026-11-26",
+   "how": "already in the archive"
+  },
+  "https://www.edpb.europa.eu/news/edpb-adopts-statement-on-review-of-the-republic-of-korea-adequacy-processor-bcr_en": {
+   "snapshot": "https://web.archive.org/web/20261112184243/https://www.edpb.europa.eu/news/edpb-adopts-statement-on-review-of-the-republic-of-korea-adequacy-processor-bcr_en",
+   "timestamp": "20261112184243",
+   "checked": "2026-11-30",
    "how": "already in the archive"
   },
   "https://www.edpb.europa.eu/news/national-news/2022/tax-administration-fined-fraud-black-list_en": {
@@ -317,16 +555,40 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://www.eerstekamer.nl/nonav/overig/20191008/strategisch_actieplan_voor/document": {
+   "snapshot": "https://web.archive.org/web/20261130054840/https://www.eerstekamer.nl/nonav/overig/20191008/strategisch_actieplan_voor/document",
+   "timestamp": "20261130054840",
+   "checked": "2026-11-30",
+   "how": "saved by this tracker"
+  },
   "https://www.eng.em.dk/media/15704/305755-gb-version_4k.pdf": {
    "snapshot": "https://web.archive.org/web/20260506022136/https://www.eng.em.dk/media/15704/305755-gb-version_4k.pdf",
    "timestamp": "20260506022136",
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://www.enisa.europa.eu/publications/joint-advisory-on-the-use-of-frontier-ai-models-for-code-review": {
+   "snapshot": "https://web.archive.org/web/20261118141521/https://www.enisa.europa.eu/publications/joint-advisory-on-the-use-of-frontier-ai-models-for-code-review",
+   "timestamp": "20261118141521",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
   "https://www.eurohpc-ju.europa.eu/eurohpc-ju-selects-six-additional-ai-factories-expand-europes-ai-capabilities-2025-10-10_en": {
    "snapshot": "https://web.archive.org/web/20261025095603/https://www.eurohpc-ju.europa.eu/eurohpc-ju-selects-six-additional-ai-factories-expand-europes-ai-capabilities-2025-10-10_en",
    "timestamp": "20261025095603",
    "checked": "2026-11-26",
+   "how": "already in the archive"
+  },
+  "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gr/technical/tax/tax-alerts/2026/law-alert_n5321-2026-ai-act_en-2-9-26.pdf": {
+   "snapshot": "https://web.archive.org/web/20261130055544/https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gr/technical/tax/tax-alerts/2026/law-alert_n5321-2026-ai-act_en-2-9-26.pdf",
+   "timestamp": "20261130055544",
+   "checked": "2026-11-30",
+   "how": "saved by this tracker"
+  },
+  "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2025/1377": {
+   "snapshot": "https://web.archive.org/web/20260729234255/https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2025/1377",
+   "timestamp": "20260729234255",
+   "checked": "2026-11-30",
    "how": "already in the archive"
   },
   "https://www.foerderinfo.bund.de/SharedDocs/Downloads/files/201201_fortschreibung_ki-strategie.pdf?__blob=publicationFile&v=2": {
@@ -393,6 +655,24 @@
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
+  "https://www.gov.si/assets/ministrstva/MNZJU/MDP/Dokumenti/Umetna-inteligenca/NsUI2030_ang.pdf": {
+   "snapshot": "https://web.archive.org/web/20261017011333/https://www.gov.si/assets/ministrstva/MNZJU/MDP/Dokumenti/Umetna-inteligenca/NsUI2030_ang.pdf",
+   "timestamp": "20261017011333",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
+  "https://www.investcyprus.org.cy/cyprus-national-ai-strategy-what-will-change-by-2032/": {
+   "snapshot": "https://web.archive.org/web/20261130055109/https://www.investcyprus.org.cy/cyprus-national-ai-strategy-what-will-change-by-2032/",
+   "timestamp": "20261130055109",
+   "checked": "2026-11-30",
+   "how": "saved by this tracker"
+  },
+  "https://www.irishstatutebook.ie/eli/2026/act/31/enacted/en/print.html": {
+   "snapshot": "https://web.archive.org/web/20261130055643/https://www.irishstatutebook.ie/eli/2026/act/31/enacted/en/print.html",
+   "timestamp": "20261130055643",
+   "checked": "2026-11-30",
+   "how": "saved by this tracker"
+  },
   "https://www.ki-strategie-deutschland.de/": {
    "snapshot": "https://web.archive.org/web/20261124075550/https://www.ki-strategie-deutschland.de/",
    "timestamp": "20261124075550",
@@ -405,16 +685,57 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://www.legal500.com/intelligence/ireland/strategy/irish-artificial-intelligence-act-2026-signed-into-law": {
+   "snapshot": "https://web.archive.org/web/20261130055747/https://www.legal500.com/intelligence/ireland/strategy/irish-artificial-intelligence-act-2026-signed-into-law",
+   "timestamp": "20261130055747",
+   "checked": "2026-11-30",
+   "how": "saved by this tracker"
+  },
   "https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000046444859": {
    "snapshot": "https://web.archive.org/web/20230523104237/https://www.legifrance.gouv.fr/cnil/id/CNILTEXT000046444859",
    "timestamp": "20230523104237",
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
-  "https://www.officielebekendmakingen.nl/kst-35510-2.pdf": {
-   "checked": "2026-11-26",
+  "https://www.mlex.com/mlex/articles/2551580/x-suspends-ai-agents-use-of-data-to-train-grok-after-irish-dpc-intervenes": {
+   "snapshot": "https://web.archive.org/web/20261130060326/https://www.mlex.com/mlex/articles/2551580/x-suspends-ai-agents-use-of-data-to-train-grok-after-irish-dpc-intervenes",
+   "timestamp": "20261130060326",
+   "checked": "2026-11-30",
+   "how": "saved by this tracker"
+  },
+  "https://www.mtc.government.bg/en/category/7/deputy-minister-andreana-atanasova-europe-will-invest-20-billion-euros-year-artificial-intelligence": {
+   "snapshot": "https://web.archive.org/web/20251211114106/https://www.mtc.government.bg/en/category/7/deputy-minister-andreana-atanasova-europe-will-invest-20-billion-euros-year-artificial-intelligence",
+   "timestamp": "20251211114106",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
+  "https://www.mtc.government.bg/sites/default/files/conceptforthedevelopmentofaiinbulgariauntil2030.pdf": {
+   "checked": "2026-11-30",
    "attempts": 1,
-   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+   "error": "Save Page Now refused it (HTTP 200): {\"url\":\"https://www.mtc.government.bg/sites/default/files/conceptforthedevelopmentofaiinbulgariauntil2030.pdf\",\"job_id\":null,\"message\":\"The same snapshot had be"
+  },
+  "https://www.oecd-ilibrary.org/content/dam/oecd/en/publications/reports/2025/10/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-1-country-notes_b0385317/belgium_61b627d9/a82b426c-en.pdf": {
+   "checked": "2026-11-30",
+   "attempts": 1,
+   "error": "The target server blocks access to https://www.oecd-ilibrary.org/content/dam/oecd/en/publications/reports/2025/10/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligenc"
+  },
+  "https://www.oecd.org/en/publications/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-1_6d530a88-en/hungary_e87ac822-en.html": {
+   "snapshot": "https://web.archive.org/web/20261017013443/https://www.oecd.org/en/publications/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-1_6d530a88-en/hungary_e87ac822-en.html",
+   "timestamp": "20261017013443",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
+  "https://www.oecd.org/en/publications/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-1_6d530a88-en/latvia_e743b53f-en.html": {
+   "snapshot": "https://web.archive.org/web/20261017013438/https://www.oecd.org/en/publications/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-1_6d530a88-en/latvia_e743b53f-en.html",
+   "timestamp": "20261017013438",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
+  "https://www.oecd.org/en/publications/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-1_6d530a88-en/lithuania_295757f3-en.html": {
+   "snapshot": "https://web.archive.org/web/20261017013440/https://www.oecd.org/en/publications/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-1_6d530a88-en/lithuania_295757f3-en.html",
+   "timestamp": "20261017013440",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
   },
   "https://www.ohchr.org/en/press-releases/2020/02/landmark-ruling-dutch-court-stops-government-attempts-spy-poor-un-expert?LangID=E&NewsID=25522": {
    "snapshot": "https://web.archive.org/web/20231207210402/https://www.ohchr.org/en/press-releases/2020/02/landmark-ruling-dutch-court-stops-government-attempts-spy-poor-un-expert?LangID=E&NewsID=25522",
@@ -422,17 +743,70 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://www.recht.bund.de/eli/bund/bgbl-1/2026/223": {
+   "checked": "2026-11-30",
+   "attempts": 1,
+   "error": "The target server didn't respond in time for https://www.recht.bund.de/eli/bund/bgbl-1/2026/223. Please try again later. (HTTP status=504)"
+  },
+  "https://www.regeringen.se/contentassets/cb7f277635ae49bc9a04899c2e1af8cf/national-approach-to-artificial-intelligence-pa-engelska.pdf": {
+   "snapshot": "https://web.archive.org/web/20261013061457/https://www.regeringen.se/contentassets/cb7f277635ae49bc9a04899c2e1af8cf/national-approach-to-artificial-intelligence-pa-engelska.pdf",
+   "timestamp": "20261013061457",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
+  "https://www.regeringen.se/rapporter/2024/11/ai-kommissionens-fardplan-for-sverige/": {
+   "snapshot": "https://web.archive.org/web/20261031091314/https://www.regeringen.se/rapporter/2024/11/ai-kommissionens-fardplan-for-sverige/",
+   "timestamp": "20261031091314",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
+  "https://www.research.gov.ro/wp-content/uploads/2024/03/HG-SN-IA-2024-2027.pdf": {
+   "snapshot": "https://web.archive.org/web/20250624072942/https://www.research.gov.ro/wp-content/uploads/2024/03/HG-SN-IA-2024-2027.pdf",
+   "timestamp": "20250624072942",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
+  "https://www.service-public.gouv.fr/particuliers/actualites/A15186": {
+   "snapshot": "https://web.archive.org/web/20261024161310/https://www.service-public.gouv.fr/particuliers/actualites/A15186",
+   "timestamp": "20261024161310",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
+  "https://www.theregister.com/security/2026/11/13/quantum-systems-drones-back-in-the-air-after-malware-scare/5309658": {
+   "snapshot": "https://web.archive.org/web/20261129024303/https://www.theregister.com/security/2026/11/13/quantum-systems-drones-back-in-the-air-after-malware-scare/5309658",
+   "timestamp": "20261129024303",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
+  "https://www.tweedekamer.nl/sites/default/files/atoms/files/20201217_eindverslag_parlementaire_ondervragingscommissie_kinderopvangtoeslag.pdf": {
+   "snapshot": "https://web.archive.org/web/20261124104756/https://www.tweedekamer.nl/sites/default/files/atoms/files/20201217_eindverslag_parlementaire_ondervragingscommissie_kinderopvangtoeslag.pdf",
+   "timestamp": "20261124104756",
+   "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
+  "https://www.twobirds.com/en/capabilities/artificial-intelligence/ai-legal-services/eu-ai-act-tracker/greece": {
+   "snapshot": "https://web.archive.org/web/20261130055608/https://www.twobirds.com/en/capabilities/artificial-intelligence/ai-legal-services/eu-ai-act-tracker/greece",
+   "timestamp": "20261130055608",
+   "checked": "2026-11-30",
+   "how": "saved by this tracker"
+  },
   "https://www.umweltbundesamt.de/themen/rechenzentrumsregister-daten-widerlegen-hohe": {
    "snapshot": "https://web.archive.org/web/20261109150735/https://www.umweltbundesamt.de/themen/rechenzentrumsregister-daten-widerlegen-hohe",
    "timestamp": "20261109150735",
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
-  "https://zoek.officielebekendmakingen.nl/blg-903667.pdf": {
-   "snapshot": "https://web.archive.org/web/20240808044208/https://zoek.officielebekendmakingen.nl/blg-903667.pdf",
-   "timestamp": "20240808044208",
-   "checked": "2026-11-26",
-   "how": "already in the archive"
+  "https://www.varam.gov.lv/en/article/minister-puce-artificial-intelligence-solutions-should-be-used-boost-economic-productivity": {
+   "snapshot": "https://web.archive.org/web/20261130055246/https://www.varam.gov.lv/en/article/minister-puce-artificial-intelligence-solutions-should-be-used-boost-economic-productivity",
+   "timestamp": "20261130055246",
+   "checked": "2026-11-30",
+   "how": "saved by this tracker"
+  },
+  "https://www.whatthefact.app/fact-checks/2026-11-14-tellado-koldo-ester-munoz-meeting-photo-ai": {
+   "snapshot": "https://web.archive.org/web/20261130054237/https://www.whatthefact.app/fact-checks/2026-11-14-tellado-koldo-ester-munoz-meeting-photo-ai",
+   "timestamp": "20261130054237",
+   "checked": "2026-11-30",
+   "how": "saved by this tracker"
   }
  }
 }
