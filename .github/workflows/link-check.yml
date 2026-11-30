@@ -45,7 +45,7 @@ jobs:
         run: |
           S="$RUNNER_TEMP/site"; mkdir -p "$S"
           cp -r "$GITHUB_WORKSPACE" "$S/${GITHUB_REPOSITORY#*/}"
-          for p in "" AI-Benar-Advisory ASEAN-AI-Governance-Tracker EU-AI-Governance-Tracker little-light-lit if-leaves-weave brain-boost-timer ai-asli/classroom; do
+          for p in "" AI-Benar-Advisory ASEAN-AI-Governance-Tracker EU-AI-Governance-Tracker MENAT-AI-Governance-Tracker blog sitemap little-light-lit if-leaves-weave brain-boost-timer ai-asli/classroom; do
             mkdir -p "$S/$p"; [ -f "$S/$p/index.html" ] || echo '<!doctype html><title>Sister site, checked by its own repository</title>' > "$S/$p/index.html"
           done
           echo "SITE_ROOT=$S" >> "$GITHUB_ENV"

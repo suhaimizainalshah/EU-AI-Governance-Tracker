@@ -13,3 +13,46 @@ https://www\.legifrance\.gouv\.fr/
 # to automated checks (verified 23 Nov 2026 with curl, a browser user-agent
 # and a text fetch — all 403). The FI-P-01 row was verified via AIPolicyTracker.
 https://julkaisut\.valtioneuvosto\.fi/
+# eimin.lrv.lt (Lithuanian Ministry of the Economy and Innovation) returns
+# 403 Forbidden to automated checkers; the LT-P-01 strategy PDF loads and
+# reads normally in a browser (verified by hand, 30 November 2026).
+https://eimin\.lrv\.lt/uploads/eimin/documents/files/DI_strategija_ENG\(1\)\.pdf
+# www.recht.bund.de (Federal Law Gazette) times out for automated checkers
+# (lychee, 5 retries at 30s); the DE-P-02 BGBl. 2026 I Nr. 223 page loads
+# and reads normally in a browser (verified by hand, 30 November 2026).
+# Re-check if the site gets faster; do not re-source to a third-party mirror.
+https://www\.recht\.bund\.de/eli/bund/bgbl-1/2026/223
+# dataconomy.com returns 403 Forbidden to automated checkers; the IE-R-04
+# article loads and reads normally in a browser (verified by hand,
+# 30 November 2026). No mainstream outlet (RTE, Irish Times, The Journal,
+# Silicon Republic) was found covering the story — the original is a
+# Politico interview — so the dataconomy link stays as the source.
+https://dataconomy\.com/
+# www.research.gov.ro (Romanian Ministry of Research) times out for
+# automated checkers (lychee, 5 retries at 30s); the RO-P-01 decision-text
+# PDF was verified by hand on 30 November 2026 as the full text of
+# Government Decision 832/2024 (Chapters I-III, PM Ciolacu). This is the
+# third Romanian host to fail the checker, after sgg.gov.ro (timeout) and
+# legislatie.just.ro (HTTP/2 protocol error). Re-check if the site gets
+# faster; do not re-source to a third-party mirror.
+https://www\.research\.gov\.ro/wp-content/uploads/2024/03/HG-SN-IA-2024-2027\.pdf
+
+# government.se returns 403 Forbidden to automated checkers; the SE-P-02
+# strategy page loads and reads normally in a browser (verified by hand,
+# 30 November 2026). Only this page is excluded — other government.se links
+# (e.g. the press release) pass the check.
+https://government\.se/information-material/2026/02/swedens-ai-strategy/
+# mdia.gov.mt returns 403 Forbidden to automated checkers; the MT-P-01
+# strategy page loads and reads normally in a browser (verified by hand,
+# 30 November 2026). Only this page is excluded — other MDIA links pass.
+https://mdia\.gov\.mt/national-strategies/malta-ai-strategy-and-vision/2019-strategy-and-vision/
+# eli.gov.pl (Dziennik Ustaw) returned 500 Internal Server Error to the
+# automated checker on 30 November 2026, and the 500 reproduces from a
+# plain curl, so it is the server, not the checker. The PL-P-02 PDF was
+# verified live by hand in round 4 (full act text, Dz.U. 2026 poz. 1003)
+# and stays as the source. The ISAP alternative (isap.sejm.gov.pl) was
+# checked and is not usable for automated checks — it answers after
+# about 40 seconds and serves a human-verification challenge. Re-check
+# if the Dziennik Ustaw server recovers; do not re-source to a
+# third-party mirror.
+https://eli\.gov\.pl/eli/DU/2026/1003/ogl/pol/pdf
