@@ -1,5 +1,10 @@
 [
  {
+  "date": "2026-11-30",
+  "change": "Link-check fixes (round 4): re-sourced PL-P-02 to the official Dziennik Ustaw text (Dz.U. 2026 poz. 1003), NL-I-02 to the Tweede Kamer copy of the 'Ongekend onrecht' report, and NL-P-01 to the Eerste Kamer copy of the SAPAI report; excluded the Sweden AI Strategy and Malta AI Strategy pages, both of which return 403 to automated checkers (verified by hand). Counts unchanged: 13 incidents, 29 responses, 48 instruments.",
+  "rows": "PL-P-02; NL-I-02; NL-P-01"
+ },
+ {
   "date": "2026-11-26",
   "change": "Version 0.2: a Compute tab (the AI Act's compute threshold and its dates, data-centre reporting rules, 13 of the 19 EU AI Factories, the AI Gigafactories call, and a 'can it be checked?' profile for the EU, Germany and Ireland); fold-out Compare sections; 'What's new in this update' on the Updates tab; header search; and cookie-free visitor counting with live totals. Every compute row has an official source.",
   "rows": "all"

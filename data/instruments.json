@@ -290,14 +290,14 @@
   "names_risk": "no",
   "issuer": "Government of the Netherlands",
   "summary": "Government of the Netherlands action plan built on three pillars: capitalising on societal/economic opportunities, creating the right conditions (education, research, data, connectivity), and strengthening foundations (public values, human rights, trust and safety).",
-  "source_title": "Tweede Kamer, Parliamentary Papers blg-903667 (SAPAI report)",
-  "source_url": "https://zoek.officielebekendmakingen.nl/blg-903667.pdf",
+  "source_title": "Eerste Kamer — Strategisch Actieplan voor Artificiële Intelligentie (2019)",
+  "source_url": "https://www.eerstekamer.nl/nonav/overig/20191008/strategisch_actieplan_voor/document",
   "more_sources": "",
   "confidence": "high",
-  "verified_on": "2026-11-22",
+  "verified_on": "2026-11-30",
   "next_milestone": "",
   "next_check": "",
-  "notes": "Three pillars: opportunities, conditions, foundations."
+  "notes": "Three pillars: opportunities, conditions, foundations. Re-sourced 30 November 2026 from the official gazette PDF (which returns 403 to automated checkers) to the Eerste Kamer copy of the same report."
  },
  {
   "id": "PL-P-01",
@@ -1115,14 +1115,14 @@
   "names_risk": "no",
   "issuer": "Sejm / President of Poland (signed 24 July 2026)",
   "summary": "Poland's AI Act implementing law creates KRiBSI as market surveillance authority and single point of contact, provides for complaints, individual opinions, inspections, proceedings and administrative fines, and for regulatory sandboxes; the enforcement chapters took effect on 28 October 2026, when KRiBSI held its first meeting.",
-  "source_title": "Act of 3 July 2026 on artificial intelligence systems",
-  "source_url": "https://merlin.obs.coe.int/download/10613/pdf",
+  "source_title": "Dziennik Ustaw 2026, poz. 1003",
+  "source_url": "https://eli.gov.pl/eli/DU/2026/1003/ogl/pol/pdf",
   "more_sources": "https://www.aipolicydesk.com/blog/poland-ai-act-kribsi-enforcement-complaints-fines-2026",
-  "confidence": "medium",
+  "confidence": "high",
   "verified_on": "2026-11-30",
   "next_milestone": "",
   "next_check": "",
-  "notes": "KRiBSI chair Pamela Krzypkowska was appointed by the Sejm on 18 September 2026; complaint and opinion forms were available from 29 October 2026. Staged commencement: 28 July; 11 Aug; 28 Oct 2026. Missed earlier. Direct gov.pl KRiBSI release URL not retrieved; verify against gov.pl/web/kribsi before import."
+  "notes": "KRiBSI chair Pamela Krzypkowska was appointed by the Sejm on 18 September 2026; complaint and opinion forms were available from 29 October 2026. Staged commencement: 28 July; 11 Aug; 28 Oct 2026. Re-sourced 30 November 2026 from the Council of Europe Merlin database PDF to the official Dziennik Ustaw text (Dz.U. 2026 poz. 1003); KRiBSI and staged commencement verified against the act text."
  },
  {
   "id": "DK-P-02",

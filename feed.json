@@ -6,6 +6,13 @@
  "description": "Updates to the EU AI Governance and Safety Tracker: new verified rows, corrections and releases.",
  "items": [
   {
+   "id": "https://suhaimizainalshah.github.io/EU-AI-Governance-Tracker/index.html#tab=updates-2026-11-30-PL-P-02; NL-I-02; NL-P-01",
+   "url": "https://aibenar.dev/EU-AI-Governance-Tracker/index.html#tab=updates",
+   "title": "Link-check fixes (round 4): re-sourced PL-P-02 to the official Dziennik Ustaw text (Dz.U. 2026 poz. 1003), NL-I-02 to the Tweede Kamer co…",
+   "content_text": "Link-check fixes (round 4): re-sourced PL-P-02 to the official Dziennik Ustaw text (Dz.U. 2026 poz. 1003), NL-I-02 to the Tweede Kamer copy of the 'Ongekend onrecht' report, and NL-P-01 to the Eerste Kamer copy of the SAPAI report; excluded the Sweden AI Strategy and Malta AI Strategy pages, both of which return 403 to automated checkers (verified by hand). Counts unchanged: 13 incidents, 29 responses, 48 instruments.",
+   "date_published": "2026-11-30T12:00:00+00:00"
+  },
+  {
    "id": "https://suhaimizainalshah.github.io/EU-AI-Governance-Tracker/index.html#tab=updates-2026-11-26-all",
    "url": "https://aibenar.dev/EU-AI-Governance-Tracker/index.html#tab=updates",
    "title": "Version 0.2: a Compute tab (the AI Act's compute threshold and its dates, data-centre reporting rules, 13 of the 19 EU AI Factories, the …",

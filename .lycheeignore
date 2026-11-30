@@ -36,3 +36,13 @@ https://dataconomy\.com/
 # legislatie.just.ro (HTTP/2 protocol error). Re-check if the site gets
 # faster; do not re-source to a third-party mirror.
 https://www\.research\.gov\.ro/wp-content/uploads/2024/03/HG-SN-IA-2024-2027\.pdf
+
+# government.se returns 403 Forbidden to automated checkers; the SE-P-02
+# strategy page loads and reads normally in a browser (verified by hand,
+# 30 November 2026). Only this page is excluded — other government.se links
+# (e.g. the press release) pass the check.
+https://government\.se/information-material/2026/02/swedens-ai-strategy/
+# mdia.gov.mt returns 403 Forbidden to automated checkers; the MT-P-01
+# strategy page loads and reads normally in a browser (verified by hand,
+# 30 November 2026). Only this page is excluded — other MDIA links pass.
+https://mdia\.gov\.mt/national-strategies/malta-ai-strategy-and-vision/2019-strategy-and-vision/
