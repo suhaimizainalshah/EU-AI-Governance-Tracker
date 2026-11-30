@@ -86,7 +86,7 @@
         <ol class="cp-ml" reversed>${measures(C.measures, "")}</ol></section>
 
       <section id="cp-sites" tabindex="-1" aria-labelledby="cp-h2"><h3 id="cp-h2">Public compute projects</h3>
-        <p>The EU's <strong>AI Factories</strong> are publicly funded AI supercomputers with support services, run by national consortia through the EuroHPC Joint Undertaking.
+        <p>The EU's <strong>AI Factories</strong> are publicly funded AI supercomputers with support services, run by national consortia through the EuroHPC Joint Undertaking. They are public supercomputing centres, not commercial data centres, and this tab does not list private hyperscale or colocation capacity.
         <strong>19</strong> have been selected across 16 member states, with 13 smaller AI Factory Antennas. This table lists the <strong>${C.sites.length}</strong> whose names
         could be confirmed from official pages; the others will be added once checked. Selection is not the same as operation: they are coming into service gradually during 2026.</p>
         ${C.sites.length ? sites(C.sites) : '<p class="muted">No projects recorded yet.</p>'}
