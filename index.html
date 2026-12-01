@@ -38,7 +38,7 @@ button.theme-toggle { border:1px solid var(--border); background:var(--surface);
 nav.tabs { display:flex; gap:.35rem; flex-wrap:wrap; padding:.6rem 0; }
 nav.tabs button { border:1px solid var(--border); background:var(--surface); color:var(--text); border-radius:999px; padding:.4rem .85rem; cursor:pointer; font-size:.92rem; }
 nav.tabs button.active { background:var(--accent); border-color:var(--accent); color:#fff; }
-html[data-theme="dark"] nav.tabs button.active, html[data-theme="dark"] .country-btns button.on { background:var(--accent); color:#14201c; }
+html[data-theme="dark"] nav.tabs button.active, html[data-theme="dark"] .country-btns button.on, html[data-theme="dark"] .subgroup-btns button.on { background:var(--accent); color:#14201c; }
 main { padding:1rem 0 2rem; }
 .layout { display:grid; grid-template-columns:240px 1fr; gap:1.25rem; align-items:start; }
 /* Grid children default to min-width:auto, so a wide table inside #view
@@ -58,9 +58,11 @@ aside#rail { background:var(--surface); border:1px solid var(--border); border-r
 aside#rail h2 { font-size:.95rem; margin:.2rem 0 .6rem; }
 aside#rail label { display:block; font-size:.85rem; color:var(--muted); margin:.6rem 0 .25rem; }
 aside#rail input[type="search"], aside#rail select { width:100%; padding:.45rem .55rem; border:1px solid var(--border); border-radius:6px; background:var(--surface); color:var(--text); font:inherit; font-size:.92rem; }
-.country-btns { display:flex; flex-wrap:wrap; gap:.3rem; }
-.country-btns button { border:1px solid var(--border); background:var(--surface); color:var(--text); border-radius:999px; padding:.25rem .55rem; font-size:.82rem; cursor:pointer; }
-.country-btns button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+.country-btns, .subgroup-btns { display:flex; flex-wrap:wrap; gap:.3rem; }
+.country-btns button, .subgroup-btns button { border:1px solid var(--border); background:var(--surface); color:var(--text); border-radius:999px; padding:.25rem .55rem; font-size:.82rem; cursor:pointer; }
+.country-btns button.on, .subgroup-btns button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+.subgroup-btns { margin-bottom:.45rem; }
+.subgroup-btns button { font-weight:600; }
 .rail-actions { display:flex; gap:.4rem; flex-wrap:wrap; margin-top:.8rem; }
 .rail-actions button { border:1px solid var(--border); background:var(--surface); color:var(--text); border-radius:6px; padding:.4rem .6rem; cursor:pointer; font-size:.85rem; }
 .rail-toggle{ display:none; }
@@ -74,7 +76,7 @@ aside#rail input[type="search"], aside#rail select { width:100%; padding:.45rem 
   .rail-toggle{ display:block; width:100%; text-align:left; border:1px solid var(--border); background:var(--surface); color:var(--text); border-radius:8px; padding:.6rem .8rem; cursor:pointer; font:inherit; font-weight:600; min-height:44px; }
   .rail-controls{ display:none; }
   aside#rail.open .rail-controls{ display:block; }
-  .country-btns button{ padding:.4rem .65rem; min-height:36px; }
+  .country-btns button, .subgroup-btns button { padding:.4rem .65rem; min-height:36px; }
   .rail-actions button{ padding:.5rem .7rem; min-height:40px; }
 }
 .hint { font-size:.82rem; color:var(--muted); margin:.5rem 0 0; }
@@ -277,6 +279,20 @@ if (DATA && DATA.meta && DATA.meta.preview) {            // a pull-request previ
   var respByIncident = {};
   DATA.responses.forEach(function (r) { if (r.incident_id) { (respByIncident[r.incident_id] = respByIncident[r.incident_id] || []).push(r); } });
   var state = { tab: 'cases', q: '', countries: new Set(), theme: '', sort: 'new', metric: 'total', row: '', pfq: '' };
+  /* Subgroup shortcuts for the Where filter, mirroring the ASEAN tracker's SEA-6 switch:
+   * real, recognised groupings — Nordics, Baltics, Visegrád Four, Benelux. The cartogram
+   * keeps its single EU-wide tile; subgroups live in the filter only. */
+  var SUBGROUPS = [
+    ['all', 'All 27', []],
+    ['nordics', 'Nordics', ['DK', 'SE', 'FI']],
+    ['baltics', 'Baltics', ['EE', 'LV', 'LT']],
+    ['visegrad', 'Visegrád', ['CZ', 'HU', 'PL', 'SK']],
+    ['benelux', 'Benelux', ['BE', 'NL', 'LU']]
+  ];
+  function subgroupOn(members) {
+    if (!members.length) return state.countries.size === 0;
+    return state.countries.size === members.length && members.every(function (c) { return state.countries.has(c); });
+  }
   var rowScrolled = false; /* a row= deep link scrolls once, on first render */
   var REVIEW_KEY = 'euat_review_v1';
   var railOpen = false; /* mobile filter panel, collapsed by default */
@@ -729,6 +745,9 @@ if (DATA && DATA.meta && DATA.meta.preview) {            // a pull-request previ
       return;
     }
     var counts = DATA.coverage;
+    var subBtns = SUBGROUPS.map(function (g) {
+      return '<button type="button" data-subgroup="' + g[0] + '" class="' + (subgroupOn(g[2]) ? 'on' : '') + '">' + esc(g[1]) + '</button>';
+    }).join('');
     var btns = DATA.places.map(function (pl) {
       var c = counts[pl.code] || { incidents: 0, instruments: 0 };
       var n = state.tab === 'cases' ? c.incidents : c.instruments;
@@ -738,8 +757,8 @@ if (DATA && DATA.meta && DATA.meta.preview) {            // a pull-request previ
     rail.innerHTML = '<button type="button" class="rail-toggle" id="rail-toggle" aria-expanded="' + railOpen + '" aria-controls="rail-controls">Filters' + (activeFilters ? ' · ' + activeFilters + ' active' : '') + '</button>' +
       '<div class="rail-controls" id="rail-controls"><h2>Filters</h2>' +
       '<label for="q">Filter this list</label><input type="search" id="q" placeholder="Agency, keyword or ID" value="' + esc(state.q) + '">' +
-      '<label>Where</label><div class="country-btns">' + btns + '</div>' +
-      '<p class="hint">Tap a place to narrow to it — no selection shows all 27 member states plus the EU.</p>' +
+      '<label>Where</label><div class="subgroup-btns">' + subBtns + '</div><div class="country-btns">' + btns + '</div>' +
+      '<p class="hint">Tap a group or a place to narrow to it — no selection shows all 27 member states plus the EU.</p>' +
       '<label for="theme">Theme</label><select id="theme"><option value="">All themes</option>' +
       THEMES.map(function (t) { return '<option value="' + t + '"' + (state.theme === t ? ' selected' : '') + '>' + t + '</option>'; }).join('') + '</select>' +
       '<label for="sort">Sort</label><select id="sort"><option value="new"' + (state.sort === 'new' ? ' selected' : '') + '>Newest first</option><option value="old"' + (state.sort === 'old' ? ' selected' : '') + '>Oldest first</option></select>' +
@@ -758,6 +777,14 @@ if (DATA && DATA.meta && DATA.meta.preview) {            // a pull-request previ
       b.addEventListener('click', function () {
         var code = b.getAttribute('data-code');
         if (state.countries.has(code)) state.countries.delete(code); else state.countries.add(code);
+        state.row = ''; writeHash(); render();
+      });
+    });
+    document.querySelectorAll('#rail .subgroup-btns button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var key = b.getAttribute('data-subgroup');
+        var g = SUBGROUPS.filter(function (x) { return x[0] === key; })[0];
+        state.countries = g ? new Set(g[2]) : new Set();
         state.row = ''; writeHash(); render();
       });
     });
