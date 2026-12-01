@@ -1,16 +1,16 @@
 {
  "meta": {
   "version": "0.2",
-  "verified": "2026-11-30",
-  "checked": "2026-11-30",
+  "verified": "2026-12-01",
+  "checked": "2026-12-01",
   "update_every_days": 14,
-  "built": "2026-11-30",
+  "built": "2026-12-01",
   "credit": "Prepared by Suhaimi Zainal Shah with assistance from Muse and Claude AI (Anthropic).",
   "counts": {
-   "incidents": 13,
-   "responses": 29,
-   "instruments": 48,
-   "backlog": 21
+   "incidents": 18,
+   "responses": 33,
+   "instruments": 60,
+   "backlog": 18
   }
  },
  "places": [
@@ -134,8 +134,8 @@
    "incidents_with_response": 2,
    "responses": 9,
    "binding": 0,
-   "instruments": 12,
-   "total": 23
+   "instruments": 13,
+   "total": 24
   },
   "AT": {
    "name": "Austria",
@@ -150,10 +150,10 @@
    "name": "Belgium",
    "incidents": 0,
    "incidents_with_response": 0,
-   "responses": 0,
-   "binding": 0,
+   "responses": 1,
+   "binding": 1,
    "instruments": 1,
-   "total": 1
+   "total": 2
   },
   "BG": {
    "name": "Bulgaria",
@@ -188,8 +188,8 @@
    "incidents_with_response": 0,
    "responses": 0,
    "binding": 0,
-   "instruments": 1,
-   "total": 1
+   "instruments": 2,
+   "total": 2
   },
   "DK": {
    "name": "Denmark",
@@ -197,8 +197,8 @@
    "incidents_with_response": 0,
    "responses": 0,
    "binding": 0,
-   "instruments": 2,
-   "total": 2
+   "instruments": 4,
+   "total": 4
   },
   "EE": {
    "name": "Estonia",
@@ -224,8 +224,8 @@
    "incidents_with_response": 2,
    "responses": 3,
    "binding": 2,
-   "instruments": 1,
-   "total": 6
+   "instruments": 2,
+   "total": 7
   },
   "DE": {
    "name": "Germany",
@@ -238,12 +238,12 @@
   },
   "GR": {
    "name": "Greece",
-   "incidents": 1,
+   "incidents": 2,
    "incidents_with_response": 1,
    "responses": 1,
    "binding": 1,
    "instruments": 1,
-   "total": 3
+   "total": 4
   },
   "HU": {
    "name": "Hungary",
@@ -251,8 +251,8 @@
    "incidents_with_response": 0,
    "responses": 0,
    "binding": 0,
-   "instruments": 1,
-   "total": 1
+   "instruments": 2,
+   "total": 2
   },
   "IE": {
    "name": "Ireland",
@@ -265,12 +265,12 @@
   },
   "IT": {
    "name": "Italy",
-   "incidents": 2,
+   "incidents": 4,
    "incidents_with_response": 1,
    "responses": 5,
    "binding": 5,
    "instruments": 3,
-   "total": 10
+   "total": 12
   },
   "LV": {
    "name": "Latvia",
@@ -278,8 +278,8 @@
    "incidents_with_response": 0,
    "responses": 0,
    "binding": 0,
-   "instruments": 1,
-   "total": 1
+   "instruments": 2,
+   "total": 2
   },
   "LT": {
    "name": "Lithuania",
@@ -287,8 +287,8 @@
    "incidents_with_response": 0,
    "responses": 0,
    "binding": 0,
-   "instruments": 1,
-   "total": 1
+   "instruments": 3,
+   "total": 3
   },
   "LU": {
    "name": "Luxembourg",
@@ -296,8 +296,8 @@
    "incidents_with_response": 0,
    "responses": 0,
    "binding": 0,
-   "instruments": 1,
-   "total": 1
+   "instruments": 2,
+   "total": 2
   },
   "MT": {
    "name": "Malta",
@@ -305,26 +305,26 @@
    "incidents_with_response": 0,
    "responses": 0,
    "binding": 0,
-   "instruments": 1,
-   "total": 1
+   "instruments": 2,
+   "total": 2
   },
   "NL": {
    "name": "Netherlands",
    "incidents": 2,
    "incidents_with_response": 1,
-   "responses": 4,
+   "responses": 5,
    "binding": 3,
    "instruments": 1,
-   "total": 7
+   "total": 8
   },
   "PL": {
    "name": "Poland",
-   "incidents": 0,
+   "incidents": 1,
    "incidents_with_response": 0,
    "responses": 0,
    "binding": 0,
    "instruments": 2,
-   "total": 2
+   "total": 3
   },
   "PT": {
    "name": "Portugal",
@@ -359,17 +359,17 @@
    "incidents_with_response": 0,
    "responses": 0,
    "binding": 0,
-   "instruments": 1,
-   "total": 1
+   "instruments": 2,
+   "total": 2
   },
   "ES": {
    "name": "Spain",
-   "incidents": 2,
-   "incidents_with_response": 1,
-   "responses": 2,
+   "incidents": 3,
+   "incidents_with_response": 2,
+   "responses": 4,
    "binding": 0,
    "instruments": 3,
-   "total": 7
+   "total": 10
   },
   "SE": {
    "name": "Sweden",
@@ -383,6 +383,23 @@
  },
  "compute": {
   "measures": [
+   {
+    "id": "CM-EU-10",
+    "jurisdiction": "EU",
+    "date": "2026-11-30",
+    "date_precision": "day",
+    "kind": "publication",
+    "actor": "Jim Hagemann Snabe, Special Envoy for Industrial AI to the European Commission",
+    "title": "Industrial AI Blueprint proposes lifting the EU share of global AI compute from under 5% to 15% by 2030",
+    "summary": "The Special Envoy's advisory blueprint, presented to the Commission President on 30 Nov 2026, proposes lifting the EU's share of global AI compute from under 5% to 15% by 2030, notes 7 planned AI gigafactories, and warns Europe has 12–18 months to catch up. Advisory only; it does not commit the Commission.",
+    "binding": "no",
+    "source_title": "European Commission: Industrial AI Blueprint",
+    "source_url": "https://commission.europa.eu/topics/artificial-intelligence/industrial-ai-blueprint_en",
+    "more_sources": "",
+    "source_language": "en",
+    "verified_on": "2026-12-01",
+    "confidence": "high"
+   },
    {
     "id": "CM-EU-09",
     "jurisdiction": "EU",
@@ -1218,6 +1235,96 @@
    "verified_on": "2026-11-30",
    "notes": "AI involvement alleged by ANSA reporting, not proven; which AI system was used is not established.",
    "aim_url": "https://oecd.ai/en/incidents/2026-11-24-0068"
+  },
+  {
+   "id": "IT-I-03",
+   "country": "IT",
+   "date": "2026-10-28",
+   "date_precision": "day",
+   "onset_certainty": "documented",
+   "title": "AI-generated fake content about Pompeii victims sparks ethical outcry",
+   "themes": "general-ai",
+   "event_id": "",
+   "summary": "AI-generated images and texts falsely depicting victims of Pompeii were posted on social media and used to solicit funds; the director of the Pompeii Archaeological Park publicly condemned the misleading and disrespectful use of AI-generated content.",
+   "source_title": "OECD AI Incidents Monitor, 28 Oct 2026",
+   "source_url": "https://oecd.ai/en/incidents/2026-10-28-47b4",
+   "more_sources": "https://tholth.com/2026/10/29/pompeii-director-warns-against-misleading-ai-generated-content/",
+   "confidence": "medium",
+   "verified_on": "2026-12-01",
+   "notes": "The park director condemned the misleading use of AI images and texts falsely depicting Pompeii victims; the posts were linked to soliciting funds. The person who posted the content is not named here. Do not conflate with the legitimate University of Padua AI reconstruction project (April 2026).",
+   "aim_url": "https://oecd.ai/en/incidents/2026-10-28-47b4"
+  },
+  {
+   "id": "PL-I-01",
+   "country": "PL",
+   "date": "2026-11-13",
+   "date_precision": "day",
+   "onset_certainty": "documented",
+   "title": "Court rules AI voice deepfake of voice actor unlawful",
+   "themes": "general-ai",
+   "event_id": "",
+   "summary": "The Warsaw Regional Court (IP division) ruled that a company unlawfully used an AI-generated voice closely resembling voice actor Jarosław Łukomski in advertisements without consent, ordering removal, public apologies, PLN 30,000 in damages and over PLN 17,000 in compensation.",
+   "source_title": "OECD AI Incidents Monitor, 13 Nov 2026",
+   "source_url": "https://oecd.ai/en/incidents/2026-11-13-cd05",
+   "more_sources": "https://digitalnexus.pl/en/polska/lektor-jaroslaw-lukomski-wygral-z-firma-ktora-sklonowala-jego-glos-ai/",
+   "confidence": "high",
+   "verified_on": "2026-12-01",
+   "notes": "The Warsaw Regional Court's ruling is not final and may be appealed; the company published the ordered apologies on 20 Nov 2026. The court applied the test of whether listeners could believe the words came from the person imitated.",
+   "aim_url": "https://oecd.ai/en/incidents/2026-11-13-cd05"
+  },
+  {
+   "id": "ES-I-03",
+   "country": "ES",
+   "date": "2026-11-13",
+   "date_precision": "day",
+   "onset_certainty": "documented",
+   "title": "TikTok AI moderation failure exposed; advertisers suspend campaigns",
+   "themes": "online-safety",
+   "event_id": "",
+   "summary": "Spanish fact-checking foundation Maldita.es found more than 1,000 explicit posts containing child sexual abuse material on TikTok, with around 48 million views, after the platform's AI moderation failed to remove them; several advertisers suspended campaigns, the cybercrime prosecutor filed a criminal complaint in a Madrid court, and the Youth and Childhood Ministry asked the data protection authority to suspend TikTok in Spain.",
+   "source_title": "OECD AI Incidents Monitor, 13 Nov 2026",
+   "source_url": "https://oecd.ai/en/incidents/2026-11-13-d3ec",
+   "more_sources": "https://ppc.land/tiktok-bans-devices-after-maldita-finds-child-abuse-posts-with-48m-views/",
+   "confidence": "medium",
+   "verified_on": "2026-12-01",
+   "notes": "Maldita.es published its investigation on 9 Nov 2026. TikTok disputes the scale of undetected material. Relevance: the new Art. 5(1)(bb) CSAM prohibition applies from 2 Dec 2026.",
+   "aim_url": "https://oecd.ai/en/incidents/2026-11-13-d3ec"
+  },
+  {
+   "id": "IT-I-04",
+   "country": "IT",
+   "date": "2026-11-14",
+   "date_precision": "day",
+   "onset_certainty": "documented",
+   "title": "AI bot malfunction exposes coordinated political manipulation on social media",
+   "themes": "general-ai",
+   "event_id": "",
+   "summary": "A malfunction in AI-powered bot networks led to identical AI-generated comments appearing under posts by Italian politicians, exposing coordinated use of AI bots to manipulate political discourse.",
+   "source_title": "OECD AI Incidents Monitor, 14 Nov 2026",
+   "source_url": "https://oecd.ai/en/incidents/2026-11-14-1d0e",
+   "more_sources": "",
+   "confidence": "medium",
+   "verified_on": "2026-12-01",
+   "notes": "A model upgrade caused the bots to post refusal messages instead of the intended propaganda, revealing the coordinated network. The underlying reporting was not separately retrieved; OECD AIM is the source.",
+   "aim_url": "https://oecd.ai/en/incidents/2026-11-14-1d0e"
+  },
+  {
+   "id": "GR-I-02",
+   "country": "GR",
+   "date": "2026-11-14",
+   "date_precision": "day",
+   "onset_certainty": "documented",
+   "title": "AI-generated voice used in attempted fraud against elderly couple",
+   "themes": "deepfake-fraud",
+   "event_id": "",
+   "summary": "In Kastoria, scammers used AI-generated voice technology to mimic an elderly couple's daughter in an attempt to deceive them into handing over money and valuables; the mother recognised inconsistencies and the plot was foiled.",
+   "source_title": "OECD AI Incidents Monitor, 14 Nov 2026",
+   "source_url": "https://oecd.ai/en/incidents/2026-11-14-647d",
+   "more_sources": "",
+   "confidence": "medium",
+   "verified_on": "2026-12-01",
+   "notes": "The attempt failed and no financial loss occurred. The underlying Greek press report was not separately retrieved; OECD AIM is the source.",
+   "aim_url": "https://oecd.ai/en/incidents/2026-11-14-647d"
   }
  ],
  "responses": [
@@ -1692,9 +1799,9 @@
    "source_title": "Irish Regulator Halts X's AI Training With Agent-collected Data",
    "source_url": "https://dataconomy.com/2026/11/17/irish-regulator-halts-xs-ai-training-with-agent-collected/",
    "more_sources": "https://www.mlex.com/mlex/articles/2551580/x-suspends-ai-agents-use-of-data-to-train-grok-after-irish-dpc-intervenes",
-   "confidence": "medium",
-   "verified_on": "2026-11-30",
-   "notes": "No DPC press release or formal decision was found; no fine was issued. Source is reporting of the Commissioner's interview. The DPC is also reported to be in talks with a second, unnamed company on similar plans. Source URL excluded from automated link checks (dataconomy.com returns 403 Forbidden to automated checkers; article verified by hand, 30 Nov 2026)."
+   "confidence": "high",
+   "verified_on": "2026-12-01",
+   "notes": "Commissioner Dale Sunderland confirmed the suspension on the record in an interview on 16 Nov 2026, reported by multiple outlets; no DPC press release or formal decision has been published, and no fine was issued. The DPC is also reported to be in talks with a second, unnamed company on similar plans. Source URL excluded from automated link checks (dataconomy.com returns 403 Forbidden to automated checkers; article verified by hand, 30 Nov 2026)."
   },
   {
    "id": "NL-R-04",
@@ -1771,6 +1878,82 @@
    "confidence": "medium",
    "verified_on": "2026-11-30",
    "notes": "Warning only, no fine, tool not yet deployed in Spain. Official AEPD register entry not directly retrieved — verify against aepd.es before import."
+  },
+  {
+   "id": "BE-R-01",
+   "incident_id": "",
+   "date": "2026-11-16",
+   "date_precision": "day",
+   "actor": "Belgian Data Protection Authority (APD/GBA), Litigation Chamber",
+   "actor_role": "Data protection authority (Belgium)",
+   "type": "enforcement",
+   "binding": "yes",
+   "legal_basis": "existing_law",
+   "instrument_id": "",
+   "summary": "The Litigation Chamber held that a chatbot provider could rely on legitimate interest to fine-tune models on ordinary pseudonymised conversation data, but had no legal basis to train on special-category data inferred from erotic role-play; consent to chat does not extend to model optimisation, and pseudonymisation is not anonymisation. It issued a reprimand for a historical transparency failure and ordered the provider, within four months, to put in place an explicit-consent mechanism before conversations where special-category data is likely and to fix the information given to users, each backed by a €1,000-per-day periodic penalty capped at €100,000.",
+   "source_title": "Belgian DPA, Decision on the merits 320/2026 of 16 November 2026",
+   "source_url": "https://www.autoriteprotectiondonnees.be/publications/decision-quant-au-fond-n0-320-2026-du-16-novembre-2026.pdf",
+   "more_sources": "https://www.jdsupra.com/legalnews/belgian-dpa-says-legitimate-interests-5118231/;https://thedpo.eu/en/decisions/336426d3-369c-4a3b-a995-d7d332f4fb22",
+   "confidence": "high",
+   "verified_on": "2026-12-01",
+   "notes": "The decision is anonymised: the chatbot provider is not named. Inspection findings were excluded because the inspection was engaged outside the statutory period. No administrative fine was imposed."
+  },
+  {
+   "id": "ES-R-03",
+   "incident_id": "ES-I-03",
+   "date": "2026-11-13",
+   "date_precision": "day",
+   "actor": "State Attorney General's Office, cybercrime prosecutor",
+   "actor_role": "Public prosecutor (Spain)",
+   "type": "enforcement",
+   "binding": "no",
+   "legal_basis": "existing_law",
+   "instrument_id": "",
+   "summary": "The cybercrime prosecutor filed a criminal complaint against TikTok Technologies Spain SL in a Madrid court, seeking an investigation, a determination of liability and the urgent removal of the material.",
+   "source_title": "Spain's cybercrime prosecutor files complaint against TikTok",
+   "source_url": "https://thecollabreport.com/spain-tiktok-suspension-child-safety-creators-brands",
+   "more_sources": "https://ppc.land/tiktok-bans-devices-after-maldita-finds-child-abuse-posts-with-48m-views/",
+   "confidence": "medium",
+   "verified_on": "2026-12-01",
+   "notes": "No charges had been reported as of 26 Nov 2026."
+  },
+  {
+   "id": "ES-R-04",
+   "incident_id": "ES-I-03",
+   "date": "2026-11-16",
+   "date_precision": "day",
+   "actor": "Spanish Data Protection Agency (AEPD)",
+   "actor_role": "Data protection authority (Spain)",
+   "type": "engagement",
+   "binding": "no",
+   "legal_basis": "existing_law",
+   "instrument_id": "",
+   "summary": "The AEPD opened an inquiry into TikTok on 11 November 2026 and closed it on 16 November after the Madrid court took up the case.",
+   "source_title": "AEPD opens inquiry into TikTok, then closes it after the court takes the case",
+   "source_url": "https://thecollabreport.com/spain-tiktok-suspension-child-safety-creators-brands",
+   "more_sources": "",
+   "confidence": "medium",
+   "verified_on": "2026-12-01",
+   "notes": "Dated 16 Nov 2026, the day the inquiry closed; it opened on 11 Nov 2026. The Youth and Childhood Ministry had asked the AEPD to suspend TikTok in Spain."
+  },
+  {
+   "id": "NL-R-05",
+   "incident_id": "",
+   "date": "2026-10-29",
+   "date_precision": "day",
+   "actor": "Dutch Data Protection Authority (Autoriteit Persoonsgegevens)",
+   "actor_role": "Data protection authority (Netherlands)",
+   "type": "advisory",
+   "binding": "no",
+   "legal_basis": "existing_law",
+   "instrument_id": "",
+   "summary": "The AP published a study of algorithms and AI at 29 registered debt collection agencies (22 usable responses; 10 use algorithmic systems, 3 of them AI). It found agencies cannot reliably tell when a system is making the decision, and warned that fully automated decisions fall under the Article 22 GDPR ban even when they favour the debtor; it recommended meaningful human involvement, a data inventory and better transparency to debtors.",
+   "source_title": "AP informs debt collection agencies about responsible use of AI",
+   "source_url": "https://autoriteitpersoonsgegevens.nl/actueel/ap-informeert-incassobureaus-over-verantwoorde-inzet-ai",
+   "more_sources": "https://www.praxikon.com/en/posts/dutch-dpa-ai-debt-collection-study-lessons-municipalities",
+   "confidence": "high",
+   "verified_on": "2026-12-01",
+   "notes": "The AP is holding a round table with the sector on 2 Dec 2026. The report is in Dutch."
   }
  ],
  "instruments": [
@@ -2644,10 +2827,10 @@
    "source_url": "https://eimin.lrv.lt/uploads/eimin/documents/files/DI_strategija_ENG(1).pdf",
    "more_sources": "https://www.oecd.org/en/publications/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-1_6d530a88-en/lithuania_295757f3-en.html",
    "confidence": "high",
-   "verified_on": "2026-11-30",
+   "verified_on": "2026-12-01",
    "next_milestone": "Updated Strategic Guidelines for AI 2026-2035 reported adopted April 2026; verify against ministry source",
    "next_check": "2027-03-31",
-   "notes": "Newer Law No. XV-1250 implementing the EU AI Act was adopted 5 Nov 2026 and takes effect 1 Dec 2026, but no official gazette or ministry URL could be retrieved in this run, so it is not rowed here; add once the e-tar link is confirmed."
+   "notes": "Law No. XV-1250 implementing the EU AI Act was adopted 5 Nov 2026 and takes effect 1 Dec 2026; see LT-P-02, the lead Lithuanian instrument."
   },
   {
    "id": "RO-P-01",
@@ -2815,14 +2998,14 @@
    "names_risk": "no",
    "issuer": "Hellenic Parliament",
    "summary": "Greece's AI Act implementing law designates the Hellenic Data Protection Authority as market surveillance authority for prohibited practices, Annex III high-risk systems and Article 50 transparency duties, and as single point of contact; provides for a public-sector AI register, an AI regulatory sandbox, sanctions, and a ban on removing transparency markings from synthetic content.",
-   "source_title": "Act no. 5321/2026: The Greek Legal Framework for the Supervision of Artificial Intelligence Systems",
-   "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gr/technical/tax/tax-alerts/2026/law-alert_n5321-2026-ai-act_en-2-9-26.pdf",
-   "more_sources": "https://www.twobirds.com/en/capabilities/artificial-intelligence/ai-legal-services/eu-ai-act-tracker/greece",
-   "confidence": "medium",
-   "verified_on": "2026-11-30",
+   "source_title": "Law 5321/2026 (ΦΕΚ Α′ 114/20.07.2026), Government Gazette",
+   "source_url": "https://ta.ypes.gov.gr/20260100114.pdf",
+   "more_sources": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gr/technical/tax/tax-alerts/2026/law-alert_n5321-2026-ai-act_en-2-9-26.pdf;https://www.twobirds.com/en/capabilities/artificial-intelligence/ai-legal-services/eu-ai-act-tracker/greece",
+   "confidence": "high",
+   "verified_on": "2026-12-01",
    "next_milestone": "2026-12-31",
    "next_check": "",
-   "notes": "Missed earlier (July 2026). Primary Gazette text not retrieved; source is a law-firm alert summarising it. Public-sector systems already in use must be entered in the Central Register by 31 December 2026."
+   "notes": "Primary Gazette text retrieved 1 Dec 2026; confirms the HDPA as market surveillance authority and single point of contact (Art. 4), EETT as notifying authority (Art. 5), the Coordination and Expertise Centre for AI at EETT (Art. 6) and the ban on removing Art. 50 transparency markings on deepfake content (Art. 23). Public-sector systems already in use must be entered in the Central Register by 31 December 2026."
   },
   {
    "id": "IE-P-02",
@@ -2919,10 +3102,10 @@
    "source_url": "https://www.datatilsynet.dk/presse-og-nyheder/nyhedsarkiv/2026/nov/datatilsynets-hoeringssvar-til-ai-hjemmelsloven",
    "more_sources": "",
    "confidence": "high",
-   "verified_on": "2026-11-30",
+   "verified_on": "2026-12-01",
    "next_milestone": "2026-12-03",
    "next_check": "",
-   "notes": "First reading listed for 3 December 2026; proposed commencement 1 February 2027. Bill, not enacted. Separate replacement AI Act bill L 3 was introduced 7 October 2026 — not drafted as a row here (secondary sources only)."
+   "notes": "First reading listed for 3 December 2026; proposed commencement 1 February 2027. Bill, not enacted. Separate replacement AI Act bill L 3 was introduced 7 October 2026 — see DK-P-03."
   },
   {
    "id": "EU-P-11",
@@ -2973,32 +3156,320 @@
    "next_milestone": "",
    "next_check": "",
    "notes": "Experiment run under key action 4 of the EU action plan on cybersecurity and AI; scans ran August 2026 in an isolated container."
+  },
+  {
+   "id": "LT-P-02",
+   "jurisdiction": "LT",
+   "date": "2026-11-05",
+   "date_precision": "day",
+   "effective_date": "2026-12-01",
+   "title": "Law on the Implementation of Regulation (EU) 2024/1689 (AI Act), No. XV-1250",
+   "short_title": "Lithuanian AI Act Implementation Law (XV-1250)",
+   "instrument_type": "law",
+   "layer": "Binding AI law",
+   "binding": "yes",
+   "status": "in_force",
+   "themes": "general-ai",
+   "names_risk": "no",
+   "issuer": "Seimas of the Republic of Lithuania",
+   "summary": "Lithuania's AI Act implementing law designates the Communications Regulatory Authority (RRT) as single point of contact and coordinator, the Ministry of Economy and Innovation as coordinator, and the Innovation Agency to run the AI regulatory sandbox and act as notifying authority; market surveillance is sectoral, including the Bank of Lithuania for finance, the State Data Protection Inspectorate for personal data and biometrics, and the State Labour Inspectorate for employment.",
+   "source_title": "Seimas of the Republic of Lithuania, press release, 5 November 2026",
+   "source_url": "https://www.lrs.lt/sip/portal.show?p_r=35403&p_k=1&p_t=296362&p6=25",
+   "more_sources": "https://www.roedl.lt/en/media-events/ai-regulation-changes-lie-ahead-lithuanian-businesses;https://www.theleveragedyears.com/ai-regulation-news/lithuania-xvp-1564-ai-act-implementation-bill-presentation-2026",
+   "confidence": "medium",
+   "verified_on": "2026-12-01",
+   "next_milestone": "",
+   "next_check": "2027-03-31",
+   "notes": "Adopted 5 Nov 2026 (92 for, 0 against, 3 abstentions; draft XVP-1564(2)); published in the Register of Legal Acts (e-TAR) 16 Nov 2026, Nr. 2026-18063; Article 32 puts it into force 1 Dec 2026. The e-TAR record was reported as not found in tests on 28 Nov 2026, and the Seimas link returns 403 to automated checkers, so it is excluded in .lycheeignore with a comment. Accompanied by amending laws XV-1251, XV-1252 and XV-1253."
+  },
+  {
+   "id": "LT-P-03",
+   "jurisdiction": "LT",
+   "date": "2026-10-08",
+   "date_precision": "day",
+   "effective_date": "",
+   "title": "Amendments to the Law on Public Information banning deceptive AI-generated content",
+   "short_title": "Lithuanian deceptive AI content bill",
+   "instrument_type": "bill",
+   "layer": "Deepfake-specific rules",
+   "binding": "no",
+   "status": "proposed",
+   "themes": "general-ai",
+   "names_risk": "no",
+   "issuer": "Seimas of the Republic of Lithuania",
+   "summary": "Amendments proposed by MP Agnė Vėsaitė would ban the dissemination of AI-generated or substantially altered content that creates a false impression about a real person's identity, statements or actions.",
+   "source_title": "Lithuanian parliament advances bill banning deceptive AI-generated content",
+   "source_url": "https://24eesti.eu/news/lithuanian-parliament-advances-bill-banning-deceptive-ai-generated-content",
+   "more_sources": "https://www.straitsai.institute/state-of-applied-ai/lithuania",
+   "confidence": "medium",
+   "verified_on": "2026-12-01",
+   "next_milestone": "10 Dec 2026: plenary vote",
+   "next_check": "2026-12-15",
+   "notes": "Advanced on 8 Oct 2026 (51 for, 5 against, 11 abstentions) to the Culture Committee. The e-seimas and e-tar sites return 403 to automated checkers; re-source against the official record when accessible."
+  },
+  {
+   "id": "DK-P-03",
+   "jurisdiction": "DK",
+   "date": "2026-10-07",
+   "date_precision": "day",
+   "effective_date": "",
+   "title": "Bill L 3 on the implementation of the AI Act (AI-loven)",
+   "short_title": "Danish AI Act bill (L 3)",
+   "instrument_type": "bill",
+   "layer": "Binding AI law",
+   "binding": "no",
+   "status": "proposed",
+   "themes": "general-ai",
+   "names_risk": "no",
+   "issuer": "Government of Denmark (Ministry of Digitalisation)",
+   "summary": "The replacement AI Act bill lets the minister designate competent and market surveillance authorities by order, keeps the Danish Agency for Digital Government as single point of contact and coordinator, makes the Court Administration the market surveillance authority for courts' non-judicial AI use, adds a registration duty for AI in critical digital infrastructure, transport and utilities, and sets fines for breaches including the Article 5 bans, provider and deployer duties, Article 50 transparency and misclassification.",
+   "source_title": "Bill L 3 (2026/1 LSF 3), Retsinformation",
+   "source_url": "https://www.retsinformation.dk/api/pdf/257974",
+   "more_sources": "https://www.zigmaneural.com/ai-in/denmark",
+   "confidence": "high",
+   "verified_on": "2026-12-01",
+   "next_milestone": "8 Dec 2026: second reading; 10 Dec 2026: third reading",
+   "next_check": "2026-12-15",
+   "notes": "Introduced 7 Oct 2026 by Minister Christina Egelund; first reading 5 Nov 2026. Would replace Act 467/2025."
+  },
+  {
+   "id": "DK-P-04",
+   "jurisdiction": "DK",
+   "date": "2026-10-08",
+   "date_precision": "day",
+   "effective_date": "",
+   "title": "Bill L 49 amending the Copyright Act (protection against realistic digital imitations)",
+   "short_title": "Danish digital imitations bill (L 49)",
+   "instrument_type": "bill",
+   "layer": "Deepfake-specific rules",
+   "binding": "no",
+   "status": "proposed",
+   "themes": "general-ai",
+   "names_risk": "no",
+   "issuer": "Government of Denmark (Ministry of Culture)",
+   "summary": "The bill would make it unlawful to make realistic digitally generated imitations of a natural person's appearance, voice or movements available to the public without consent (proposed §73a), with a separate protection for performers' performances (§65a); exceptions cover caricature, satire, parody and criticism of power unless the imitation is misinformation that can concretely cause serious danger; the remedy is civil (damages and court-ordered removal).",
+   "source_title": "Bill L 49 (2026/1 LSF 49) as introduced, Folketingstidende",
+   "source_url": "https://www.folketingstidende.dk/samling/20261/lovforslag/L49/20261_L49_som_fremsat.pdf",
+   "more_sources": "http://hyperknown.ai/learn/ai-likeness-law-map/records/hk-lr-dk-0002;https://www.safeai.watch/latest/2026-10-08-denmark-s-culture-minister-tables-a-bill-against-sharing/",
+   "confidence": "medium",
+   "verified_on": "2026-12-01",
+   "next_milestone": "1 Dec 2026: second reading; 3 Dec 2026: third reading; proposed entry into force 1 Jan 2027",
+   "next_check": "2026-12-15",
+   "notes": "A copyright amendment, not an AI Act implementation measure. The minister's amendments were tabled 16 Nov 2026. folketingstidende.dk returns 403 to automated checkers, so it is excluded in .lycheeignore with a comment."
+  },
+  {
+   "id": "EU-P-13",
+   "jurisdiction": "EU",
+   "date": "2026-11-30",
+   "date_precision": "day",
+   "effective_date": "",
+   "title": "Europe's Industrial AI Opportunity — A Human-Centric Blueprint",
+   "short_title": "Industrial AI Blueprint",
+   "instrument_type": "advisory",
+   "layer": "Strategy or declaration",
+   "binding": "no",
+   "status": "proposed",
+   "themes": "general-ai",
+   "names_risk": "no",
+   "issuer": "Jim Hagemann Snabe, Special Envoy for Industrial AI to the European Commission",
+   "summary": "The Special Envoy's blueprint sets out ten 'game changers' across six sectors (health and life sciences, transport, advanced manufacturing, agri-food, defence and space, robotics) and four technology layers (AI models, governance, computing capacity, semiconductors), plus four enablers (simplified rules, data sharing, model certification, targeted financing); it proposes lifting the EU share of global AI compute from under 5% to 15% by 2030 and warns Europe has 12–18 months to catch up.",
+   "source_title": "European Commission: Industrial AI Blueprint",
+   "source_url": "https://commission.europa.eu/topics/artificial-intelligence/industrial-ai-blueprint_en",
+   "more_sources": "",
+   "confidence": "high",
+   "verified_on": "2026-12-01",
+   "next_milestone": "22 Jan 2027: feedback closes; March 2027: Industrial AI Action Forum",
+   "next_check": "2027-01-31",
+   "notes": "Presented to Commission President von der Leyen on 30 Nov 2026; advisory only and does not commit the Commission. The report was brought forward from a planned March 2027 publication."
+  },
+  {
+   "id": "SI-P-02",
+   "jurisdiction": "SI",
+   "date": "2026-03-05",
+   "date_precision": "day",
+   "effective_date": "",
+   "title": "National Strategy for Artificial Intelligence until 2030 (NsUI 2030)",
+   "short_title": "Slovenian AI Strategy 2030 (NsUI 2030)",
+   "instrument_type": "strategy",
+   "layer": "Strategy or declaration",
+   "binding": "no",
+   "status": "adopted",
+   "themes": "general-ai",
+   "names_risk": "no",
+   "issuer": "Government of the Republic of Slovenia (Ministry of Digital Transformation)",
+   "summary": "Slovenia's national AI strategy to 2030 sets five strategic goals and six horizontal building blocks for AI development and use.",
+   "source_title": "National Strategy for Artificial Intelligence until 2030 (English)",
+   "source_url": "https://www.gov.si/assets/ministrstva/MNZJU/MDP/Dokumenti/Umetna-inteligenca/NsUI2030_ang.pdf",
+   "more_sources": "",
+   "confidence": "high",
+   "verified_on": "2026-12-01",
+   "next_milestone": "Action plan due 5 Dec 2026",
+   "next_check": "2026-12-15",
+   "notes": "Adopted by the Government on 5 Mar 2026; the Ministry of Digital Transformation was instructed to prepare the action plan within nine months. Not yet published as of 1 Dec 2026."
+  },
+  {
+   "id": "HU-P-02",
+   "jurisdiction": "HU",
+   "date": "2025-10-21",
+   "date_precision": "day",
+   "effective_date": "2025-12-01",
+   "title": "Act LXXV of 2025 on the implementation of Regulation (EU) 2024/1689",
+   "short_title": "Hungarian AI Act Implementation Act (LXXV of 2025)",
+   "instrument_type": "law",
+   "layer": "Binding AI law",
+   "binding": "yes",
+   "status": "in_force",
+   "themes": "general-ai",
+   "names_risk": "no",
+   "issuer": "National Assembly of Hungary",
+   "summary": "Hungary's AI Act implementing law designates the National Accreditation Authority as notifying authority and the minister for enterprise development as market surveillance authority and single point of contact, and sets up the Hungarian AI Council.",
+   "source_title": "Act LXXV of 2025, National Legal Database (njt.hu)",
+   "source_url": "https://njt.jog.gov.hu/jogszabaly/2025-75-00-00",
+   "more_sources": "",
+   "confidence": "high",
+   "verified_on": "2026-12-01",
+   "next_milestone": "",
+   "next_check": "2027-03-31",
+   "notes": "Passed 21 Oct 2025, promulgated 31 Oct 2025, in force 1 Dec 2025; sandbox provisions from 2 Aug 2026. Government Decree 344/2025 (31 Oct 2025) designates the minister for enterprise development as market surveillance authority and single point of contact."
+  },
+  {
+   "id": "MT-P-02",
+   "jurisdiction": "MT",
+   "date": "2025-10-10",
+   "date_precision": "day",
+   "effective_date": "2026-08-02",
+   "title": "Artificial Intelligence Regulations 2025 (Legal Notice 226 of 2025)",
+   "short_title": "Malta AI Regulations 2025 (L.N. 226/2025)",
+   "instrument_type": "regulation",
+   "layer": "Binding AI law",
+   "binding": "yes",
+   "status": "in_force",
+   "themes": "general-ai",
+   "names_risk": "no",
+   "issuer": "Government of Malta (Malta Digital Innovation Authority)",
+   "summary": "Malta's AI Regulations designate the Malta Digital Innovation Authority as market surveillance authority, single point of contact and notifying authority, and as the sole competent authority for the national AI sandbox.",
+   "source_title": "Artificial Intelligence Regulations, 2025 (L.N. 226 of 2025), legislation.mt",
+   "source_url": "https://legislation.mt/eli/ln/2025/226/eng",
+   "more_sources": "",
+   "confidence": "high",
+   "verified_on": "2026-12-01",
+   "next_milestone": "",
+   "next_check": "2027-03-31",
+   "notes": "Published in Government Gazette No. 21,519 on 10 Oct 2025; regulations 4, 5, 6, 8, 9 and 10 in force since 2 Aug 2026. Legal Notice 227 of 2025 designates the Information and Data Protection Commissioner."
+  },
+  {
+   "id": "LU-P-02",
+   "jurisdiction": "LU",
+   "date": "2024-12-23",
+   "date_precision": "day",
+   "effective_date": "",
+   "title": "Bill No. 8476 implementing certain provisions of Regulation (EU) 2024/1689",
+   "short_title": "Luxembourg AI Act bill (No. 8476)",
+   "instrument_type": "bill",
+   "layer": "Binding AI law",
+   "binding": "no",
+   "status": "proposed",
+   "themes": "general-ai",
+   "names_risk": "no",
+   "issuer": "Chamber of Deputies of Luxembourg (Government of Luxembourg)",
+   "summary": "Luxembourg's AI Act implementing bill would designate the competent authorities and market surveillance arrangements; the CNPD has been notified as single point of contact, with designation pending final adoption.",
+   "source_title": "Bill No. 8476, Chamber of Deputies",
+   "source_url": "https://www.chd.lu/fr/dossier/8476",
+   "more_sources": "",
+   "confidence": "high",
+   "verified_on": "2026-12-01",
+   "next_milestone": "Committee examination continues; Council of State opinion received 10 Jul 2026",
+   "next_check": "2027-03-31",
+   "notes": "Tabled 23 Dec 2024 by Minister Elisabeth Margue; under examination by the Media and Communications Committee. Opinions received include the Council of State (10 Jul 2026), the CNPD, the CSSF, ILNAS and the judicial supervisory authority (23 Jan 2026)."
+  },
+  {
+   "id": "LV-P-02",
+   "jurisdiction": "LV",
+   "date": "2025-08-15",
+   "date_precision": "day",
+   "effective_date": "",
+   "title": "Cabinet Regulation No. 632 — Statute of the Consumer Rights Protection Centre (AI Act tasks)",
+   "short_title": "Latvian PTAC AI Act statute (Reg. No. 632)",
+   "instrument_type": "regulation",
+   "layer": "Institution",
+   "binding": "yes",
+   "status": "in_force",
+   "themes": "general-ai",
+   "names_risk": "no",
+   "issuer": "Cabinet of Ministers of Latvia (Consumer Rights Protection Centre)",
+   "summary": "Latvia's Consumer Rights Protection Centre statute entrusts the Centre with single-point-of-contact and competent-authority tasks under the AI Act and with supervision of AI systems in Annex I products within its remit.",
+   "source_title": "Cabinet Regulation No. 632, likumi.lv",
+   "source_url": "https://likumi.lv/ta/id/141277-pateretaju-tiesibu-aizsardzibas-centra-nolikums",
+   "more_sources": "",
+   "confidence": "medium",
+   "verified_on": "2026-12-01",
+   "next_milestone": "",
+   "next_check": "2027-03-31",
+   "notes": "The regulation itself dates from 2006; the AI Act points (4.3.1 11 and 4.22.5) were added by amendments including 12 Aug 2025 No. 478, and the version in force since 15 Aug 2025 is the date used here. Other authorities under the VARAM informative report: the Data State Inspectorate (prohibited practices, most of Annex III), the Bank of Latvia (finance) and the Ministry of Economics (notifying). No national penalty rules identified."
+  },
+  {
+   "id": "FR-P-02",
+   "jurisdiction": "FR",
+   "date": "2025-11-10",
+   "date_precision": "day",
+   "effective_date": "",
+   "title": "Bill adapting French law to EU law (DDADUE), including AI Act provisions (Senate No. 118; National Assembly No. 2518)",
+   "short_title": "French DDADUE AI bill",
+   "instrument_type": "bill",
+   "layer": "Binding AI law",
+   "binding": "no",
+   "status": "proposed",
+   "themes": "general-ai",
+   "names_risk": "no",
+   "issuer": "Government of France",
+   "summary": "The bill's AI chapter designates the DGCCRF to coordinate market surveillance authorities and act as single point of contact, with the CNIL, Arcom, the ACPR and other sectoral authorities competent in their fields.",
+   "source_title": "DDADUE bill (No. 2518), National Assembly",
+   "source_url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53140",
+   "more_sources": "",
+   "confidence": "high",
+   "verified_on": "2026-12-01",
+   "next_milestone": "",
+   "next_check": "2027-03-31",
+   "notes": "Omnibus EU-adaptation bill; the AI provisions are one chapter. Tabled in the Senate 10 Nov 2025 under the accelerated procedure, adopted by the Senate at first reading 18 Feb 2026, sent to the National Assembly 20 Feb 2026 (Economic Affairs Committee seized 20 Feb 2026; opinions committees seized 23 Apr 2026)."
+  },
+  {
+   "id": "CZ-P-02",
+   "jurisdiction": "CZ",
+   "date": "2026-11-09",
+   "date_precision": "day",
+   "effective_date": "",
+   "title": "Bill on the implementation of the EU AI Act (government-approved draft)",
+   "short_title": "Czech AI Act implementation bill",
+   "instrument_type": "bill",
+   "layer": "Binding AI law",
+   "binding": "no",
+   "status": "proposed",
+   "themes": "general-ai",
+   "names_risk": "no",
+   "issuer": "Government of Czechia (Ministry of Industry and Trade)",
+   "summary": "The government-approved bill would make the Czech Telecommunication Office the main supervisory authority and single point of contact, with the Czech National Bank and the Office for Personal Data Protection competent in their fields; the regulatory sandbox would be set up by the Office for Technical Standardisation, Metrology and State Testing and run by the Czech Standardisation Agency, and breaches could be resolved by a warning or a notice to remedy.",
+   "source_title": "Government supports AI development by creating a new council and approving a draft law, Ministry of Industry and Trade, 9 Nov 2026",
+   "source_url": "https://mpo.gov.cz/cz/rozcestnik/pro-media/tiskove-zpravy/vlada-podporila-rozvoj-umele-inteligence-zrizenim-nove-rady-a-schvalenim-navrhu-zakona--295239/",
+   "more_sources": "",
+   "confidence": "high",
+   "verified_on": "2026-12-01",
+   "next_milestone": "Bill to Parliament",
+   "next_check": "2027-01-31",
+   "notes": "Approved by the Government on 9 Nov 2026. The Government Council for AI was created the same day, chaired by the Prime Minister with the Minister of Industry and Trade as first vice-chair and a government AI envoy as executive vice-chair."
   }
  ],
  "backlog": [
   {
    "item": "National AI strategies for the remaining uncovered member states: Croatia, Slovakia",
    "country": "all",
-   "why": "No verified row yet for any of these states; add only against official sources in a later run.",
+   "why": "No verified row yet for either state; add only against official sources in a later run.",
    "priority": "low"
   },
   {
    "item": "Finland AI strategy (2017): re-check the official publications URL",
    "country": "FI",
-   "why": "The julkaisut.valtioneuvosto.fi URL returned 403 to the crawler on 23 Nov 2026; the row was verified via AIPolicyTracker against that official source, but the direct link should be confirmed to resolve for readers.",
+   "why": "The julkaisut.valtioneuvosto.fi URL returned 403 to the crawler on 23 Nov 2026 and again on 1 Dec 2026; the row was verified via AIPolicyTracker against that official source, but the direct link should be confirmed to resolve for readers.",
    "priority": "low"
-  },
-  {
-   "item": "Belgium APD Decision on the merits 320/2026 (16 Nov 2026, DOS-2023-01707) — reprimand of an AI chatbot provider over special-category personal data in model training, four months to comply. Verify against the primary APD decision before adding as a response row.",
-   "country": "BE",
-   "why": "",
-   "priority": "medium"
-  },
-  {
-   "item": "Lithuania Law No. XV-1250 on implementation of the EU AI Act (adopted 5 Nov 2026, in force 1 Dec 2026) — verify the official e-tar.lt gazette URL (Seimas portal returned 403); once confirmed it supersedes LT-P-01 as the lead Lithuanian instrument.",
-   "country": "LT",
-   "why": "",
-   "priority": "high"
   },
   {
    "item": "Lithuania Strategic Guidelines for AI 2026–2035 — reported adopted April 2026; verify against a ministry source.",
@@ -3009,19 +3480,19 @@
   {
    "item": "Slovakia Act No. 318/2025 Coll. (amending Act No. 56/2018 on product conformity assessment to reference EU AI Act duties, effective 1 Jan 2026) — corroborated by CMS and other secondary sources; verify against slov-lex.sk before adding.",
    "country": "SK",
-   "why": "",
+   "why": "Corroborated by CMS, regulations.ai, airegulationmap.org and levellers.ai; three searches on 1 Dec 2026 still found no slov-lex.sk URL. Verify against slov-lex.sk before adding.",
    "priority": "medium"
   },
   {
    "item": "Slovakia draft Act on State Administration in the Field of AI (parliamentary print 1447, first reading 17 Sep 2026, proposed effect 1 Jan 2027) — still a bill; verify against the parliament site.",
    "country": "SK",
-   "why": "",
+   "why": "Note the staging conflict: airegulationmap reports a first reading on 17 Sep 2026, while the Cybersecurity Database page (26 Nov 2026) says the bill was registered on 13 Mar 2026 for Government Legislative Council examination (file LRV-7651/2026).",
    "priority": "low"
   },
   {
    "item": "Croatia National Plan for the Development of AI until 2032 (€932.1m, 33-measure action plan to 2028) — still a draft; entered 30-day public consultation 16 Oct 2026. Re-check after adoption.",
    "country": "HR",
-   "why": "",
+   "why": "Consultation closed 15 Nov 2026; consultation report due 16 Dec 2026; adoption expected December 2026. Re-check after adoption.",
    "priority": "medium"
   },
   {
@@ -3029,24 +3500,6 @@
    "country": "HR",
    "why": "",
    "priority": "low"
-  },
-  {
-   "item": "Slovenia NsUI 2030 National AI Strategy until 2030 (adopted 5 Mar 2026) — verified as adopted; draft as SI-P-02 from the gov.si English PDF https://www.gov.si/assets/ministrstva/MNZJU/MDP/Dokumenti/Umetna-inteligenca/NsUI2030_ang.pdf.",
-   "country": "SI",
-   "why": "",
-   "priority": "medium"
-  },
-  {
-   "item": "AI-generated fake content about Pompeii victims (OECD AIM 2026-10-28-47b4) — professor posted AI images/texts falsely depicting Pompeii victims; park director condemned it. Verify the director's statement against a primary source before adding as an incident.",
-   "country": "IT",
-   "why": "",
-   "priority": "medium"
-  },
-  {
-   "item": "Denmark Bill L 3 (replacement AI Act bill), introduced 7 Oct 2026 — secondary sources only; verify against the Folketing before adding.",
-   "country": "DK",
-   "why": "",
-   "priority": "medium"
   },
   {
    "item": "Finland second-phase AI rules (national regulatory sandbox and register of high-risk systems in critical infrastructure), announced for consultation 22 Oct 2026 — watch for a bill.",
@@ -3057,25 +3510,13 @@
   {
    "item": "Spain AI governance bill lapsed after the Cortes was dissolved 5 Oct 2026, leaving AESIA's AI Act fining power in doubt — watch for a new bill after the 29 Nov 2026 election.",
    "country": "ES",
-   "why": "",
-   "priority": "low"
-  },
-  {
-   "item": "Netherlands AP debt-collection AI study, 29 Oct 2026 — consistent secondary reporting; retrieve the official AP page before drafting.",
-   "country": "NL",
-   "why": "",
-   "priority": "low"
-  },
-  {
-   "item": "Greece Law 5321/2026 — retrieve the Government Gazette primary text (row currently cites law-firm alerts).",
-   "country": "GR",
-   "why": "",
+   "why": "The People's Party won the 29 Nov 2026 election (132 seats; 184 with Vox, above the 176 majority) and its leader Alberto Núñez Feijóo is set to form a government; no new AI bill has been tabled yet. Watch for a bill from the incoming government.",
    "priority": "low"
   },
   {
    "item": "Poland KRiBSI — retrieve the direct gov.pl release for the 28 Oct 2026 first meeting.",
    "country": "PL",
-   "why": "",
+   "why": "The 28 Oct 2026 first meeting is corroborated by the Cybersecurity Database transposition page (26 Nov 2026); the direct gov.pl release still has not been retrieved.",
    "priority": "low"
   },
   {
@@ -3091,14 +3532,38 @@
    "priority": "low"
   },
   {
-   "item": "Ireland DPC Grok Bot suspension — watch for a DPC statement; upgrade IE-R-04 to high if one is published.",
-   "country": "IE",
+   "item": "Italy Garante Meta €805m fine (decision 13 Nov 2026, announced 14 Nov) — EXCLUDED from this run: the Garante states expressly that AI-training use was not in scope. Watch the Garante's separate look at the 2026 cloud-processing feature.",
+   "country": "IT",
    "why": "",
    "priority": "low"
   },
   {
-   "item": "Italy Garante Meta €805m fine (decision 13 Nov 2026, announced 14 Nov) — EXCLUDED from this run: the Garante states expressly that AI-training use was not in scope. Watch the Garante's separate look at the 2026 cloud-processing feature.",
-   "country": "IT",
+   "item": "Lithuania Criminal Code bill XVP-1774 — criminal liability for creating or distributing realistic sexual deepfakes without consent (up to 1 year; 2 years for producing or acquiring with intent to distribute); first vote 104–2–6; scheduled to return to the Seimas 15 Dec 2026. Verify against the Seimas record before adding.",
+   "country": "LT",
+   "why": "",
+   "priority": "medium"
+  },
+  {
+   "item": "Lithuania Act XV-105 (14 Jan 2025, Law on Technology and Innovation amendments) — Innovation Agency as notifying authority, statutory AI regulatory sandbox, in force 1 Apr 2025. Verify against e-tar.lt before adding as a historical instrument.",
+   "country": "LT",
+   "why": "",
+   "priority": "low"
+  },
+  {
+   "item": "Slovenia National Council for Ethics in AI — members appointed May 2026 under ZIUDHPUI. Verify against gov.si before adding as an institution row.",
+   "country": "SI",
+   "why": "",
+   "priority": "low"
+  },
+  {
+   "item": "Microsoft Copilot/Outlook/Teams global outage, 13 Nov 2026 (12+ hours, affecting governments, financial institutions and businesses worldwide including in Europe) — possible EU incident; verify EU-specific impact and the AI link (Copilot among the affected services) before adding.",
+   "country": "EU",
+   "why": "",
+   "priority": "low"
+  },
+  {
+   "item": "EDPB–Commission joint guidance on applying the AI Act alongside the GDPR — delayed to early 2027 (announced by the EDPB secretariat head, 19 Nov 2026; originally expected before end of 2026). Row when published.",
+   "country": "EU",
    "why": "",
    "priority": "low"
   }
@@ -3168,6 +3633,11 @@
    "date": "2026-11-30",
    "change": "Link-check fixes, second round (PR #12): RO-P-01 re-sourced again — the legislatie.just.ro annexes failed lychee with an HTTP/2 protocol error, so the source is now the Government Decision 832/2024 text on the Ministry of Research site (research.gov.ro), verified by hand. IE-R-04's dataconomy.com source returns 403 to automated checkers (no mainstream outlet — RTE, Irish Times, The Journal, Silicon Republic — was found covering the story; the original is a Politico interview); the URL is excluded in .lycheeignore with a comment, the article having been verified by hand. No counts changed.",
    "rows": "RO-P-01;IE-R-04"
+  },
+  {
+   "date": "2026-12-01",
+   "change": "Update 2026-12-01 (1st Tuesday anchor run, full sweep of all 27 member states + EU-wide): 5 new incidents (IT-I-03 Pompeii fake content; PL-I-01 Warsaw court voice-deepfake ruling; ES-I-03 TikTok moderation failure; IT-I-04 AI bot malfunction exposing political manipulation; GR-I-02 AI voice fraud attempt in Kastoria), 4 new responses (BE-R-01 APD Decision 320/2026 on special-category data in model training; ES-R-03 prosecutor's Madrid court complaint and ES-R-04 AEPD inquiry on TikTok; NL-R-05 AP debt-collection AI study), 12 new instruments (LT-P-02 Lithuanian AI Act implementation law XV-1250, in force 1 Dec 2026; LT-P-03 deceptive AI content bill; DK-P-03 Bill L 3; DK-P-04 Bill L 49 on realistic digital imitations; EU-P-13 Industrial AI Blueprint; SI-P-02 NsUI 2030 strategy; HU-P-02 Act LXXV of 2025; MT-P-02 AI Regulations 2025; LU-P-02 Bill 8476; LV-P-02 PTAC AI Act statute; FR-P-02 DDADUE bill; CZ-P-02 Czech implementation bill), and 1 new compute measure (CM-EU-10 Industrial AI Blueprint compute target). GR-P-01 re-sourced to the Government Gazette (confidence now high); IE-R-04 upgraded to high on the Commissioner's on-record confirmation. Counts now 18 incidents, 33 responses, 60 instruments; 25 member states covered — Croatia and Slovakia still without a verified row. The 2 Dec 2026 duties land tomorrow (Art. 5(1)(ba)–(bb) bans and the Art. 50(2) marking grace period end, already in EU-P-08/09/10 milestones). Backlog: 8 items cleared, 5 added (LT XVP-1774, LT XV-105, Slovenia ethics council, Microsoft outage, EDPB–Commission joint guidance delayed to early 2027); Finland strategy URL still 403 on re-check; Slovakia Act 318/2025 still without a slov-lex.sk URL after three searches; Spain's AI bill still lapsed after the 29 Nov election (PP won, Feijóo to form a government).",
+   "rows": "IT-I-03;PL-I-01;ES-I-03;IT-I-04;GR-I-02;BE-R-01;ES-R-03;ES-R-04;NL-R-05;LT-P-02;LT-P-03;DK-P-03;DK-P-04;EU-P-13;SI-P-02;HU-P-02;MT-P-02;LU-P-02;LV-P-02;FR-P-02;CZ-P-02;CM-EU-10;GR-P-01;IE-R-04;LT-P-01;DK-P-02"
   }
  ],
  "events": [

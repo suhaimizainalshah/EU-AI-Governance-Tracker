@@ -2,26 +2,14 @@
  {
   "item": "National AI strategies for the remaining uncovered member states: Croatia, Slovakia",
   "country": "all",
-  "why": "No verified row yet for any of these states; add only against official sources in a later run.",
+  "why": "No verified row yet for either state; add only against official sources in a later run.",
   "priority": "low"
  },
  {
   "item": "Finland AI strategy (2017): re-check the official publications URL",
   "country": "FI",
-  "why": "The julkaisut.valtioneuvosto.fi URL returned 403 to the crawler on 23 Nov 2026; the row was verified via AIPolicyTracker against that official source, but the direct link should be confirmed to resolve for readers.",
+  "why": "The julkaisut.valtioneuvosto.fi URL returned 403 to the crawler on 23 Nov 2026 and again on 1 Dec 2026; the row was verified via AIPolicyTracker against that official source, but the direct link should be confirmed to resolve for readers.",
   "priority": "low"
- },
- {
-  "item": "Belgium APD Decision on the merits 320/2026 (16 Nov 2026, DOS-2023-01707) — reprimand of an AI chatbot provider over special-category personal data in model training, four months to comply. Verify against the primary APD decision before adding as a response row.",
-  "country": "BE",
-  "why": "",
-  "priority": "medium"
- },
- {
-  "item": "Lithuania Law No. XV-1250 on implementation of the EU AI Act (adopted 5 Nov 2026, in force 1 Dec 2026) — verify the official e-tar.lt gazette URL (Seimas portal returned 403); once confirmed it supersedes LT-P-01 as the lead Lithuanian instrument.",
-  "country": "LT",
-  "why": "",
-  "priority": "high"
  },
  {
   "item": "Lithuania Strategic Guidelines for AI 2026–2035 — reported adopted April 2026; verify against a ministry source.",
@@ -32,19 +20,19 @@
  {
   "item": "Slovakia Act No. 318/2025 Coll. (amending Act No. 56/2018 on product conformity assessment to reference EU AI Act duties, effective 1 Jan 2026) — corroborated by CMS and other secondary sources; verify against slov-lex.sk before adding.",
   "country": "SK",
-  "why": "",
+  "why": "Corroborated by CMS, regulations.ai, airegulationmap.org and levellers.ai; three searches on 1 Dec 2026 still found no slov-lex.sk URL. Verify against slov-lex.sk before adding.",
   "priority": "medium"
  },
  {
   "item": "Slovakia draft Act on State Administration in the Field of AI (parliamentary print 1447, first reading 17 Sep 2026, proposed effect 1 Jan 2027) — still a bill; verify against the parliament site.",
   "country": "SK",
-  "why": "",
+  "why": "Note the staging conflict: airegulationmap reports a first reading on 17 Sep 2026, while the Cybersecurity Database page (26 Nov 2026) says the bill was registered on 13 Mar 2026 for Government Legislative Council examination (file LRV-7651/2026).",
   "priority": "low"
  },
  {
   "item": "Croatia National Plan for the Development of AI until 2032 (€932.1m, 33-measure action plan to 2028) — still a draft; entered 30-day public consultation 16 Oct 2026. Re-check after adoption.",
   "country": "HR",
-  "why": "",
+  "why": "Consultation closed 15 Nov 2026; consultation report due 16 Dec 2026; adoption expected December 2026. Re-check after adoption.",
   "priority": "medium"
  },
  {
@@ -52,24 +40,6 @@
   "country": "HR",
   "why": "",
   "priority": "low"
- },
- {
-  "item": "Slovenia NsUI 2030 National AI Strategy until 2030 (adopted 5 Mar 2026) — verified as adopted; draft as SI-P-02 from the gov.si English PDF https://www.gov.si/assets/ministrstva/MNZJU/MDP/Dokumenti/Umetna-inteligenca/NsUI2030_ang.pdf.",
-  "country": "SI",
-  "why": "",
-  "priority": "medium"
- },
- {
-  "item": "AI-generated fake content about Pompeii victims (OECD AIM 2026-10-28-47b4) — professor posted AI images/texts falsely depicting Pompeii victims; park director condemned it. Verify the director's statement against a primary source before adding as an incident.",
-  "country": "IT",
-  "why": "",
-  "priority": "medium"
- },
- {
-  "item": "Denmark Bill L 3 (replacement AI Act bill), introduced 7 Oct 2026 — secondary sources only; verify against the Folketing before adding.",
-  "country": "DK",
-  "why": "",
-  "priority": "medium"
  },
  {
   "item": "Finland second-phase AI rules (national regulatory sandbox and register of high-risk systems in critical infrastructure), announced for consultation 22 Oct 2026 — watch for a bill.",
@@ -80,25 +50,13 @@
  {
   "item": "Spain AI governance bill lapsed after the Cortes was dissolved 5 Oct 2026, leaving AESIA's AI Act fining power in doubt — watch for a new bill after the 29 Nov 2026 election.",
   "country": "ES",
-  "why": "",
-  "priority": "low"
- },
- {
-  "item": "Netherlands AP debt-collection AI study, 29 Oct 2026 — consistent secondary reporting; retrieve the official AP page before drafting.",
-  "country": "NL",
-  "why": "",
-  "priority": "low"
- },
- {
-  "item": "Greece Law 5321/2026 — retrieve the Government Gazette primary text (row currently cites law-firm alerts).",
-  "country": "GR",
-  "why": "",
+  "why": "The People's Party won the 29 Nov 2026 election (132 seats; 184 with Vox, above the 176 majority) and its leader Alberto Núñez Feijóo is set to form a government; no new AI bill has been tabled yet. Watch for a bill from the incoming government.",
   "priority": "low"
  },
  {
   "item": "Poland KRiBSI — retrieve the direct gov.pl release for the 28 Oct 2026 first meeting.",
   "country": "PL",
-  "why": "",
+  "why": "The 28 Oct 2026 first meeting is corroborated by the Cybersecurity Database transposition page (26 Nov 2026); the direct gov.pl release still has not been retrieved.",
   "priority": "low"
  },
  {
@@ -114,14 +72,38 @@
   "priority": "low"
  },
  {
-  "item": "Ireland DPC Grok Bot suspension — watch for a DPC statement; upgrade IE-R-04 to high if one is published.",
-  "country": "IE",
+  "item": "Italy Garante Meta €805m fine (decision 13 Nov 2026, announced 14 Nov) — EXCLUDED from this run: the Garante states expressly that AI-training use was not in scope. Watch the Garante's separate look at the 2026 cloud-processing feature.",
+  "country": "IT",
   "why": "",
   "priority": "low"
  },
  {
-  "item": "Italy Garante Meta €805m fine (decision 13 Nov 2026, announced 14 Nov) — EXCLUDED from this run: the Garante states expressly that AI-training use was not in scope. Watch the Garante's separate look at the 2026 cloud-processing feature.",
-  "country": "IT",
+  "item": "Lithuania Criminal Code bill XVP-1774 — criminal liability for creating or distributing realistic sexual deepfakes without consent (up to 1 year; 2 years for producing or acquiring with intent to distribute); first vote 104–2–6; scheduled to return to the Seimas 15 Dec 2026. Verify against the Seimas record before adding.",
+  "country": "LT",
+  "why": "",
+  "priority": "medium"
+ },
+ {
+  "item": "Lithuania Act XV-105 (14 Jan 2025, Law on Technology and Innovation amendments) — Innovation Agency as notifying authority, statutory AI regulatory sandbox, in force 1 Apr 2025. Verify against e-tar.lt before adding as a historical instrument.",
+  "country": "LT",
+  "why": "",
+  "priority": "low"
+ },
+ {
+  "item": "Slovenia National Council for Ethics in AI — members appointed May 2026 under ZIUDHPUI. Verify against gov.si before adding as an institution row.",
+  "country": "SI",
+  "why": "",
+  "priority": "low"
+ },
+ {
+  "item": "Microsoft Copilot/Outlook/Teams global outage, 13 Nov 2026 (12+ hours, affecting governments, financial institutions and businesses worldwide including in Europe) — possible EU incident; verify EU-specific impact and the AI link (Copilot among the affected services) before adding.",
+  "country": "EU",
+  "why": "",
+  "priority": "low"
+ },
+ {
+  "item": "EDPB–Commission joint guidance on applying the AI Act alongside the GDPR — delayed to early 2027 (announced by the EDPB secretariat head, 19 Nov 2026; originally expected before end of 2026). Row when published.",
+  "country": "EU",
   "why": "",
   "priority": "low"
  }
