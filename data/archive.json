@@ -1,19 +1,30 @@
 {
  "about": "Archived copies of this tracker's sources, in the Internet Archive's Wayback Machine. Updated by scripts/archive_sources.py.",
- "updated": "2026-11-30",
- "sources": 139,
- "archived": 119,
+ "updated": "2026-12-01",
+ "sources": 171,
+ "archived": 132,
  "links": {
   "http://digital.gov.pt/pt/documentos/resolucao-do-conselho-de-ministros-2-2026": {
    "checked": "2026-11-30",
    "attempts": 1,
    "error": "The target server returned a service unavailable error for http://digital.gov.pt/pt/documentos/resolucao-do-conselho-de-ministros-2-2026. (HTTP status=503)"
   },
+  "http://hyperknown.ai/learn/ai-likeness-law-map/records/hk-lr-dk-0002": {
+   "snapshot": "https://web.archive.org/web/20261201095153/https://hyperknown.ai/learn/ai-likeness-law-map/records/hk-lr-dk-0002",
+   "timestamp": "20261201095153",
+   "checked": "2026-12-01",
+   "how": "saved by this tracker"
+  },
   "http://www.imy.se/en/about-us/arkiv/nyhetsarkiv/police-unlawfully-used-facial-recognition-app/": {
    "snapshot": "https://web.archive.org/web/20261031094627/http://www.imy.se/en/about-us/arkiv/nyhetsarkiv/police-unlawfully-used-facial-recognition-app/",
    "timestamp": "20261031094627",
    "checked": "2026-11-26",
    "how": "already in the archive"
+  },
+  "https://24eesti.eu/news/lithuanian-parliament-advances-bill-banning-deceptive-ai-generated-content": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "<urlopen error timed out>"
   },
   "https://ai-hungary.com/files/e8/dd/e8dd79bd380a40c9890dd2fb01dd771b.pdf": {
    "snapshot": "https://web.archive.org/web/20251218134314/https://ai-hungary.com/files/e8/dd/e8dd79bd380a40c9890dd2fb01dd771b.pdf",
@@ -45,6 +56,12 @@
    "checked": "2026-11-30",
    "how": "saved by this tracker"
   },
+  "https://autoriteitpersoonsgegevens.nl/actueel/ap-informeert-incassobureaus-over-verantwoorde-inzet-ai": {
+   "snapshot": "https://web.archive.org/web/20261102212827/https://autoriteitpersoonsgegevens.nl/actueel/ap-informeert-incassobureaus-over-verantwoorde-inzet-ai",
+   "timestamp": "20261102212827",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
+  },
   "https://autoriteitpersoonsgegevens.nl/documenten/boete-belastingdienst-kinderopvangtoeslag": {
    "snapshot": "https://web.archive.org/web/20261029215803/https://autoriteitpersoonsgegevens.nl/documenten/boete-belastingdienst-kinderopvangtoeslag",
    "timestamp": "20261029215803",
@@ -75,11 +92,22 @@
    "checked": "2026-11-30",
    "how": "already in the archive"
   },
+  "https://commission.europa.eu/topics/artificial-intelligence/industrial-ai-blueprint_en": {
+   "snapshot": "https://web.archive.org/web/20261130204004/https://commission.europa.eu/topics/artificial-intelligence/industrial-ai-blueprint_en",
+   "timestamp": "20261130204004",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
+  },
   "https://commission.europa.eu/topics/competitiveness/competitiveness-coordination-tool-projects/ai-gigafactories_en": {
    "snapshot": "https://web.archive.org/web/20261104133329/https://commission.europa.eu/topics/competitiveness/competitiveness-coordination-tool-projects/ai-gigafactories_en",
    "timestamp": "20261104133329",
    "checked": "2026-11-26",
    "how": "already in the archive"
+  },
+  "https://cookiefines.eu/actions/19227/dpa-case-ai-00009-2026-warning-spain-2026?legal_regime=eu_gdpr&topic=data_subject_rights": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "<urlopen error timed out>"
   },
   "https://cyelcor.com/news/cyprus-national-ai-strategy-2032-approved-businesses/": {
    "snapshot": "https://web.archive.org/web/20261130055145/https://cyelcor.com/news/cyprus-national-ai-strategy-2032-approved-businesses/",
@@ -204,6 +232,11 @@
    "timestamp": "20261120185127",
    "checked": "2026-11-26",
    "how": "already in the archive"
+  },
+  "https://digitalnexus.pl/en/polska/lektor-jaroslaw-lukomski-wygral-z-firma-ktora-sklonowala-jego-glos-ai/": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "<urlopen error timed out>"
   },
   "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_203/IP_26_203_EN.pdf": {
    "snapshot": "https://web.archive.org/web/20260127210755/https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_203/IP_26_203_EN.pdf",
@@ -331,6 +364,18 @@
    "checked": "2026-11-30",
    "how": "already in the archive"
   },
+  "https://legislation.mt/eli/ln/2025/226/eng": {
+   "snapshot": "https://web.archive.org/web/20260328152544/https://legislation.mt/eli/ln/2025/226/eng",
+   "timestamp": "20260328152544",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
+  },
+  "https://likumi.lv/ta/id/141277-pateretaju-tiesibu-aizsardzibas-centra-nolikums": {
+   "snapshot": "https://web.archive.org/web/20211206093323/https://likumi.lv/ta/id/141277-pateretaju-tiesibu-aizsardzibas-centra-nolikums",
+   "timestamp": "20211206093323",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
+  },
   "https://linc.cnil.fr/en/rage-against-flock-surveillance-company-heart-controversies-united-states": {
    "checked": "2026-11-26",
    "attempts": 1,
@@ -370,6 +415,12 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://mpo.gov.cz/cz/rozcestnik/pro-media/tiskove-zpravy/vlada-podporila-rozvoj-umele-inteligence-zrizenim-nove-rady-a-schvalenim-navrhu-zakona--295239/": {
+   "snapshot": "https://web.archive.org/web/20261113070502/https://mpo.gov.cz/cz/rozcestnik/pro-media/tiskove-zpravy/vlada-podporila-rozvoj-umele-inteligence-zrizenim-nove-rady-a-schvalenim-navrhu-zakona--295239/",
+   "timestamp": "20261113070502",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
+  },
   "https://mpo.gov.cz/en/business/digital-economy/artificial-intelligence/": {
    "snapshot": "https://web.archive.org/web/20260903203648/https://mpo.gov.cz/en/business/digital-economy/artificial-intelligence/",
    "timestamp": "20260903203648",
@@ -382,11 +433,42 @@
    "checked": "2026-11-30",
    "how": "saved by this tracker"
   },
+  "https://njt.jog.gov.hu/jogszabaly/2025-75-00-00": {
+   "snapshot": "https://web.archive.org/web/20261020105225/https://njt.jog.gov.hu/jogszabaly/2025-75-00-00",
+   "timestamp": "20261020105225",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
+  },
   "https://oecd.ai/en/dashboards/policy-initiatives/ai-portugal-2030-national-strategy-for-ai-1250": {
    "snapshot": "https://web.archive.org/web/20251231120224/https://oecd.ai/en/dashboards/policy-initiatives/ai-portugal-2030-national-strategy-for-ai-1250",
    "timestamp": "20251231120224",
    "checked": "2026-11-26",
    "how": "already in the archive"
+  },
+  "https://oecd.ai/en/incidents/2026-10-28-47b4": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "<urlopen error timed out>"
+  },
+  "https://oecd.ai/en/incidents/2026-11-13-cd05": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "<urlopen error timed out>"
+  },
+  "https://oecd.ai/en/incidents/2026-11-13-d3ec": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "<urlopen error timed out>"
+  },
+  "https://oecd.ai/en/incidents/2026-11-14-1d0e": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  "https://oecd.ai/en/incidents/2026-11-14-647d": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "<urlopen error timed out>"
   },
   "https://oecd.ai/en/incidents/2026-11-24-0068": {
    "snapshot": "https://web.archive.org/web/20261130054648/https://oecd.ai/en/incidents/2026-11-24-0068",
@@ -394,11 +476,21 @@
    "checked": "2026-11-30",
    "how": "saved by this tracker"
   },
+  "https://particle.news/story/spains-electoral-board-upholds-pps-ai-video-and-rejects-rtve-complaint": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "<urlopen error timed out>"
+  },
   "https://pisrs.si/api/datoteke/integracije/393613844": {
    "snapshot": "https://web.archive.org/web/20251126033347/https://pisrs.si/api/datoteke/integracije/393613844",
    "timestamp": "20251126033347",
    "checked": "2026-11-30",
    "how": "already in the archive"
+  },
+  "https://ppc.land/tiktok-bans-devices-after-maldita-finds-child-abuse-posts-with-48m-views/": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "<urlopen error timed out>"
   },
   "https://regulations.ai/regulations/RAI-FI-NA-SUMMARY-2026": {
    "snapshot": "https://web.archive.org/web/20260414224725/https://regulations.ai/regulations/RAI-FI-NA-SUMMARY-2026",
@@ -411,6 +503,26 @@
    "timestamp": "20261130055041",
    "checked": "2026-11-30",
    "how": "saved by this tracker"
+  },
+  "https://ta.ypes.gov.gr/20260100114.pdf": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "<urlopen error timed out>"
+  },
+  "https://thecollabreport.com/spain-tiktok-suspension-child-safety-creators-brands": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  "https://thedpo.eu/en/decisions/336426d3-369c-4a3b-a995-d7d332f4fb22": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "<urlopen error timed out>"
+  },
+  "https://tholth.com/2026/10/29/pompeii-director-warns-against-misleading-ai-generated-content/": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "<urlopen error timed out>"
   },
   "https://warningshots.ai/i/spain-pp-deepfake-campaign-ad/": {
    "snapshot": "https://web.archive.org/web/20261130054400/https://warningshots.ai/i/spain-pp-deepfake-campaign-ad/",
@@ -436,6 +548,12 @@
    "checked": "2026-11-30",
    "how": "already in the archive"
   },
+  "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53140": {
+   "snapshot": "https://web.archive.org/web/20261127170514/https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53140",
+   "timestamp": "20261127170514",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
+  },
   "https://www.autoriteitpersoonsgegevens.nl/actueel/boete-belastingdienst-voor-zwarte-lijst-fsv": {
    "snapshot": "https://web.archive.org/web/20261031100415/https://www.autoriteitpersoonsgegevens.nl/actueel/boete-belastingdienst-voor-zwarte-lijst-fsv",
    "timestamp": "20261031100415",
@@ -447,6 +565,12 @@
    "timestamp": "20261126010237",
    "checked": "2026-11-30",
    "how": "already in the archive"
+  },
+  "https://www.autoriteprotectiondonnees.be/publications/decision-quant-au-fond-n0-320-2026-du-16-novembre-2026.pdf": {
+   "snapshot": "https://web.archive.org/web/20261201095708/https://www.autoriteprotectiondonnees.be/publications/decision-quant-au-fond-n0-320-2026-du-16-novembre-2026.pdf",
+   "timestamp": "20261201095708",
+   "checked": "2026-12-01",
+   "how": "saved by this tracker"
   },
   "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-18911": {
    "snapshot": "https://web.archive.org/web/20261028184802/https://www.boe.es/buscar/doc.php?id=BOE-A-2023-18911",
@@ -470,6 +594,12 @@
    "snapshot": "https://web.archive.org/web/20261125104814/https://www.cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex",
    "timestamp": "20261125104814",
    "checked": "2026-11-30",
+   "how": "already in the archive"
+  },
+  "https://www.chd.lu/fr/dossier/8476": {
+   "snapshot": "https://web.archive.org/web/20260729234303/https://www.chd.lu/fr/dossier/8476",
+   "timestamp": "20260729234303",
+   "checked": "2026-12-01",
    "how": "already in the archive"
   },
   "https://www.cnil.fr/en/sanction-app-cookies-fnac": {
@@ -596,6 +726,12 @@
    "attempts": 1,
    "error": "Save Page Now did not confirm a copy (HTTP 401)"
   },
+  "https://www.folketingstidende.dk/samling/20261/lovforslag/L49/20261_L49_som_fremsat.pdf": {
+   "snapshot": "https://web.archive.org/web/20261009074128/https://www.folketingstidende.dk/samling/20261/lovforslag/L49/20261_L49_som_fremsat.pdf",
+   "timestamp": "20261009074128",
+   "checked": "2026-12-01",
+   "how": "already in the archive"
+  },
   "https://www.garanteprivacy.it/garante/doc.jsp?ID=10097450": {
    "checked": "2026-11-26",
    "attempts": 1,
@@ -673,6 +809,11 @@
    "checked": "2026-11-30",
    "how": "saved by this tracker"
   },
+  "https://www.jdsupra.com/legalnews/belgian-dpa-says-legitimate-interests-5118231/": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "<urlopen error timed out>"
+  },
   "https://www.ki-strategie-deutschland.de/": {
    "snapshot": "https://web.archive.org/web/20261124075550/https://www.ki-strategie-deutschland.de/",
    "timestamp": "20261124075550",
@@ -696,6 +837,11 @@
    "timestamp": "20230523104237",
    "checked": "2026-11-26",
    "how": "already in the archive"
+  },
+  "https://www.lrs.lt/sip/portal.show?p_r=35403&p_k=1&p_t=296362&p6=25": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   "https://www.mlex.com/mlex/articles/2551580/x-suspends-ai-agents-use-of-data-to-train-grok-after-irish-dpc-intervenes": {
    "snapshot": "https://web.archive.org/web/20261130060326/https://www.mlex.com/mlex/articles/2551580/x-suspends-ai-agents-use-of-data-to-train-grok-after-irish-dpc-intervenes",
@@ -743,6 +889,11 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://www.praxikon.com/en/posts/dutch-dpa-ai-debt-collection-study-lessons-municipalities": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "<urlopen error timed out>"
+  },
   "https://www.recht.bund.de/eli/bund/bgbl-1/2026/223": {
    "checked": "2026-11-30",
    "attempts": 1,
@@ -766,11 +917,38 @@
    "checked": "2026-11-30",
    "how": "already in the archive"
   },
+  "https://www.retsinformation.dk/api/pdf/257974": {
+   "snapshot": "https://web.archive.org/web/20261201094931/https://www.retsinformation.dk/api/pdf/257974",
+   "timestamp": "20261201094931",
+   "checked": "2026-12-01",
+   "how": "saved by this tracker"
+  },
+  "https://www.roedl.lt/en/media-events/ai-regulation-changes-lie-ahead-lithuanian-businesses": {
+   "snapshot": "https://web.archive.org/web/20261201094416/https://www.roedl.lt/en/media-events/ai-regulation-changes-lie-ahead-lithuanian-businesses",
+   "timestamp": "20261201094416",
+   "checked": "2026-12-01",
+   "how": "saved by this tracker"
+  },
+  "https://www.safeai.watch/latest/2026-10-08-denmark-s-culture-minister-tables-a-bill-against-sharing/": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "<urlopen error timed out>"
+  },
   "https://www.service-public.gouv.fr/particuliers/actualites/A15186": {
    "snapshot": "https://web.archive.org/web/20261024161310/https://www.service-public.gouv.fr/particuliers/actualites/A15186",
    "timestamp": "20261024161310",
    "checked": "2026-11-30",
    "how": "already in the archive"
+  },
+  "https://www.straitsai.institute/state-of-applied-ai/lithuania": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "<urlopen error timed out>"
+  },
+  "https://www.theleveragedyears.com/ai-regulation-news/lithuania-xvp-1564-ai-act-implementation-bill-presentation-2026": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "<urlopen error timed out>"
   },
   "https://www.theregister.com/security/2026/11/13/quantum-systems-drones-back-in-the-air-after-malware-scare/5309658": {
    "snapshot": "https://web.archive.org/web/20261129024303/https://www.theregister.com/security/2026/11/13/quantum-systems-drones-back-in-the-air-after-malware-scare/5309658",
@@ -807,6 +985,11 @@
    "timestamp": "20261130054237",
    "checked": "2026-11-30",
    "how": "saved by this tracker"
+  },
+  "https://www.zigmaneural.com/ai-in/denmark": {
+   "checked": "2026-12-01",
+   "attempts": 1,
+   "error": "<urlopen error timed out>"
   }
  }
 }
