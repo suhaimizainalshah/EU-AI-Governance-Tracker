@@ -463,8 +463,31 @@ if (DATA && DATA.meta && DATA.meta.preview) {            // a pull-request previ
     'Policy stack': ['cmp-stack', 'Table: which layers of policy exist in each place.'],
     'Speed of official response': ['cmp-speed', 'Table: days from the first public record to the first official action.'],
     'Coverage by place': ['cmp-coverage', 'Table: cases, responses and policies recorded for each place.'],
+    'Market surveillance authorities': ['cmp-msa', 'Table: the designated market surveillance authority in each place, and whether the designation is in force.'],
     'Policies by layer': ['cmp-layers', 'Table: how many policies sit in each layer.']
   };
+  /* Market surveillance authorities: the lead body named in each place's
+   * market-surveillance instrument, from that instrument's summary. Where
+   * the summary names several authorities, the lead/central one is shown
+   * and the linked row carries the detail. Update this map when a new
+   * place gains a market-surveillance instrument. */
+  var MSA_AUTHORITY = {
+    DE: 'Bundesnetzagentur (Federal Network Agency)', // DE-P-02
+    DK: 'Designation by ministerial order', // DK-P-03: no single authority named yet
+    ES: 'AESIA (Spanish AI Supervision Agency)', // ES-P-01
+    FI: 'Sectoral authorities (Traficom coordinating)', // FI-P-02
+    FR: 'DGCCRF (coordinating); sectoral authorities', // FR-P-02
+    GR: 'Hellenic Data Protection Authority', // GR-P-01
+    HU: 'Minister for Enterprise Development', // HU-P-02
+    IE: 'AI Office of Ireland (coordinating); distributed MSAs', // IE-P-02
+    IT: 'National Cybersecurity Agency (ACN)', // IT-P-03
+    LT: 'Sectoral authorities (RRT coordinating)', // LT-P-02
+    LU: 'CNPD (designation pending)', // LU-P-02
+    MT: 'Malta Digital Innovation Authority (MDIA)', // MT-P-02
+    PL: 'KRiBSI', // PL-P-02
+    SI: 'Five sectoral authorities (AKOS single point of contact)' // SI-P-01
+  };
+  var MSA_STATUS = { in_force: 'In force', proposed: 'Bill', draft: 'Draft' };
   function foldSaved(id, dflt) { try { var v = sessionStorage.getItem('fold:' + id); return v === null ? dflt : v === '1'; } catch (e) { return dflt; } }
   function foldSave(id, open) { try { sessionStorage.setItem('fold:' + id, open ? '1' : '0'); } catch (e) {} }
   function foldCompare(root, mountChart) {
@@ -509,6 +532,28 @@ if (DATA && DATA.meta && DATA.meta.preview) {            // a pull-request previ
       html += '<tr><td>' + esc(v.name) + ' (' + esc(c) + ')</td><td>' + v.incidents + '</td><td>' + v.incidents_with_response + '</td><td>' + v.responses + '</td><td>' + v.binding + '</td><td>' + v.instruments + '</td><td>' + v.total + '</td></tr>';
     });
     html += '</tbody></table></div><p class="hint">Zero is a finding, not a gap in the sweep: a place with no verified entry simply has none yet. Unsure items are in the backlog, never in the data.</p></section>';
+    /* Market surveillance authorities, computed from the instruments at
+     * render time: an instrument counts when it names market surveillance
+     * in its title or summary. This tracks designation, not resourcing. */
+    var msaByPlace = {};
+    DATA.instruments.forEach(function (p) {
+      if (p.jurisdiction === 'EU') return;
+      if ((p.title + ' ' + p.summary).toLowerCase().indexOf('surveillance') < 0) return;
+      if (!msaByPlace[p.jurisdiction]) msaByPlace[p.jurisdiction] = p;
+    });
+    var msaCodes = (DATA.places || []).filter(function (pl) { return pl.code !== 'EU'; })
+      .map(function (pl) { return pl.code; })
+      .sort(function (a, b) { return PLACE_NAMES[a].localeCompare(PLACE_NAMES[b]); });
+    html += '<section class="panel"><h2>Market surveillance authorities</h2><div class="tablewrap"><table class="data"><thead><tr><th>Place</th><th>Authority</th><th>Status</th><th>Source</th></tr></thead><tbody>';
+    msaCodes.forEach(function (c) {
+      var p = msaByPlace[c];
+      if (p) {
+        html += '<tr><td>' + esc(PLACE_NAMES[c]) + ' (' + esc(c) + ')</td><td>' + esc(MSA_AUTHORITY[c] || 'See linked row') + '</td><td>' + esc(MSA_STATUS[p.status] || p.status) + '</td><td><a href="#tab=policies&row=' + esc(p.id) + '">' + esc(p.id) + '</a></td></tr>';
+      } else {
+        html += '<tr><td>' + esc(PLACE_NAMES[c]) + ' (' + esc(c) + ')</td><td>—</td><td>Not tracked</td><td>—</td></tr>';
+      }
+    });
+    html += '</tbody></table></div><p class="hint">“Not tracked” means the tracker has no verified market surveillance record for that place yet — not that no authority exists. The table tracks designation, not staffing or budgets: an authority being named in law is not the same as it being resourced.</p></section>';
     var byLayer = {};
     DATA.instruments.forEach(function (p) { byLayer[p.layer] = (byLayer[p.layer] || 0) + 1; });
     html += '<section class="panel"><h2>Policies by layer</h2><div class="tablewrap"><table class="data"><thead><tr><th>Layer</th><th>Policies</th></tr></thead><tbody>';
