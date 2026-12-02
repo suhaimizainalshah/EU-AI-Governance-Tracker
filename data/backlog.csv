@@ -17,3 +17,30 @@ Lithuania Criminal Code bill XVP-1774 — criminal liability for creating or dis
 Slovenia National Council for Ethics in AI — members appointed May 2026 under ZIUDHPUI. Verify against gov.si before adding as an institution row.,SI,,low
 "Microsoft Copilot/Outlook/Teams global outage, 13 Nov 2026 (12+ hours, affecting governments, financial institutions and businesses worldwide including in Europe) — possible EU incident; verify EU-specific impact and the AI link (Copilot among the affected services) before adding.",EU,,low
 "EDPB–Commission joint guidance on applying the AI Act alongside the GDPR — delayed to early 2027 (announced by the EDPB secretariat head, 19 Nov 2026; originally expected before end of 2026). Row when published.",EU,,low
+Austria draft AI implementation act (KI-Durchfuhrungsgesetz) — reported in interministerial coordination as of June 2026; no draft published.,AT,Chancellor's reply 5056/AB to parliamentary question 5639/J was not retrieved directly in this pass.,low
+"Austrian Data Protection Authority circular on AI, 14 January 2026 — reported by secondary trackers; verify against the DSB source.",AT,,low
+"Belgium AI Act governance bill formally designating BIPT as market surveillance authority — announced, expected first half of 2027; no bill tabled yet.",BE,"Minister Vanessa Matz told the Chamber's Economy Committee on 6 October 2026 that Belgium has not yet made the formal designation (reported; Chamber record not retrieved). The federal government agreement of 31 January 2025 names BIPT for AI Act control, but that is policy, not a statutory designation.",low
+"Bulgaria bill 52-654-01-151 on the use and development of AI — rejected in committee 4 November 2026 (5 in favour, 9 abstentions); verify against the parliament.bg record.",BG,Rejection reported by BTA via secondary summaries; the National Assembly bill page could not be retrieved cleanly.,low
+"Bulgaria government AI implementing law — in preparation, listed in the Council of Ministers legislative programme July–December 2026.",BG,Programme entry and draft text not retrieved directly.,low
+Bulgaria Council of Ministers Decision No. 398 of 18 June 2025 designating seven Article 77 fundamental-rights bodies.,BG,Consistently reported; Council portal record not retrieved directly. Not an MSA designation in any case.,low
+Cyprus Council of Ministers Decision No. 97.539 (22 January 2025) — decision number not verified against a primary source.,CY,Designation itself verified via ai.cy and the Commission; the number comes from a law-firm summary.,low
+Cyprus draft Artificial Intelligence Law of 2026 — public consultation 16 August–16 September 2026; confirm dates against the e-Consultation platform and watch for enactment.,CY,,low
+Cyprus National AI Strategy 2032 — reported adopted/presented autumn 2026; verify against a primary source.,CY,,low
+Portugal formal designation diploma for ANACOM under Article 70 — no Council of Ministers resolution or law found in Diario da Republica.,PT,,medium
+Portugal AI Act execution/penalties bill — no bill before parliament verified.,PT,,low
+"ANACOM AI-literacy guidance, final version — only the draft consultation (contributions until 1 June 2026) is evidenced, via secondary sources.",PT,,low
+"ANACOM regulatory sandbox — tasked, not yet operating.",PT,,low
+Romania national AI Act implementing legislation — still being drafted; ANCOM confirms enforcement powers await its entry into force.,RO,,medium
+Sweden successor to the interim AI Act assignment from 1 January 2027 — whether the role transfers to the Swedish Digitalisation Authority is unconfirmed.,SE,Critical January check: the interim assignment expires 31 December 2026 and PTS merges into the Swedish Digitalisation Authority on 1 January 2027.,medium
+"Sweden permanent supplementary AI Act law (SOU 2025:101, delivered 6 October 2025) — no government bill to the Riksdag located.",SE,,low
+"PTS AI regulatory sandbox — tasked, not yet operating (due 2 August 2027).",SE,,low
+"Estonia AI Act implementing act (naming TTJA, fixing penalties, creating the regulatory sandbox) — in preparation; no bill number or draft found.",EE,,medium
+Estonia exact date of notification of TTJA to the Commission — not published.,EE,7 September 2026 is the earliest dated Commission list version showing TTJA.,low
+"Estonia Ministry of Justice and Digital Affairs guidance on Article 50, reported issued 5 August 2026 — seen only in a secondary tracker.",EE,,low
+"Latvia binding instrument for the sectoral market surveillance roles in the 25 February 2025 Cabinet information report (Data State Inspectorate, Bank of Latvia and others).",LV,The plan is verified; no amending statute or regulation for those bodies was found.,low
+Netherlands Council of State advice on the Uitvoeringswet AI-verordening — expected before submission to parliament.,NL,,low
+"Netherlands joint RDI/AP recommendation on AI supervision — mentioned by a law-firm tracker, not verified from a primary source.",NL,,low
+Czechia submission of the AI Act implementation bill to the Chamber of Deputies — check psp.cz at the next run.,CZ,Also date of the first meeting of the Government Council for AI (established 9 November 2026).,low
+"First enforcement action under the AI Act in any of the eleven states in this pass (AT, BE, BG, CY, CZ, EE, LV, NL, PT, RO, SE) — none found as of 2 December 2026.",all,,low
+Commission Article 50 guidelines published in the Official Journal as C/2026/6005 (claimed 12 November 2026) — verify against EUR-Lex before rowing; the July guidelines are already rowed as EU-P-09.,EU,Direct EUR-Lex fetch failed in this session.,low
+BIPT draft strategic plan 2027–2029 — reported as describing AI supervision responsibilities as in the process of being assigned; verify against the plan PDF.,BE,Consultation page verified; the plan itself was not opened.,low

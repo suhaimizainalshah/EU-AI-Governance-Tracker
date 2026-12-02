@@ -472,8 +472,11 @@ if (DATA && DATA.meta && DATA.meta.preview) {            // a pull-request previ
    * and the linked row carries the detail. Update this map when a new
    * place gains a market-surveillance instrument. */
   var MSA_AUTHORITY = {
+    CY: 'Commissioner of Communications; Data Protection Commissioner (certain Annex III)', // CY-P-02
+    CZ: 'Czech Telecommunication Office (ČTÚ)', // CZ-P-02
     DE: 'Bundesnetzagentur (Federal Network Agency)', // DE-P-02
     DK: 'Designation by ministerial order', // DK-P-03: no single authority named yet
+    EE: 'Consumer Protection and Technical Regulatory Authority (TTJA)', // EE-P-02
     ES: 'AESIA (Spanish AI Supervision Agency)', // ES-P-01
     FI: 'Sectoral authorities (Traficom coordinating)', // FI-P-02
     FR: 'DGCCRF (coordinating); sectoral authorities', // FR-P-02
@@ -483,8 +486,13 @@ if (DATA && DATA.meta && DATA.meta.preview) {            // a pull-request previ
     IT: 'National Cybersecurity Agency (ACN)', // IT-P-03
     LT: 'Sectoral authorities (RRT coordinating)', // LT-P-02
     LU: 'CNPD (designation pending)', // LU-P-02
+    LV: 'Consumer Rights Protection Centre (PTAC)', // LV-P-02
     MT: 'Malta Digital Innovation Authority (MDIA)', // MT-P-02
+    NL: 'Ten sectoral authorities (AP coordinating; RDI single point of contact)', // NL-P-02
     PL: 'KRiBSI', // PL-P-02
+    PT: 'ANACOM (coordinating 14 sectoral authorities)', // PT-P-03
+    RO: 'ANCOM (with sectoral authorities)', // RO-P-02
+    SE: 'PTS (coordinating); IMY, Finansinspektionen, Läkemedelsverket', // SE-P-03
     SI: 'Five sectoral authorities (AKOS single point of contact)' // SI-P-01
   };
   var MSA_STATUS = { in_force: 'In force', proposed: 'Bill', draft: 'Draft' };

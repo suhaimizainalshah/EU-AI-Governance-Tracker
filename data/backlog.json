@@ -106,5 +106,167 @@
   "country": "EU",
   "why": "",
   "priority": "low"
+ },
+ {
+  "item": "Austria draft AI implementation act (KI-Durchfuhrungsgesetz) — reported in interministerial coordination as of June 2026; no draft published.",
+  "country": "AT",
+  "why": "Chancellor's reply 5056/AB to parliamentary question 5639/J was not retrieved directly in this pass.",
+  "priority": "low"
+ },
+ {
+  "item": "Austrian Data Protection Authority circular on AI, 14 January 2026 — reported by secondary trackers; verify against the DSB source.",
+  "country": "AT",
+  "why": "",
+  "priority": "low"
+ },
+ {
+  "item": "Belgium AI Act governance bill formally designating BIPT as market surveillance authority — announced, expected first half of 2027; no bill tabled yet.",
+  "country": "BE",
+  "why": "Minister Vanessa Matz told the Chamber's Economy Committee on 6 October 2026 that Belgium has not yet made the formal designation (reported; Chamber record not retrieved). The federal government agreement of 31 January 2025 names BIPT for AI Act control, but that is policy, not a statutory designation.",
+  "priority": "low"
+ },
+ {
+  "item": "Bulgaria bill 52-654-01-151 on the use and development of AI — rejected in committee 4 November 2026 (5 in favour, 9 abstentions); verify against the parliament.bg record.",
+  "country": "BG",
+  "why": "Rejection reported by BTA via secondary summaries; the National Assembly bill page could not be retrieved cleanly.",
+  "priority": "low"
+ },
+ {
+  "item": "Bulgaria government AI implementing law — in preparation, listed in the Council of Ministers legislative programme July–December 2026.",
+  "country": "BG",
+  "why": "Programme entry and draft text not retrieved directly.",
+  "priority": "low"
+ },
+ {
+  "item": "Bulgaria Council of Ministers Decision No. 398 of 18 June 2025 designating seven Article 77 fundamental-rights bodies.",
+  "country": "BG",
+  "why": "Consistently reported; Council portal record not retrieved directly. Not an MSA designation in any case.",
+  "priority": "low"
+ },
+ {
+  "item": "Cyprus Council of Ministers Decision No. 97.539 (22 January 2025) — decision number not verified against a primary source.",
+  "country": "CY",
+  "why": "Designation itself verified via ai.cy and the Commission; the number comes from a law-firm summary.",
+  "priority": "low"
+ },
+ {
+  "item": "Cyprus draft Artificial Intelligence Law of 2026 — public consultation 16 August–16 September 2026; confirm dates against the e-Consultation platform and watch for enactment.",
+  "country": "CY",
+  "why": "",
+  "priority": "low"
+ },
+ {
+  "item": "Cyprus National AI Strategy 2032 — reported adopted/presented autumn 2026; verify against a primary source.",
+  "country": "CY",
+  "why": "",
+  "priority": "low"
+ },
+ {
+  "item": "Portugal formal designation diploma for ANACOM under Article 70 — no Council of Ministers resolution or law found in Diario da Republica.",
+  "country": "PT",
+  "why": "",
+  "priority": "medium"
+ },
+ {
+  "item": "Portugal AI Act execution/penalties bill — no bill before parliament verified.",
+  "country": "PT",
+  "why": "",
+  "priority": "low"
+ },
+ {
+  "item": "ANACOM AI-literacy guidance, final version — only the draft consultation (contributions until 1 June 2026) is evidenced, via secondary sources.",
+  "country": "PT",
+  "why": "",
+  "priority": "low"
+ },
+ {
+  "item": "ANACOM regulatory sandbox — tasked, not yet operating.",
+  "country": "PT",
+  "why": "",
+  "priority": "low"
+ },
+ {
+  "item": "Romania national AI Act implementing legislation — still being drafted; ANCOM confirms enforcement powers await its entry into force.",
+  "country": "RO",
+  "why": "",
+  "priority": "medium"
+ },
+ {
+  "item": "Sweden successor to the interim AI Act assignment from 1 January 2027 — whether the role transfers to the Swedish Digitalisation Authority is unconfirmed.",
+  "country": "SE",
+  "why": "Critical January check: the interim assignment expires 31 December 2026 and PTS merges into the Swedish Digitalisation Authority on 1 January 2027.",
+  "priority": "medium"
+ },
+ {
+  "item": "Sweden permanent supplementary AI Act law (SOU 2025:101, delivered 6 October 2025) — no government bill to the Riksdag located.",
+  "country": "SE",
+  "why": "",
+  "priority": "low"
+ },
+ {
+  "item": "PTS AI regulatory sandbox — tasked, not yet operating (due 2 August 2027).",
+  "country": "SE",
+  "why": "",
+  "priority": "low"
+ },
+ {
+  "item": "Estonia AI Act implementing act (naming TTJA, fixing penalties, creating the regulatory sandbox) — in preparation; no bill number or draft found.",
+  "country": "EE",
+  "why": "",
+  "priority": "medium"
+ },
+ {
+  "item": "Estonia exact date of notification of TTJA to the Commission — not published.",
+  "country": "EE",
+  "why": "7 September 2026 is the earliest dated Commission list version showing TTJA.",
+  "priority": "low"
+ },
+ {
+  "item": "Estonia Ministry of Justice and Digital Affairs guidance on Article 50, reported issued 5 August 2026 — seen only in a secondary tracker.",
+  "country": "EE",
+  "why": "",
+  "priority": "low"
+ },
+ {
+  "item": "Latvia binding instrument for the sectoral market surveillance roles in the 25 February 2025 Cabinet information report (Data State Inspectorate, Bank of Latvia and others).",
+  "country": "LV",
+  "why": "The plan is verified; no amending statute or regulation for those bodies was found.",
+  "priority": "low"
+ },
+ {
+  "item": "Netherlands Council of State advice on the Uitvoeringswet AI-verordening — expected before submission to parliament.",
+  "country": "NL",
+  "why": "",
+  "priority": "low"
+ },
+ {
+  "item": "Netherlands joint RDI/AP recommendation on AI supervision — mentioned by a law-firm tracker, not verified from a primary source.",
+  "country": "NL",
+  "why": "",
+  "priority": "low"
+ },
+ {
+  "item": "Czechia submission of the AI Act implementation bill to the Chamber of Deputies — check psp.cz at the next run.",
+  "country": "CZ",
+  "why": "Also date of the first meeting of the Government Council for AI (established 9 November 2026).",
+  "priority": "low"
+ },
+ {
+  "item": "First enforcement action under the AI Act in any of the eleven states in this pass (AT, BE, BG, CY, CZ, EE, LV, NL, PT, RO, SE) — none found as of 2 December 2026.",
+  "country": "all",
+  "why": "",
+  "priority": "low"
+ },
+ {
+  "item": "Commission Article 50 guidelines published in the Official Journal as C/2026/6005 (claimed 12 November 2026) — verify against EUR-Lex before rowing; the July guidelines are already rowed as EU-P-09.",
+  "country": "EU",
+  "why": "Direct EUR-Lex fetch failed in this session.",
+  "priority": "low"
+ },
+ {
+  "item": "BIPT draft strategic plan 2027–2029 — reported as describing AI supervision responsibilities as in the process of being assigned; verify against the plan PDF.",
+  "country": "BE",
+  "why": "Consultation page verified; the plan itself was not opened.",
+  "priority": "low"
  }
 ]

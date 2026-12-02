@@ -1,16 +1,16 @@
 {
  "meta": {
   "version": "0.2",
-  "verified": "2026-12-01",
-  "checked": "2026-12-01",
+  "verified": "2026-12-02",
+  "checked": "2026-12-02",
   "update_every_days": 14,
-  "built": "2026-12-01",
+  "built": "2026-12-02",
   "credit": "Prepared by Suhaimi Zainal Shah with assistance from Muse and Claude AI (Anthropic).",
   "counts": {
    "incidents": 18,
    "responses": 33,
-   "instruments": 60,
-   "backlog": 18
+   "instruments": 68,
+   "backlog": 45
   }
  },
  "places": [
@@ -179,8 +179,8 @@
    "incidents_with_response": 0,
    "responses": 0,
    "binding": 0,
-   "instruments": 1,
-   "total": 1
+   "instruments": 2,
+   "total": 2
   },
   "CZ": {
    "name": "Czechia",
@@ -206,8 +206,8 @@
    "incidents_with_response": 0,
    "responses": 0,
    "binding": 0,
-   "instruments": 1,
-   "total": 1
+   "instruments": 2,
+   "total": 2
   },
   "FI": {
    "name": "Finland",
@@ -215,8 +215,8 @@
    "incidents_with_response": 0,
    "responses": 0,
    "binding": 0,
-   "instruments": 2,
-   "total": 2
+   "instruments": 3,
+   "total": 3
   },
   "FR": {
    "name": "France",
@@ -314,8 +314,8 @@
    "incidents_with_response": 1,
    "responses": 5,
    "binding": 3,
-   "instruments": 1,
-   "total": 8
+   "instruments": 2,
+   "total": 9
   },
   "PL": {
    "name": "Poland",
@@ -323,8 +323,8 @@
    "incidents_with_response": 0,
    "responses": 0,
    "binding": 0,
-   "instruments": 2,
-   "total": 3
+   "instruments": 3,
+   "total": 4
   },
   "PT": {
    "name": "Portugal",
@@ -332,8 +332,8 @@
    "incidents_with_response": 0,
    "responses": 0,
    "binding": 0,
-   "instruments": 2,
-   "total": 2
+   "instruments": 3,
+   "total": 3
   },
   "RO": {
    "name": "Romania",
@@ -341,8 +341,8 @@
    "incidents_with_response": 0,
    "responses": 0,
    "binding": 0,
-   "instruments": 1,
-   "total": 1
+   "instruments": 2,
+   "total": 2
   },
   "SK": {
    "name": "Slovakia",
@@ -377,8 +377,8 @@
    "incidents_with_response": 1,
    "responses": 2,
    "binding": 1,
-   "instruments": 2,
-   "total": 5
+   "instruments": 3,
+   "total": 6
   }
  },
  "compute": {
@@ -3397,15 +3397,15 @@
    "themes": "general-ai",
    "names_risk": "no",
    "issuer": "Cabinet of Ministers of Latvia (Consumer Rights Protection Centre)",
-   "summary": "Latvia's Consumer Rights Protection Centre statute entrusts the Centre with single-point-of-contact and competent-authority tasks under the AI Act and with supervision of AI systems in Annex I products within its remit.",
+   "summary": "Latvia's Consumer Rights Protection Centre statute entrusts the Centre with single-point-of-contact and competent-authority tasks under the AI Act and with market surveillance of AI systems in Annex I products within its remit.",
    "source_title": "Cabinet Regulation No. 632, likumi.lv",
    "source_url": "https://likumi.lv/ta/id/141277-pateretaju-tiesibu-aizsardzibas-centra-nolikums",
-   "more_sources": "",
+   "more_sources": "https://www.ptac.gov.lv/lv/maksliga-intelekta-izmantosana-reklamas",
    "confidence": "medium",
-   "verified_on": "2026-12-01",
+   "verified_on": "2026-12-02",
    "next_milestone": "",
    "next_check": "2027-03-31",
-   "notes": "The regulation itself dates from 2006; the AI Act points (4.3.1 11 and 4.22.5) were added by amendments including 12 Aug 2025 No. 478, and the version in force since 15 Aug 2025 is the date used here. Other authorities under the VARAM informative report: the Data State Inspectorate (prohibited practices, most of Annex III), the Bank of Latvia (finance) and the Ministry of Economics (notifying). No national penalty rules identified."
+   "notes": "The regulation itself dates from 2006; the AI Act points (4.3.1 11 and 4.22.5) were added by amendments including 12 Aug 2025 No. 478, and the version in force since 15 Aug 2025 is the date used here. Other authorities under the VARAM informative report: the Data State Inspectorate (prohibited practices, most of Annex III), the Bank of Latvia (finance) and the Ministry of Economics (notifying). No national penalty rules identified. The Centre published guidance on AI use in advertising on 10 June 2026."
   },
   {
    "id": "FR-P-02",
@@ -3447,15 +3447,215 @@
    "themes": "general-ai",
    "names_risk": "no",
    "issuer": "Government of Czechia (Ministry of Industry and Trade)",
-   "summary": "The government-approved bill would make the Czech Telecommunication Office the main supervisory authority and single point of contact, with the Czech National Bank and the Office for Personal Data Protection competent in their fields; the regulatory sandbox would be set up by the Office for Technical Standardisation, Metrology and State Testing and run by the Czech Standardisation Agency, and breaches could be resolved by a warning or a notice to remedy.",
+   "summary": "The government-approved bill would make the Czech Telecommunication Office the main market surveillance authority and single point of contact, with the Czech National Bank and the Office for Personal Data Protection competent in their fields; the regulatory sandbox would be set up by the Office for Technical Standardisation, Metrology and State Testing and run by the Czech Standardisation Agency, and breaches could be resolved by a warning or a notice to remedy.",
    "source_title": "Government supports AI development by creating a new council and approving a draft law, Ministry of Industry and Trade, 9 Nov 2026",
    "source_url": "https://mpo.gov.cz/cz/rozcestnik/pro-media/tiskove-zpravy/vlada-podporila-rozvoj-umele-inteligence-zrizenim-nove-rady-a-schvalenim-navrhu-zakona--295239/",
-   "more_sources": "",
+   "more_sources": "https://ctu.gov.cz/node/570480",
    "confidence": "high",
-   "verified_on": "2026-12-01",
+   "verified_on": "2026-12-02",
    "next_milestone": "Bill to Parliament",
    "next_check": "2027-01-31",
-   "notes": "Approved by the Government on 9 Nov 2026. The Government Council for AI was created the same day, chaired by the Prime Minister with the Minister of Industry and Trade as first vice-chair and a government AI envoy as executive vice-chair."
+   "notes": "Approved by the Government on 9 Nov 2026. The Government Council for AI was created the same day, chaired by the Prime Minister with the Minister of Industry and Trade as first vice-chair and a government AI envoy as executive vice-chair. The Office says it has been designated as one of the market surveillance authorities and launched an AI supervision unit on 1 September 2026, led by Anna Hroudova (CTU press release, 31 August 2026)."
+  },
+  {
+   "id": "CY-P-02",
+   "jurisdiction": "CY",
+   "date": "2025-01-22",
+   "date_precision": "day",
+   "effective_date": "2025-01-22",
+   "title": "Council of Ministers decision designating the Commissioner of Communications as notifying authority, market surveillance authority and single point of contact under the EU AI Act",
+   "short_title": "Cyprus AI Act authorities designated",
+   "instrument_type": "institution",
+   "layer": "Institution",
+   "binding": "yes",
+   "status": "in_force",
+   "themes": "general-ai",
+   "names_risk": "no",
+   "issuer": "Council of Ministers of the Republic of Cyprus",
+   "summary": "The Council of Ministers decision of 22 January 2025 gives the Commissioner of Communications the roles of notifying authority, market surveillance authority and single point of contact for the AI Act in Cyprus, while the Commissioner for Personal Data Protection acts as market surveillance authority for certain high-risk systems in Annex III and related prohibited practices. The national Artificial Intelligence Law of 2026, which would set out supervision procedures, powers and penalties, completed public consultation on 16 September 2026 and has not been enacted, and the Commission still marks the designation as pending final adoption. No enforcement action has been verified.",
+   "source_title": "Market Surveillance Authority | ai.cy",
+   "source_url": "https://ai.cy/el/market-surveillance-authority",
+   "more_sources": "European Commission, Market Surveillance Authorities under the AI Act, https://digital-strategy.ec.europa.eu/en/node/14020/printable/pdf; European Commission AI Act Service Desk, National resources, https://ai-act-service-desk.ec.europa.eu/en/national-resources",
+   "confidence": "high",
+   "verified_on": "2026-12-02",
+   "next_milestone": "Enactment of the Artificial Intelligence Law of 2026",
+   "next_check": "2026-12-15",
+   "notes": "Commission lists Cyprus with an asterisk, meaning the national designation decision is still pending final adoption; the draft Artificial Intelligence Law of 2026 completed public consultation on 16 September 2026 and has not been enacted. The Commissioner for Personal Data Protection is also a market surveillance authority for certain Annex III high-risk systems. Decision number (reported as 97.539) not verified against a primary source."
+  },
+  {
+   "id": "EE-P-02",
+   "jurisdiction": "EE",
+   "date": "2026-09-07",
+   "date_precision": "day",
+   "effective_date": "",
+   "title": "Consumer Protection and Technical Regulatory Authority notified as AI Act single point of contact",
+   "short_title": "TTJA notified as AI Act contact point",
+   "instrument_type": "institution",
+   "layer": "Institution",
+   "binding": "no",
+   "status": "proposed",
+   "themes": "general-ai",
+   "names_risk": "no",
+   "issuer": "Government of Estonia",
+   "summary": "Estonia has notified the Consumer Protection and Technical Regulatory Authority as its single point of contact for AI market surveillance, but the designation is still pending final adoption and no national act yet sets out the Authority's powers or penalties. The Authority says it will in future act as the competent body for AI systems and has published guidance explaining its planned supervision, including seeking documents, training data sets and source code and requiring corrective measures.",
+   "source_title": "Market Surveillance Authorities under the AI Act",
+   "source_url": "https://digital-strategy.ec.europa.eu/policies/market-surveillance-authorities-under-ai-act",
+   "more_sources": "https://ttja.ee/ariklient/ohutus/tooted-teenused/tehisintellektisusteemid",
+   "confidence": "high",
+   "verified_on": "2026-12-02",
+   "next_milestone": "National implementing act naming the Authority and setting penalties adopted",
+   "next_check": "2026-12-15",
+   "notes": "Date is the earliest dated version of the Commission list showing TTJA (7 September 2026); the notification itself carries no public date. No Estonian implementing bill has been identified; the act remains in preparation."
+  },
+  {
+   "id": "NL-P-02",
+   "jurisdiction": "NL",
+   "date": "2026-04-20",
+   "date_precision": "day",
+   "effective_date": "",
+   "title": "Draft Uitvoeringswet AI-verordening (AI Act Implementation Act), consultation draft",
+   "short_title": "Uitvoeringswet AI-verordening (draft)",
+   "instrument_type": "bill",
+   "layer": "Binding AI law",
+   "binding": "no",
+   "status": "proposed",
+   "themes": "general-ai",
+   "names_risk": "no",
+   "issuer": "Government of the Netherlands",
+   "summary": "The draft act put out for consultation on 20 April 2026 would share AI market surveillance across ten existing regulators instead of creating a new authority. The Dutch Data Protection Authority would cover banned practices, transparency duties and most high-risk uses, plus any area without a sectoral regulator, and would coordinate supervision jointly with the Dutch Authority for Digital Infrastructure, which would act as single point of contact; the financial, health, transport, labour and food safety regulators would keep their product and sector roles. The bill has not reached parliament and the government plans to submit it in the second quarter of 2027. The Data Protection Authority has meanwhile set up a dedicated AI supervision directorate, while stressing it has no AI market surveillance powers until the act is in force.",
+   "source_title": "Consultatie Uitvoeringswet AI-verordening",
+   "source_url": "https://www.internetconsultatie.nl/uaiv",
+   "more_sources": "https://autoriteitpersoonsgegevens.nl/actueel/ap-zet-volgende-stap-in-toezicht-op-ai",
+   "confidence": "high",
+   "verified_on": "2026-12-02",
+   "next_milestone": "Submission to the Tweede Kamer, planned Q2 2027",
+   "next_check": "2026-12-15",
+   "notes": "Consultation ran 20 April to 1 June 2026. The Financial Markets Authority published an implementation assessment of the draft on 11 June 2026. Planning letter: Kamerstuk 26643, nr. 1554, 31 August 2026."
+  },
+  {
+   "id": "PT-P-03",
+   "jurisdiction": "PT",
+   "date": "2025-09-19",
+   "date_precision": "day",
+   "effective_date": "2025-09-19",
+   "title": "Portugal designates ANACOM as AI Act market surveillance authority and single point of contact",
+   "short_title": "ANACOM designated AI Act market surveillance authority",
+   "instrument_type": "institution",
+   "layer": "Institution",
+   "binding": "no",
+   "status": "proposed",
+   "themes": "general-ai",
+   "names_risk": "no",
+   "issuer": "Government of Portugal",
+   "summary": "Portugal's government named ANACOM, the National Communications Authority, as the country's market surveillance authority and single point of contact under the EU AI Act on 19 September 2025, with coordination of fourteen sectoral and fundamental-rights authorities. The designation rests on a government announcement rather than a published law, and the European Commission still lists it as pending final adoption. ANACOM has begun acting in the role: it published the list of fourteen fundamental-rights authorities and opened public consultations in 2026 on draft guidance for AI literacy and on draft recommendations for the Act's prohibited practices, the latter open for comment until 16 July 2026. No national AI Act penalties law has been adopted, and the planned regulatory sandbox is not yet running.",
+   "source_title": "European Commission — Market Surveillance Authorities under the AI Act",
+   "source_url": "https://digital-strategy.ec.europa.eu/policies/market-surveillance-authorities-under-ai-act",
+   "more_sources": "https://mailchi.mp/anacom/noticias_anacom_edicao_129; https://aman-alliance.org/Home/ContentDetail/95021",
+   "confidence": "high",
+   "verified_on": "2026-12-02",
+   "next_milestone": "Adoption of national law formalising ANACOM's designation and penalties",
+   "next_check": "2026-12-29",
+   "notes": "Designation announced 19 Sep 2025; no diploma published in Diario da Republica as of Nov 2026 and no AI Act bill before parliament verified; EC lists ANACOM with asterisk (pending final adoption)."
+  },
+  {
+   "id": "RO-P-02",
+   "jurisdiction": "RO",
+   "date": "2026-03-12",
+   "date_precision": "day",
+   "effective_date": "2026-03-12",
+   "title": "Romania names ANCOM as AI Act market surveillance authority and single point of contact by government memorandum",
+   "short_title": "ANCOM named AI Act market surveillance authority by memorandum",
+   "instrument_type": "institution",
+   "layer": "Institution",
+   "binding": "no",
+   "status": "proposed",
+   "themes": "general-ai",
+   "names_risk": "no",
+   "issuer": "Government of Romania",
+   "summary": "Romania's government adopted a memorandum on 12 March 2026 naming ANCOM, the National Authority for Management and Regulation in Communications, as the national market surveillance authority and single point of contact under the EU AI Act, alongside sectoral market surveillance authorities including the Financial Supervisory Authority, the National Bank of Romania and the data protection authority, with the Authority for the Digitalisation of Romania as notifying authority. The memorandum alone confers no inspection or sanction powers: ANCOM has said those will only follow once national implementing legislation, still being drafted, enters into force. ANCOM published an explainer on the state of implementation on 24 July 2026. The European Commission still lists the designation as pending final adoption.",
+   "source_title": "ANCOM — Artificial Intelligence Act in Romania: current state of the implementation framework",
+   "source_url": "https://www.ancom.ro/en/about-us/media-en/press-releases/artificial-intelligence-act-in-romania-current-state-of-the-implementation-framework/",
+   "more_sources": "https://digital-strategy.ec.europa.eu/policies/market-surveillance-authorities-under-ai-act",
+   "confidence": "high",
+   "verified_on": "2026-12-02",
+   "next_milestone": "National implementing legislation entering into force and conferring inspection and sanction powers",
+   "next_check": "2026-12-29",
+   "notes": "Government memorandum only; ANCOM states enforcement powers await implementing legislation still being drafted. EC lists ANCOM with asterisk (pending final adoption)."
+  },
+  {
+   "id": "SE-P-03",
+   "jurisdiction": "SE",
+   "date": "2026-06-04",
+   "date_precision": "day",
+   "effective_date": "2026-06-04",
+   "title": "Sweden assigns five national competent authorities under the EU AI Act, with PTS as coordinating market surveillance authority",
+   "short_title": "PTS coordinating AI Act market surveillance authority (interim)",
+   "instrument_type": "institution",
+   "layer": "Institution",
+   "binding": "yes",
+   "status": "in_force",
+   "themes": "general-ai",
+   "names_risk": "no",
+   "issuer": "Government of Sweden (Ministry of Finance)",
+   "summary": "Sweden's government decided on 4 June 2026 that five authorities would act as national competent authorities under the EU AI Act until 31 December 2026: the Swedish Post and Telecom Authority (PTS) as coordinating market surveillance authority and single point of contact, the Swedish Authority for Privacy Protection (IMY) and the Swedish Financial Supervisory Authority as market surveillance authorities, the Swedish Medical Products Agency as market surveillance and notifying authority, and Swedac as notifying authority. PTS is also tasked with setting up the national AI regulatory sandbox, due by 2 August 2027. IMY confirmed its market surveillance role on 15 June 2026 and PTS published guidance on the Act. A permanent supplementary law proposed by the official inquiry SOU 2025:101, delivered 6 October 2025, has not been adopted, and on 1 January 2027 PTS merges with the Agency for Digital Government to form the Swedish Digitalisation Authority, so the assignment's successor is still to be confirmed.",
+   "source_title": "Government of Sweden — Assignment as national competent authorities under the AI Regulation (Fi2026/01365)",
+   "source_url": "https://www.regeringen.se/contentassets/0377f932c1b74404895c0bbdaa5abb08/uppdrag-att-vara-nationella-behoriga-myndigheter-enligt-ai-forordningen.pdf",
+   "more_sources": "https://pts.se/ai/ai-forordningen/; https://www.imy.se/nyheter/imy-blir-marknadskontrollmyndighet-for-ai-forordningen/; https://pts.se/en/about-us/from-pts-to-the-swedish-digitalisation-authority--practical-information/; https://digital-strategy.ec.europa.eu/policies/market-surveillance-authorities-under-ai-act",
+   "confidence": "high",
+   "verified_on": "2026-12-02",
+   "next_milestone": "Successor arrangement from 1 January 2027 when the interim assignment expires and PTS becomes the Swedish Digitalisation Authority; permanent supplementary law adopted",
+   "next_check": "2027-01-05",
+   "notes": "Interim assignment only, expiring 31 Dec 2026; SOU 2025:101 permanent law not adopted; EC lists PTS with asterisk (pending final adoption). PTS merges into the Swedish Digitalisation Authority on 1 Jan 2027."
+  },
+  {
+   "id": "FI-P-03",
+   "jurisdiction": "FI",
+   "date": "2026-11-30",
+   "date_precision": "day",
+   "effective_date": "2026-12-02",
+   "title": "Traficom notice: machine-readable marking of AI-generated content extends to pre-August 2026 systems from 2 December 2026",
+   "short_title": "Traficom marking-extension notice",
+   "instrument_type": "guideline",
+   "layer": "Voluntary AI guidance",
+   "binding": "no",
+   "status": "adopted",
+   "themes": "general-ai",
+   "names_risk": "no",
+   "issuer": "Finnish Transport and Communications Agency (Traficom)",
+   "summary": "Traficom warned that the transitional period for machine-readable marking of AI-generated content ends on 2 December 2026, after which providers of AI systems placed on the market before 2 August 2026 must also ensure AI-generated or manipulated audio, image, video and text is technically detectable as artificially generated. The notice explains the marking may take the form of a digital watermark, origin information embedded in the file or another technical marker, and that content produced or published before 2 August 2026 need not be labelled retrospectively. Traficom is Finland's main supervisor of the AI Act transparency duties and invites reports of suspected infringements.",
+   "source_title": "Requirement to mark AI-generated content will be extended in December | Traficom",
+   "source_url": "https://www.traficom.fi/en/news/requirement-mark-ai-generated-content-will-be-extended-december",
+   "more_sources": "",
+   "confidence": "high",
+   "verified_on": "2026-12-02",
+   "next_milestone": "",
+   "next_check": "2026-12-15",
+   "notes": "Date 30 November 2026 confirmed via the Finnish version's news listing and Finnish reporting; the English page itself carries no date."
+  },
+  {
+   "id": "PL-P-03",
+   "jurisdiction": "PL",
+   "date": "2026-11-27",
+   "date_precision": "day",
+   "effective_date": "2026-12-02",
+   "title": "Ministry of Digital Affairs notice: new AI Act rules from 2 December 2026 — expanded bans and the end of the marking transition period",
+   "short_title": "Ministry notice on the 2 December AI Act changes",
+   "instrument_type": "guideline",
+   "layer": "Voluntary AI guidance",
+   "binding": "no",
+   "status": "adopted",
+   "themes": "general-ai;online-safety",
+   "names_risk": "no",
+   "issuer": "Ministry of Digital Affairs (Poland)",
+   "summary": "The ministry explained the changes applying from 2 December 2026: the Article 5 catalogue of banned practices expands to cover AI-generated non-consensual intimate material and AI-generated child sexual abuse material, and the transitional period for machine-readable marking of AI-generated content ends, so providers of systems placed on the market before 2 August 2026 must also meet the marking duty. The notice sets out the two new bans, the marking methods (metadata, digital watermarks and other technical markers), the exceptions, and the fines for breach — up to 35 million euro or 7% of turnover for banned practices and up to 15 million euro or 3% for transparency breaches.",
+   "source_title": "AI Act – nowe zasady korzystania ze sztucznej inteligencji od 2 grudnia",
+   "source_url": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia",
+   "more_sources": "",
+   "confidence": "high",
+   "verified_on": "2026-12-02",
+   "next_milestone": "",
+   "next_check": "2026-12-15",
+   "notes": "Date 27 November 2026 confirmed from the page source; secondary reports differed (27 vs 28 November)."
   }
  ],
  "backlog": [
@@ -3566,9 +3766,176 @@
    "country": "EU",
    "why": "",
    "priority": "low"
+  },
+  {
+   "item": "Austria draft AI implementation act (KI-Durchfuhrungsgesetz) — reported in interministerial coordination as of June 2026; no draft published.",
+   "country": "AT",
+   "why": "Chancellor's reply 5056/AB to parliamentary question 5639/J was not retrieved directly in this pass.",
+   "priority": "low"
+  },
+  {
+   "item": "Austrian Data Protection Authority circular on AI, 14 January 2026 — reported by secondary trackers; verify against the DSB source.",
+   "country": "AT",
+   "why": "",
+   "priority": "low"
+  },
+  {
+   "item": "Belgium AI Act governance bill formally designating BIPT as market surveillance authority — announced, expected first half of 2027; no bill tabled yet.",
+   "country": "BE",
+   "why": "Minister Vanessa Matz told the Chamber's Economy Committee on 6 October 2026 that Belgium has not yet made the formal designation (reported; Chamber record not retrieved). The federal government agreement of 31 January 2025 names BIPT for AI Act control, but that is policy, not a statutory designation.",
+   "priority": "low"
+  },
+  {
+   "item": "Bulgaria bill 52-654-01-151 on the use and development of AI — rejected in committee 4 November 2026 (5 in favour, 9 abstentions); verify against the parliament.bg record.",
+   "country": "BG",
+   "why": "Rejection reported by BTA via secondary summaries; the National Assembly bill page could not be retrieved cleanly.",
+   "priority": "low"
+  },
+  {
+   "item": "Bulgaria government AI implementing law — in preparation, listed in the Council of Ministers legislative programme July–December 2026.",
+   "country": "BG",
+   "why": "Programme entry and draft text not retrieved directly.",
+   "priority": "low"
+  },
+  {
+   "item": "Bulgaria Council of Ministers Decision No. 398 of 18 June 2025 designating seven Article 77 fundamental-rights bodies.",
+   "country": "BG",
+   "why": "Consistently reported; Council portal record not retrieved directly. Not an MSA designation in any case.",
+   "priority": "low"
+  },
+  {
+   "item": "Cyprus Council of Ministers Decision No. 97.539 (22 January 2025) — decision number not verified against a primary source.",
+   "country": "CY",
+   "why": "Designation itself verified via ai.cy and the Commission; the number comes from a law-firm summary.",
+   "priority": "low"
+  },
+  {
+   "item": "Cyprus draft Artificial Intelligence Law of 2026 — public consultation 16 August–16 September 2026; confirm dates against the e-Consultation platform and watch for enactment.",
+   "country": "CY",
+   "why": "",
+   "priority": "low"
+  },
+  {
+   "item": "Cyprus National AI Strategy 2032 — reported adopted/presented autumn 2026; verify against a primary source.",
+   "country": "CY",
+   "why": "",
+   "priority": "low"
+  },
+  {
+   "item": "Portugal formal designation diploma for ANACOM under Article 70 — no Council of Ministers resolution or law found in Diario da Republica.",
+   "country": "PT",
+   "why": "",
+   "priority": "medium"
+  },
+  {
+   "item": "Portugal AI Act execution/penalties bill — no bill before parliament verified.",
+   "country": "PT",
+   "why": "",
+   "priority": "low"
+  },
+  {
+   "item": "ANACOM AI-literacy guidance, final version — only the draft consultation (contributions until 1 June 2026) is evidenced, via secondary sources.",
+   "country": "PT",
+   "why": "",
+   "priority": "low"
+  },
+  {
+   "item": "ANACOM regulatory sandbox — tasked, not yet operating.",
+   "country": "PT",
+   "why": "",
+   "priority": "low"
+  },
+  {
+   "item": "Romania national AI Act implementing legislation — still being drafted; ANCOM confirms enforcement powers await its entry into force.",
+   "country": "RO",
+   "why": "",
+   "priority": "medium"
+  },
+  {
+   "item": "Sweden successor to the interim AI Act assignment from 1 January 2027 — whether the role transfers to the Swedish Digitalisation Authority is unconfirmed.",
+   "country": "SE",
+   "why": "Critical January check: the interim assignment expires 31 December 2026 and PTS merges into the Swedish Digitalisation Authority on 1 January 2027.",
+   "priority": "medium"
+  },
+  {
+   "item": "Sweden permanent supplementary AI Act law (SOU 2025:101, delivered 6 October 2025) — no government bill to the Riksdag located.",
+   "country": "SE",
+   "why": "",
+   "priority": "low"
+  },
+  {
+   "item": "PTS AI regulatory sandbox — tasked, not yet operating (due 2 August 2027).",
+   "country": "SE",
+   "why": "",
+   "priority": "low"
+  },
+  {
+   "item": "Estonia AI Act implementing act (naming TTJA, fixing penalties, creating the regulatory sandbox) — in preparation; no bill number or draft found.",
+   "country": "EE",
+   "why": "",
+   "priority": "medium"
+  },
+  {
+   "item": "Estonia exact date of notification of TTJA to the Commission — not published.",
+   "country": "EE",
+   "why": "7 September 2026 is the earliest dated Commission list version showing TTJA.",
+   "priority": "low"
+  },
+  {
+   "item": "Estonia Ministry of Justice and Digital Affairs guidance on Article 50, reported issued 5 August 2026 — seen only in a secondary tracker.",
+   "country": "EE",
+   "why": "",
+   "priority": "low"
+  },
+  {
+   "item": "Latvia binding instrument for the sectoral market surveillance roles in the 25 February 2025 Cabinet information report (Data State Inspectorate, Bank of Latvia and others).",
+   "country": "LV",
+   "why": "The plan is verified; no amending statute or regulation for those bodies was found.",
+   "priority": "low"
+  },
+  {
+   "item": "Netherlands Council of State advice on the Uitvoeringswet AI-verordening — expected before submission to parliament.",
+   "country": "NL",
+   "why": "",
+   "priority": "low"
+  },
+  {
+   "item": "Netherlands joint RDI/AP recommendation on AI supervision — mentioned by a law-firm tracker, not verified from a primary source.",
+   "country": "NL",
+   "why": "",
+   "priority": "low"
+  },
+  {
+   "item": "Czechia submission of the AI Act implementation bill to the Chamber of Deputies — check psp.cz at the next run.",
+   "country": "CZ",
+   "why": "Also date of the first meeting of the Government Council for AI (established 9 November 2026).",
+   "priority": "low"
+  },
+  {
+   "item": "First enforcement action under the AI Act in any of the eleven states in this pass (AT, BE, BG, CY, CZ, EE, LV, NL, PT, RO, SE) — none found as of 2 December 2026.",
+   "country": "all",
+   "why": "",
+   "priority": "low"
+  },
+  {
+   "item": "Commission Article 50 guidelines published in the Official Journal as C/2026/6005 (claimed 12 November 2026) — verify against EUR-Lex before rowing; the July guidelines are already rowed as EU-P-09.",
+   "country": "EU",
+   "why": "Direct EUR-Lex fetch failed in this session.",
+   "priority": "low"
+  },
+  {
+   "item": "BIPT draft strategic plan 2027–2029 — reported as describing AI supervision responsibilities as in the process of being assigned; verify against the plan PDF.",
+   "country": "BE",
+   "why": "Consultation page verified; the plan itself was not opened.",
+   "priority": "low"
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-02",
+   "change": "MSA research pass, expedited from 15 December: designation verified for 8 of the 11 states with no MSA row — Cyprus, Czechia, Estonia, Latvia, Netherlands, Portugal, Romania and Sweden now have market surveillance rows (Cyprus, Latvia and Sweden in force; the rest Bills); Austria, Belgium and Bulgaria remain Not tracked with no designation in law. Also two Article 50 deadline rows: Traficom's marking-extension notice (30 November) and the Polish Ministry of Digital Affairs notice on the 2 December changes (27 November). Counts: 18 incidents, 33 responses, 68 instruments; MSA table 14 in force / 8 Bill / 5 not tracked.",
+   "rows": "CY-P-02; EE-P-02; NL-P-02; PT-P-03; RO-P-02; SE-P-03; FI-P-03; PL-P-03; CZ-P-02; LV-P-02"
+  },
   {
    "date": "2026-11-30",
    "change": "Link-check fixes (round 4): re-sourced PL-P-02 to the official Dziennik Ustaw text (Dz.U. 2026 poz. 1003), NL-I-02 to the Tweede Kamer copy of the 'Ongekend onrecht' report, and NL-P-01 to the Eerste Kamer copy of the SAPAI report; excluded the Sweden AI Strategy and Malta AI Strategy pages, both of which return 403 to automated checkers (verified by hand). Counts unchanged: 13 incidents, 29 responses, 48 instruments.",
