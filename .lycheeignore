@@ -84,3 +84,11 @@ https://www\.lrs\.lt/
 # release and the HyperKnown likeness-law index (verified by hand,
 # 1 December 2026).
 https://www\.folketingstidende\.dk/
+# www.ancom.ro (Romanian National Authority for Management and Regulation
+# in Communications) drops the connection for automated checkers (curl:
+# TLS connects, then no HTTP response, 2 Dec 2026); the RO-P-02 source
+# page reads normally in a browser (verified by hand, 2 December 2026).
+# This is the fourth Romanian host to fail the checker, after sgg.gov.ro,
+# legislatie.just.ro and research.gov.ro. Re-check if the site recovers;
+# do not re-source to a third-party mirror.
+https://www\.ancom\.ro/
