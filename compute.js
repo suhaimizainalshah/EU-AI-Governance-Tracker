@@ -1,6 +1,6 @@
 /* EU AI Governance Tracker: the Compute tab (version 0.2).
    Draws from DATA.compute (data/compute_measures.csv, compute_sites.csv and compute_profile.csv, checked by build.py).
-   Three parts, kept deliberately lean: the rules that use compute, public compute projects, and whether compute could be checked.
+   Four parts, kept deliberately lean: the rules that use compute, public compute projects, Wider Europe (outside the EU totals), and whether compute could be checked.
    Every row has an official source and the date it was checked. "Not checked yet" is a gap in this tracker, not a judgement. */
 (function () {
   const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -63,16 +63,23 @@
     const C = (D && D.compute) || { measures: [], sites: [], profile: [] };
     const card = (n, l, href) => `<a class="cp-card" href="${href}"><span class="cp-n">${n}</span><span class="cp-l">${l}</span></a>`;
     const kinds = [...new Set(C.measures.map(m => m.kind))];
+    const states = [...new Set(C.sites.map(s => s.country))].length;
+    const dates = C.measures.map(m => m.date).filter(Boolean).sort();
+    const range = dates.length ? `${when(dates[0], "day")} to ${when(dates[dates.length - 1], "day")}` : "";
     panel.innerHTML = `<div class="cp">
       <header class="cp-head"><h2>Compute: chips, data centres and verification</h2>
+        <p class="cp-q"><strong>Can Europe train a frontier model without one giant datacentre?</strong></p>
+        <p>Probably, by pooling what it already has: <strong>19 AI Factories</strong> selected across <strong>16 member states</strong>, with up to <strong>7 much larger AI Gigafactories</strong> to follow, and a November 2026 demonstration that federated training can already span three supercomputers in the UK. No gigafactory site has been chosen yet, and no capacity figures are published row by row, so this is a direction of travel, not a done deal.</p>
         <p>AI governance and safety depend on <strong>compute</strong>: the chips and data centres that train and run AI. In the EU, compute is written into law:
         the AI Act uses the amount of computing used to train a model as a trigger for extra safety duties. This tab records what is <strong>published</strong>,
         says what is <strong>not</strong>, and shows what <strong>could be checked</strong>.</p>
         <div class="cp-glance" aria-label="At a glance">
-          ${card(String(C.measures.length), "Rules and milestones about compute", "#cp-rules")}
           ${card(`${C.sites.length} of ${AIF_TOTAL}`, "AI Factories listed so far", "#cp-sites")}
-          ${card(`${C.profile.length} of ${PLACES.length * PQ.length}`, "Questions checked in the profile", "#cp-profile")}</div>
-        <nav class="cp-toc" aria-label="On this tab">${[["cp-rules", "Rules"], ["cp-sites", "Public projects"], ["cp-profile", "Can it be checked?"], ["cp-faq", "Questions people ask"], ["cp-data", "Data"]]
+          ${card(String(states), "Member states with an AI Factory", "#cp-sites")}
+          ${card("7 at most", "AI Gigafactories planned, no site chosen yet", "#cp-sites")}
+          ${card("10²⁵ FLOPS", "Training compute above which systemic risk is presumed", "#cp-rules")}
+          ${card(String(C.measures.length), `Rules and milestones about compute, ${range}`, "#cp-rules")}</div>
+        <nav class="cp-toc" aria-label="On this tab">${[["cp-rules", "Rules"], ["cp-sites", "Public projects"], ["cp-wider", "Wider Europe"], ["cp-profile", "Can it be checked?"], ["cp-faq", "Questions people ask"], ["cp-data", "Data"]]
           .map(([h, l]) => `<a href="#${h}">${l}</a>`).join("")}</nav></header>
 
       <section id="cp-rules" tabindex="-1" aria-labelledby="cp-h1"><h3 id="cp-h1">The rules: compute in EU law</h3>
@@ -93,6 +100,20 @@
         <div class="cp-note"><h4>AI Gigafactories: no site chosen yet</h4><p>A call for tenders for up to seven much larger <strong>AI Gigafactories</strong> opened on 30 July 2026.
           Lot 2 closes on <strong>3 December 2026</strong> and Lot 1 on <strong>4 February 2027</strong>; selection is expected in early 2027. They will be added here when sites are named.
           ${link("https://eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en", "EuroHPC call page")}</p></div></section>
+
+      <section id="cp-wider" tabindex="-1" aria-labelledby="cp-h2b"><h3 id="cp-h2b">Wider Europe: outside the EU totals</h3>
+        <p>This section is separate from the EU totals above. Nothing here is counted in the <strong>19 AI Factories</strong>, the <strong>16 member states</strong> or the <strong>13 measures</strong>.
+        It covers the rest of Europe, starting with the United Kingdom, because the UK is the biggest AI actor in Europe outside the EU and the place where distributed training is already being demonstrated across supercomputers.
+        Norway is next in scope; no Norwegian row is added yet. The anchor is the Council of Europe Framework Convention on AI, which both the UK and Norway signed.</p>
+        <ol class="cp-ml"><li class="cp-m">
+          <div class="cp-mh"><span class="cp-date">23 Nov 2026</span>
+            <span class="cp-kind">Demonstration</span>
+            <span class="muted small">United Kingdom (outside the EU)</span></div>
+          <strong>Federated training across Isambard-AI, Isambard 3 and Zenith</strong><p>Researchers at the Bristol Centre for Supercomputing, Cambridge, Edinburgh and DARE UK demonstrated a cross-silo federation spanning three independently administered
+          supercomputers, Isambard-AI, Isambard 3 and Zenith, using unmodified production federated-learning frameworks. The coordination server sees only model updates and control metadata, so it can sit on neutral infrastructure, while the client process stays within each site's trust boundary.
+          This is a workshop demonstration, reported as a preprint, not an operational deployment, and the training shown was a small image-classification model, not a frontier model.</p>
+          <p class="small muted">${link("https://arxiv.org/abs/2611.30381v1", "arXiv:2611.30381, Placing the Control Plane, 23 Nov 2026")} · ${link("https://sc26.supercomputing.org/proceedings/workshops/workshop_pages/ws_echo108.html", "SC26 workshop record")} · checked 5 Dec 2026</p></li></ol>
+        <p class="small muted">Wider Europe has its own counts: 1 entry so far, in the United Kingdom. EU totals are unchanged.</p></section>
 
       <section id="cp-profile" tabindex="-1" aria-labelledby="cp-h3"><h3 id="cp-h3">Can it be checked?</h3>${profile(C.profile)}</section>
 
