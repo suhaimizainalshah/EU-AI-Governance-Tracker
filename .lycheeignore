@@ -92,3 +92,12 @@ https://www\.folketingstidende\.dk/
 # legislatie.just.ro and research.gov.ro. Re-check if the site recovers;
 # do not re-source to a third-party mirror.
 https://www\.ancom\.ro/
+# www.foerderinfo.bund.de (German Federal Government AI Strategy update,
+# DE-P-01) times out for automated checkers: lychee, 5 retries at 30s,
+# timed out in the 2 Dec 2026 PR #18 link check and again in a local
+# lychee reproduction on 5 Dec 2026; curl returns an empty reply.
+# The PDF itself is live and verified by hand on 5 Dec 2026 (full text
+# of "Strategie Kuenstliche Intelligenz der Bundesregierung,
+# Fortschreibung 2020", Dec 2020). Re-check if the host gets faster;
+# do not re-source to a third-party mirror.
+https://www\.foerderinfo\.bund\.de/SharedDocs/Downloads/files/201201_fortschreibung_ki-strategie\.pdf.*
