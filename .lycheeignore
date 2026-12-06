@@ -37,6 +37,13 @@ https://dataconomy\.com/
 # faster; do not re-source to a third-party mirror.
 https://www\.research\.gov\.ro/wp-content/uploads/2024/03/HG-SN-IA-2024-2027\.pdf
 
+# www.mtc.government.bg (Bulgarian Ministry of Transport and Communications,
+# AI development concept PDF) timed out for the automated checker in the
+# PR #20 link-check run, 6 Dec 2026; curl returns 200 in about 3 seconds,
+# so the file is live. Re-check if the host gets faster; do not re-source
+# to a third-party mirror.
+https://www\.mtc\.government\.bg/sites/default/files/conceptforthedevelopmentofaiinbulgariauntil2030\.pdf
+
 # government.se returns 403 Forbidden to automated checkers; the SE-P-02
 # strategy page loads and reads normally in a browser (verified by hand,
 # 30 November 2026). Only this page is excluded — other government.se links

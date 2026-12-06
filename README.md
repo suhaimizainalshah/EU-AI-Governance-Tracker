@@ -56,7 +56,15 @@ The data is reusable: the full dataset is `data.json`, with one JSON file per ro
 
 ## Licences and corrections
 
+This tracker is an independent project by Suhaimi Zainal Shah (AI Benar Advisory). It is not affiliated with, endorsed by, or acting on behalf of the European Union or any EU institution.
+
+The data in this tracker is compiled from public sources, paraphrased with sources cited, and should be verified before being relied on.
+
 Data: CC BY 4.0 (`DATA-LICENSE.md`). Code: MIT (`LICENSE`). Corrections: suhaimizainalshah@gmail.com or GitHub issues.
+
+## Credits
+
+Search is powered by [Pagefind](https://pagefind.app/) (MIT licence), a static full-text index built from the finished page. It runs entirely in the browser and is self-hosted in `pagefind/`.
 
 *Prepared by Suhaimi Zainal Shah with assistance from Muse and Claude AI (Anthropic). Version 0.1, data verified 23 November 2026.*
 ## Addresses
