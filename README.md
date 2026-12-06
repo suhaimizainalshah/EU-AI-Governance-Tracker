@@ -4,6 +4,24 @@ A public, verifiable record of **AI governance and AI safety** across the Europe
 
 **Status: Version 0.2 · 7 incidents · 16 responses · 29 instruments · 6 backlog items · data verified 23 November 2026 · Compute tab added 26 November 2026.** Every row has a source link to a primary or official source.
 
+## Ask an AI about this tracker
+
+[Benar Tanya](https://benar-tanya.suhaimizainalshah.workers.dev/mcp) is a public MCP server over this tracker and the [ASEAN AI Governance Tracker](https://github.com/suhaimizainalshah/ASEAN-AI-Governance-Tracker) and [MENAT AI Governance Tracker](https://github.com/suhaimizainalshah/MENAT-AI-Governance-Tracker). Ask it a question in plain language and it answers from verified tracker records, with a source link for each one. If nothing matches, it says so and stays silent. Free to use, rate limited to 60 requests a minute per visitor.
+
+Add it to Claude Desktop, VS Code or Cursor with this block:
+
+```json
+{
+  "mcpServers": {
+    "benar-tanya": {
+      "url": "https://benar-tanya.suhaimizainalshah.workers.dev/mcp"
+    }
+  }
+}
+```
+
+VS Code and Cursor take the same block: add an MCP server with type `http` and the same URL.
+
 ## What it covers
 
 - **Incidents** — documented AI incidents in the EU (a harmful deployment, a breach, a misuse), dated to the earliest public record.
