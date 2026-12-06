@@ -108,3 +108,16 @@ https://www\.ancom\.ro/
 # Fortschreibung 2020", Dec 2020). Re-check if the host gets faster;
 # do not re-source to a third-party mirror.
 https://www\.foerderinfo\.bund\.de/SharedDocs/Downloads/files/201201_fortschreibung_ki-strategie\.pdf.*
+
+# benar-tanya.suhaimizainalshah.workers.dev/mcp is an MCP server endpoint:
+# it only accepts POST (Streamable HTTP) and answers 405 Method Not Allowed
+# to the GET requests a link checker sends. That is correct MCP behaviour,
+# not a dead link: the endpoint is live (verified by a 6/6 smoke test and
+# by a real Perplexity connector call, 6 Dec 2026). Re-check if the checker
+# ever learns to POST.
+https://benar-tanya\.suhaimizainalshah\.workers\.dev/mcp
+# innovative-initiatives.public.lu (Luxembourg AI strategy PDF) timed out
+# for the automated checker in the PR #21 link-check run, 6 Dec 2026;
+# curl returns 200 in about 3 seconds, so the file is live. Re-check if
+# the host gets faster; do not re-source to a third-party mirror.
+https://innovative-initiatives\.public\.lu/sites/default/files/2020-09/AI_EN_0\.pdf
