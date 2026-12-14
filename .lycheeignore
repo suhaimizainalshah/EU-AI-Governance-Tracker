@@ -121,3 +121,13 @@ https://benar-tanya\.suhaimizainalshah\.workers\.dev/mcp
 # curl returns 200 in about 3 seconds, so the file is live. Re-check if
 # the host gets faster; do not re-source to a third-party mirror.
 https://innovative-initiatives\.public\.lu/sites/default/files/2020-09/AI_EN_0\.pdf
+
+# www.cert.europa.eu (CERT-EU, EU-R-08 ARTEX advisory) returns 502 Bad
+# Gateway site-wide (Microsoft-Azure-Application-Gateway) as of 14 Dec
+# 2026: the homepage, /blog and the ARTEX post all return 502 to curl
+# with a browser user-agent, so it is a server outage, not a moved or
+# deleted page. The post was live on 1 Dec 2026 (Wayback snapshot
+# 20261201092717 returns 200; third-party analyses read it that day).
+# Only this page is excluded. Remove this exclusion once cert.europa.eu
+# recovers; do not re-source to a third-party mirror.
+https://www\\.cert\\.europa\\.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex
