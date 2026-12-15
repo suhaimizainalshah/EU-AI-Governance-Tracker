@@ -121,3 +121,13 @@ https://benar-tanya\.suhaimizainalshah\.workers\.dev/mcp
 # curl returns 200 in about 3 seconds, so the file is live. Re-check if
 # the host gets faster; do not re-source to a third-party mirror.
 https://innovative-initiatives\.public\.lu/sites/default/files/2020-09/AI_EN_0\.pdf
+# pdf.epi.sk (Slovak EPI legal database) returns 403 to automated checkers
+# (PR #23 link-check run, 15 Dec 2026; curl with a browser user-agent also
+# 403). The SK-P-01 row was verified against the source text when added;
+# slov-lex direct text remains outstanding in the backlog. Checker limit.
+https://pdf\.epi\.sk/
+# valtioneuvosto.fi (Finnish Government) main site returns 403 to automated
+# checkers (PR #23 link-check run, 15 Dec 2026), like its julkaisut
+# subdomain above. The AI regulatory sandbox proposal page loads for a
+# reader. Checker limit, not a dead link.
+https://valtioneuvosto\.fi/
