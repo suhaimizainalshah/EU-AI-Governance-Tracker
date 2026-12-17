@@ -1,19 +1,13 @@
 {
  "about": "Archived copies of this tracker's sources, in the Internet Archive's Wayback Machine. Updated by scripts/archive_sources.py.",
- "updated": "2026-12-16",
- "sources": 189,
+ "updated": "2026-12-17",
+ "sources": 199,
  "archived": 165,
  "links": {
   "http://digital.gov.pt/pt/documentos/resolucao-do-conselho-de-ministros-2-2026": {
    "checked": "2026-12-16",
    "attempts": 3,
    "error": "<urlopen error [Errno 111] Connection refused>"
-  },
-  "http://hyperknown.ai/learn/ai-likeness-law-map/records/hk-lr-dk-0002": {
-   "snapshot": "https://web.archive.org/web/20261201095153/https://hyperknown.ai/learn/ai-likeness-law-map/records/hk-lr-dk-0002",
-   "timestamp": "20261201095153",
-   "checked": "2026-12-01",
-   "how": "saved by this tracker"
   },
   "http://www.imy.se/en/about-us/arkiv/nyhetsarkiv/police-unlawfully-used-facial-recognition-app/": {
    "snapshot": "https://web.archive.org/web/20261031094627/http://www.imy.se/en/about-us/arkiv/nyhetsarkiv/police-unlawfully-used-facial-recognition-app/",
@@ -80,11 +74,10 @@
    "checked": "2026-12-01",
    "how": "already in the archive"
   },
-  "https://autoriteitpersoonsgegevens.nl/actueel/ap-zet-volgende-stap-in-toezicht-op-ai": {
-   "snapshot": "https://web.archive.org/web/20261124131819/https://autoriteitpersoonsgegevens.nl/actueel/ap-zet-volgende-stap-in-toezicht-op-ai",
-   "timestamp": "20261124131819",
-   "checked": "2026-12-02",
-   "how": "already in the archive"
+  "https://autoriteitpersoonsgegevens.nl/actueel/toezichthouders-bieden-begeleiding-bij-innovatieve-ai-ontwikkeling": {
+   "checked": "2026-12-17",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://autoriteitpersoonsgegevens.nl/documenten/boete-belastingdienst-kinderopvangtoeslag": {
    "snapshot": "https://web.archive.org/web/20261029215803/https://autoriteitpersoonsgegevens.nl/documenten/boete-belastingdienst-kinderopvangtoeslag",
@@ -144,6 +137,16 @@
    "timestamp": "20261130055145",
    "checked": "2026-11-30",
    "how": "saved by this tracker"
+  },
+  "https://dars.rdi.nl/over-dars": {
+   "checked": "2026-12-17",
+   "attempts": 1,
+   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+  },
+  "https://dars.rdi.nl/over-dars/aanmelden-dars": {
+   "checked": "2026-12-17",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://data.consilium.europa.eu/doc/document/ST-13444-2026-INIT/en/pdf": {
    "snapshot": "https://web.archive.org/web/20261123144023/https://data.consilium.europa.eu/doc/document/ST-13444-2026-INIT/en/pdf",
@@ -321,6 +324,12 @@
    "snapshot": "https://web.archive.org/web/20261104002948/https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj",
    "timestamp": "20261104002948",
    "checked": "2026-11-26",
+   "how": "already in the archive"
+  },
+  "https://eur-lex.europa.eu/eli/reg_impl/2026/2487/oj/eng": {
+   "snapshot": "https://web.archive.org/web/20261112055313/https://eur-lex.europa.eu/eli/reg_impl/2026/2487/oj/eng",
+   "timestamp": "20261112055313",
+   "checked": "2026-12-17",
    "how": "already in the archive"
   },
   "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202401689": {
@@ -543,6 +552,11 @@
    "checked": "2026-12-09",
    "how": "already in the archive"
   },
+  "https://pdf.epi.sk/pdf.ashx?guid=acb89ee0-4e35-4adc-bf68-7c9bfbb7c31e&rnd=616195235": {
+   "checked": "2026-12-17",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
   "https://pisrs.si/api/datoteke/integracije/393613844": {
    "snapshot": "https://web.archive.org/web/20251126033347/https://pisrs.si/api/datoteke/integracije/393613844",
    "timestamp": "20251126033347",
@@ -566,11 +580,22 @@
    "checked": "2026-12-09",
    "how": "already in the archive"
   },
+  "https://pts.se/nyheter-och-pressmeddelanden/snart-blir-vi-digitaliseringsmyndigheten--sa-kontaktar-du-oss-efter-arsskiftet/": {
+   "snapshot": "https://web.archive.org/web/20261209073241/https://pts.se/nyheter-och-pressmeddelanden/snart-blir-vi-digitaliseringsmyndigheten--sa-kontaktar-du-oss-efter-arsskiftet/",
+   "timestamp": "20261209073241",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
+  },
   "https://regulations.ai/regulations/RAI-FI-NA-SUMMARY-2026": {
    "snapshot": "https://web.archive.org/web/20260414224725/https://regulations.ai/regulations/RAI-FI-NA-SUMMARY-2026",
    "timestamp": "20260414224725",
    "checked": "2026-11-30",
    "how": "already in the archive"
+  },
+  "https://rokovania.gov.sk/download.dat?id=2651CA95D0984B7AA3F703EED7A6184D-9CAB34F9E868C023AC52BFC0C872C6EA": {
+   "checked": "2026-12-17",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://strategy.bg/index.php/bg/strategy-documents/1356/export": {
    "snapshot": "https://web.archive.org/web/20261130055041/https://strategy.bg/index.php/bg/strategy-documents/1356/export",
@@ -605,6 +630,11 @@
    "timestamp": "20261011103747",
    "checked": "2026-12-02",
    "how": "already in the archive"
+  },
+  "https://valtioneuvosto.fi/en/-/1410877/government-proposes-establishing-ai-regulatory-sandbox": {
+   "checked": "2026-12-17",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://warningshots.ai/i/spain-pp-deepfake-campaign-ad/": {
    "snapshot": "https://web.archive.org/web/20261130054400/https://warningshots.ai/i/spain-pp-deepfake-campaign-ad/",
@@ -641,6 +671,11 @@
    "timestamp": "20261031100415",
    "checked": "2026-11-26",
    "how": "already in the archive"
+  },
+  "https://www.autoriteitpersoonsgegevens.nl/documenten/rapportage-ai-algoritmes-nederland-ran-7-december-2026": {
+   "checked": "2026-12-17",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.autoriteitpersoonsgegevens.nl/en/current/ap-advises-against-purchasing-ai-camera-glasses-serious-risks-for-users-and-bystanders": {
    "snapshot": "https://web.archive.org/web/20261126010237/https://www.autoriteitpersoonsgegevens.nl/en/current/ap-advises-against-purchasing-ai-camera-glasses-serious-risks-for-users-and-bystanders",
@@ -768,6 +803,11 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://www.eduskunta.fi/valtiopaivaasiat/HE+270/2026": {
+   "checked": "2026-12-17",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
   "https://www.eerstekamer.nl/nonav/overig/20191008/strategisch_actieplan_voor/document": {
    "snapshot": "https://web.archive.org/web/20261130054840/https://www.eerstekamer.nl/nonav/overig/20191008/strategisch_actieplan_voor/document",
    "timestamp": "20261130054840",
@@ -815,6 +855,11 @@
    "timestamp": "20261009074128",
    "checked": "2026-12-01",
    "how": "already in the archive"
+  },
+  "https://www.ft.dk/ripdf/samling/20261/lovforslag/l49/20261_l49_som_vedtaget.pdf": {
+   "checked": "2026-12-17",
+   "attempts": 1,
+   "error": "Save Page Now refused it (HTTP 200): {\"url\":\"https://www.ft.dk/ripdf/samling/20261/lovforslag/l49/20261_l49_som_vedtaget.pdf\",\"job_id\":null,\"message\":\"The same snapshot had been made 245 hours, 20 "
   },
   "https://www.garanteprivacy.it/garante/doc.jsp?ID=10097450": {
    "checked": "2026-12-16",
@@ -1005,6 +1050,11 @@
    "checked": "2026-12-09",
    "how": "already in the archive"
   },
+  "https://www.rdi.nl/actueel/nieuws/2026/12/09/dutch-ai-regulatory-sandbox-biedt-ontwikkelaars-duidelijkheid-over-ai-regels": {
+   "checked": "2026-12-17",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
   "https://www.recht.bund.de/eli/bund/bgbl-1/2026/223": {
    "checked": "2026-12-16",
    "attempts": 3,
@@ -1040,17 +1090,17 @@
    "checked": "2026-12-01",
    "how": "saved by this tracker"
   },
+  "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-20261769-med-instruktion-for_sfs-2026-1769/": {
+   "snapshot": "https://web.archive.org/web/20261111181615/https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-20261769-med-instruktion-for_sfs-2026-1769/",
+   "timestamp": "20261111181615",
+   "checked": "2026-12-17",
+   "how": "already in the archive"
+  },
   "https://www.roedl.lt/en/media-events/ai-regulation-changes-lie-ahead-lithuanian-businesses": {
    "snapshot": "https://web.archive.org/web/20261201094416/https://www.roedl.lt/en/media-events/ai-regulation-changes-lie-ahead-lithuanian-businesses",
    "timestamp": "20261201094416",
    "checked": "2026-12-01",
    "how": "saved by this tracker"
-  },
-  "https://www.safeai.watch/latest/2026-10-08-denmark-s-culture-minister-tables-a-bill-against-sharing/": {
-   "snapshot": "https://web.archive.org/web/20261209042500/https://www.safeai.watch/latest/2026-10-08-denmark-s-culture-minister-tables-a-bill-against-sharing/",
-   "timestamp": "20261209042500",
-   "checked": "2026-12-16",
-   "how": "already in the archive"
   },
   "https://www.service-public.gouv.fr/particuliers/actualites/A15186": {
    "snapshot": "https://web.archive.org/web/20261024161310/https://www.service-public.gouv.fr/particuliers/actualites/A15186",
