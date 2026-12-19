@@ -131,3 +131,12 @@ https://pdf\.epi\.sk/
 # subdomain above. The AI regulatory sandbox proposal page loads for a
 # reader. Checker limit, not a dead link.
 https://valtioneuvosto\.fi/
+
+# njt.jog.gov.hu (Hungarian National Legal Database) connection-failed for
+# the automated checker in the PR #24 link-check run, 19 Dec 2026; the
+# HU-P-02 Act LXXV of 2025 text loads and reads normally in a browser and
+# returns 200 to curl (verified by hand, 19 Dec 2026). The host sends
+# rate-limit headers and appears to refuse some automated runners.
+# Re-check if the host stops refusing automated requests; do not
+# re-source to a third-party mirror.
+https://njt\.jog\.gov\.hu/jogszabaly/2025-75-00-00
