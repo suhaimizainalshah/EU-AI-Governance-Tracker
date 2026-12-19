@@ -103,7 +103,7 @@ for r in incidents:
     check(r["onset_certainty"] in ("documented", "approximate", "unknown"), f"{r['id']}: bad onset_certainty")
     check(r["title"], f"{r['id']}: missing title")
     check(r["summary"], f"{r['id']}: missing summary")
-    check(r["source_url"].startswith("http"), f"{r['id']}: missing source_url")
+    check(bool(re.match(r"^https?://\S+$", r["source_url"])), f"{r['id']}: source_url must be an http(s) URL")
     check(r["confidence"] in ("high", "medium"), f"{r['id']}: bad confidence")
     for t in r["themes"].split(";"):
         if t:
@@ -123,7 +123,7 @@ for r in responses:
     check(r["binding"] in ("yes", "no"), f"{r['id']}: bad binding")
     check(r["legal_basis"] in ("not_applicable", "none_stated", "new_law", "existing_law"),
           f"{r['id']}: bad legal_basis {r['legal_basis']}")
-    check(r["source_url"].startswith("http"), f"{r['id']}: missing source_url")
+    check(bool(re.match(r"^https?://\S+$", r["source_url"])), f"{r['id']}: source_url must be an http(s) URL")
     check(r["confidence"] in ("high", "medium"), f"{r['id']}: bad confidence")
     if r["incident_id"]:
         check(r["incident_id"] in inc_by_id, f"{r['id']}: unknown incident {r['incident_id']}")
@@ -148,7 +148,7 @@ for r in instruments:
     check(r["binding"] in ("yes", "no"), f"{r['id']}: bad binding")
     check(r["status"] in STATUSES, f"{r['id']}: bad status {r['status']}")
     check(r["names_risk"] in ("yes", "no"), f"{r['id']}: bad names_risk")
-    check(r["source_url"].startswith("http"), f"{r['id']}: missing source_url")
+    check(bool(re.match(r"^https?://\S+$", r["source_url"])), f"{r['id']}: source_url must be an http(s) URL")
     check(r["confidence"] in ("high", "medium"), f"{r['id']}: bad confidence")
     for t in r["themes"].split(";"):
         if t:
@@ -286,7 +286,7 @@ if GOATCOUNTER_CODE in {"off", "none"}: GOATCOUNTER_CODE = ""
 meta = {**data["meta"], "analytics": {"goatcounter": GOATCOUNTER_CODE}}
 page = {**data, "meta": {**meta, "preview": True} if PREVIEW else meta}
 print("Visitor counting:", f"ON ({GOATCOUNTER_CODE}.goatcounter.com)" if GOATCOUNTER_CODE else "OFF")
-out = tpl.replace("/*__DATA__*/null", json.dumps(page, ensure_ascii=False), 1)
+out = tpl.replace("/*__DATA__*/null", json.dumps(page, ensure_ascii=False).replace("</", "<\\/"), 1)  # keep </script> out of the data
 if PREVIEW:
     print("PREVIEW build: the Review tab and a preview banner are shown. Do not commit this index.html.")
 with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8") as f:

@@ -23,6 +23,8 @@ Two things, both kept on your device only and never sent anywhere:
 
 Clearing the site's data in your browser removes both. Neither is a cookie, and neither identifies you.
 
+The page also keeps one short-lived item in `sessionStorage` (keys beginning `fold:`): whether you left a section folded or unfolded, so the layout stays as you left it while you move around the page. It is kept on your device only, is never sent anywhere, and your browser removes it when the tab or browser session ends.
+
 ## Biometric data
 
 The tracker records public enforcement actions that concern biometric processing — for example the CNIL's €20m fine against Clearview AI for unlawful biometric processing (row `FR-R-01`). Those are public-record rows about what a regulator did. The page itself does not collect, process or ask for any biometric data.
