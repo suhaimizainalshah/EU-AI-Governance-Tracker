@@ -4038,7 +4038,7 @@
  "changelog": [
   {
    "date": "2026-12-19",
-   "change": "Version 0.3: homepage brought into line with the ASEAN and MENAT trackers — a question-led summary with headline counts and records computed from the rows, counts on the tabs, a proof-of-concept banner, a how-to-cite note in the Method, and freshness dates now derived from the data (the 15 December update had not moved them). HU-P-02's source re-verified against the official njt.jog.gov.hu text of Act LXXV of 2025.",
+   "change": "Version 0.3: homepage brought into line with the ASEAN and MENAT trackers — a question-led summary with headline counts and records computed from the rows, counts on the tabs (the Compute count, 32, covers the 19 AI Factory sites and the 13 compute measures), a proof-of-concept banner, a how-to-cite note in the Method, and freshness dates now derived from the data (the 15 December update had not moved them). HU-P-02's source re-verified against the official njt.jog.gov.hu text of Act LXXV of 2025.",
    "rows": "HU-P-02"
   },
   {

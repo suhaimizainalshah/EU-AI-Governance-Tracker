@@ -535,7 +535,7 @@ if (DATA && DATA.meta && DATA.meta.preview) {            // a pull-request previ
       slowest ? '<li><b>Longest wait for a first response:</b> ' + rowLink(slowest.id) + ' — ' + slowest.lag + ' days.</li>' : '',
       topTheme ? '<li><b>Biggest theme:</b> ' + esc(THEME_LABELS[topTheme] || topTheme) + ' — ' + byTheme[topTheme] + ' of ' + INC.length + ' incidents.</li>' : '',
       firstCase ? '<li><b>Earliest incident:</b> ' + rowLink(firstCase.id) + ' — ' + esc(longDate(firstCase.date, firstCase.date_precision)) + '.</li>' : '',
-      (DATA.compute && DATA.compute.sites) ? '<li><b>Compute:</b> ' + DATA.compute.sites.length + ' AI Factory sites and ' + DATA.compute.measures.length + ' compute measures tracked — see the Compute tab.</li>' : ''
+      (DATA.compute && DATA.compute.sites) ? '<li><b>Compute:</b> ' + (DATA.compute.sites.length + DATA.compute.measures.length) + ' records tracked — ' + DATA.compute.sites.length + ' AI Factory sites and ' + DATA.compute.measures.length + ' compute measures — see the Compute tab.</li>' : ''
     ].filter(Boolean).join('');
     return '<section class="qblock" aria-label="The tracker at a glance">' +
       '<p class="q">The AI Act is law — but who enforces it, and how fast?</p>' +
@@ -894,10 +894,17 @@ if (DATA && DATA.meta && DATA.meta.preview) {            // a pull-request previ
     if (box) { e.preventDefault(); box.focus(); }
   });
   function renderTabs() {
-    var counts = { cases: DATA.incidents.length, policies: DATA.instruments.length, compute: (DATA.compute && DATA.compute.sites ? DATA.compute.sites.length : 0) };
+    /* The Compute count covers both record sets on that tab: AI Factory sites
+     * plus compute measures (the profile cells are checkability notes, not
+     * counted). The split is spelled out in the tab's tooltip and label. */
+    var nSites = (DATA.compute && DATA.compute.sites) ? DATA.compute.sites.length : 0;
+    var nMeasures = (DATA.compute && DATA.compute.measures) ? DATA.compute.measures.length : 0;
+    var counts = { cases: DATA.incidents.length, policies: DATA.instruments.length, compute: nSites + nMeasures };
+    var notes = { compute: nSites + ' AI Factory sites + ' + nMeasures + ' compute measures' };
     $('#tabs').innerHTML = TABS.map(function (t) {
       var n = counts[t[0]] != null ? '<span class="tabn">' + counts[t[0]] + '</span>' : '';
-      return '<button type="button" data-tab="' + t[0] + '" class="' + (state.tab === t[0] ? 'active' : '') + '">' + t[1] + n + '</button>';
+      var note = notes[t[0]] ? ' title="' + notes[t[0]] + '" aria-label="' + t[1] + ', ' + counts[t[0]] + ' records: ' + notes[t[0]] + '"' : '';
+      return '<button type="button" data-tab="' + t[0] + '" class="' + (state.tab === t[0] ? 'active' : '') + '"' + note + '>' + t[1] + n + '</button>';
     }).join('');
     document.querySelectorAll('#tabs button').forEach(function (b) {
       b.addEventListener('click', function () { state.tab = b.getAttribute('data-tab'); state.row = ''; writeHash(); render(); });

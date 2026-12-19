@@ -38,8 +38,10 @@ Sixteen member states have a verified row (Austria, Czechia, Denmark, Estonia, F
 AI governance and safety depend on compute: the chips and data centres that train and run AI. The Compute tab keeps to three parts, each row with an official source and the date it was checked:
 
 - **The rules** (`data/compute_measures.csv`): the AI Act's compute threshold (general-purpose AI models trained with more than 10^25 floating-point operations are presumed to carry systemic risk; the Commission says the threshold is under review), its application and enforcement dates, data-centre reporting under the Energy Efficiency Directive, and the AI Factories and AI Gigafactories milestones.
-- **Public compute projects** (`data/compute_sites.csv`): the AI Factories whose names are confirmed on official pages (13 of the 19 so far). AI Gigafactory sites are added once selected (expected early 2027).
+- **Public compute projects** (`data/compute_sites.csv`): the 19 AI Factories selected so far, across 16 member states. AI Gigafactory sites are added once selected (expected early 2027).
 - **Can it be checked?** (`data/compute_profile.csv`): three questions for the EU and four large markets (Germany, France, Ireland, the Netherlands): a public list of data centres, energy reporting, and official figures. A cell that was not checked has no row and shows as "not checked yet".
+
+The Compute tab's headline count (32) covers the sites and the measures together: 19 AI Factory sites + 13 compute measures. The profile cells are checkability notes and are not counted in it.
 
 `build.py` checks every compute row (places, kinds, statuses, dates, https sources, unique ids, one profile row per place and question). Megawatt capacity figures are left out until they can be sourced to something a reader can open and check. The ASEAN tracker has a matching Compute tab, so the two can be compared.
 
