@@ -6,6 +6,20 @@
  "description": "Updates to the EU AI Governance and Safety Tracker: new verified rows, corrections and releases.",
  "items": [
   {
+   "id": "https://suhaimizainalshah.github.io/EU-AI-Governance-Tracker/index.html#tab=updates-2026-12-19-HU-P-02",
+   "url": "https://aibenar.dev/EU-AI-Governance-Tracker/index.html#tab=updates",
+   "title": "Version 0.3: homepage brought into line with the ASEAN and MENAT trackers — a question-led summary with headline counts and records compu…",
+   "content_text": "Version 0.3: homepage brought into line with the ASEAN and MENAT trackers — a question-led summary with headline counts and records computed from the rows, counts on the tabs, a proof-of-concept banner, a how-to-cite note in the Method, and freshness dates now derived from the data (the 15 December update had not moved them). HU-P-02's source re-verified against the official njt.jog.gov.hu text of Act LXXV of 2025.",
+   "date_published": "2026-12-19T12:00:00+00:00"
+  },
+  {
+   "id": "https://suhaimizainalshah.github.io/EU-AI-Governance-Tracker/index.html#tab=updates-2026-12-15-BE-P-01; BG-P-01; LT-P-03; DK-P-03; DK-P-04; SI-P-02; LV-P-02; CZ-P-02; CY-P-02; EE-P-02; NL-P-02; PT-P-03; RO-P-02; SE-P-03; FI-P-03; PL-P-03; NL-P-03; FI-P-04; SK-P-01; EU-P-14",
+   "url": "https://aibenar.dev/EU-AI-Governance-Tracker/index.html#tab=updates",
+   "title": "Fortnightly update 2026-12-15 (3rd Tuesday; EU run): market surveillance designation follow-up — 20 instruments added or re-checked, incl…",
+   "content_text": "Fortnightly update 2026-12-15 (3rd Tuesday; EU run): market surveillance designation follow-up — 20 instruments added or re-checked, including Slovakia's first row (SK-P-01), Denmark's designation adopted 3 December (DK-P-04) and the EU sandbox framework (EU-P-14, Regulation (EU) 2026/2487); the Netherlands DARS sandbox opened 9 December (NL-P-03) with supervisors still undesignated, so the MSA table is unchanged at 14 in force / 8 Bill / 5 not tracked. Counts: 18 incidents, 33 responses, 72 instruments; 26 of 27 member states now have a verified row (Croatia still none); backlog 43.",
+   "date_published": "2026-12-15T12:00:00+00:00"
+  },
+  {
    "id": "https://suhaimizainalshah.github.io/EU-AI-Governance-Tracker/index.html#tab=updates-2026-12-02-CY-P-02; EE-P-02; NL-P-02; PT-P-03; RO-P-02; SE-P-03; FI-P-03; PL-P-03; CZ-P-02; LV-P-02",
    "url": "https://aibenar.dev/EU-AI-Governance-Tracker/index.html#tab=updates",
    "title": "MSA research pass, expedited from 15 December: designation verified for 8 of the 11 states with no MSA row — Cyprus, Czechia, Estonia, La…",
