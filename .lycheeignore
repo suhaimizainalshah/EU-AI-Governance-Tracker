@@ -140,3 +140,16 @@ https://valtioneuvosto\.fi/
 # Re-check if the host stops refusing automated requests; do not
 # re-source to a third-party mirror.
 https://njt\.jog\.gov\.hu/jogszabaly/2025-75-00-00
+
+# www.cert.europa.eu (CERT-EU, EU-R-08's source and a supporting source for
+# EU-I-02) returned 502 Bad Gateway to the automated checker in the PR #25
+# link-check run on 19 Dec 2026 (run 50510001497), and the failure
+# reproduced on a re-check later that day, even with lychee's 5 retries.
+# The page is live: verified by hand on 20 Dec 2026 — HEAD and GET, with
+# and without a lychee user-agent, all return 200, and the page title
+# matches the EU-R-08 record. An archived copy is already recorded in
+# data/archive.json. Only this page is excluded; other cert.europa.eu
+# links still pass the check. Re-check if the host stops returning 502
+# to automated runners; do not re-source to a third-party mirror, as
+# CERT-EU is the primary source for its own advisory.
+https://www\.cert\.europa\.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex

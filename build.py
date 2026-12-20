@@ -26,13 +26,12 @@ FEED_ID_BASE = "https://suhaimizainalshah.github.io/EU-AI-Governance-Tracker"
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data")
-VERSION = "0.2"
-VERIFIED = "2026-12-02"
+VERSION = "0.3"
 # How often the tracker is checked, and when it last was. After EVERY check, set LAST_CHECKED to that day, even if nothing new was found:
 # the page says "Updated every two weeks. Last checked …" and shows an overdue notice by itself if a check is late.
+# (verified, worked out from the rows below, is the newest record; LAST_CHECKED never falls behind it.)
 UPDATE_EVERY_DAYS = 14
-LAST_CHECKED = "2026-12-02"
-LAST_CHECKED = max(LAST_CHECKED, VERIFIED)
+LAST_CHECKED = "2026-12-15"
 CREDIT = "Prepared by Suhaimi Zainal Shah with assistance from Muse and Claude AI (Anthropic)."
 
 PLACES = [
@@ -254,13 +253,16 @@ if errors:                                         # the compute checks run afte
         print("  - " + e, file=sys.stderr)
     sys.exit(1)
 
+verified = max(r["verified_on"] for r in incidents + responses + instruments)
+LAST_CHECKED = max(LAST_CHECKED, verified)
+
 data = {
     "meta": {
         "version": VERSION,
-        "verified": VERIFIED,
+        "verified": verified,
         "checked": LAST_CHECKED,
         "update_every_days": UPDATE_EVERY_DAYS,
-        "built": VERIFIED,
+        "built": date.today().isoformat(),
         "credit": CREDIT,
         "counts": {"incidents": len(incidents), "responses": len(responses),
                    "instruments": len(instruments), "backlog": len(backlog)},
