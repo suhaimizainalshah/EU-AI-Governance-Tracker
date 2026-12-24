@@ -235,7 +235,7 @@ header.site .head-row .mark svg{width:3.5rem;height:3.5rem}
 </header>
 <main id="main">
 <div class="overdue" id="overdue" role="status" hidden></div>
-  <div class="wrap"><p class="poc"><strong>Proof of concept, version <span id="poc-version">0.3</span>.</strong> A curated sample, not a full census: only items with a checked source are included, and every entry links to its source. “No response recorded” means none was found. The <a href="#tab=method">Method tab</a> shows coverage, and the Updates tab lists what is still queued.</p></div>
+  <div class="wrap"><p class="poc"><strong>Proof of concept, version <span id="poc-version">0.4</span>.</strong> A curated sample, not a full census: only items with a checked source are included, and every entry links to its source. “No response recorded” means none was found. The <a href="#tab=method">Method tab</a> shows coverage, and the Updates tab lists what is still queued.</p></div>
   <div class="wrap layout">
     <aside id="rail" aria-label="Filters"></aside>
     <div id="view"></div>
@@ -263,6 +263,7 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
 <script src="map.js"></script>
 <script src="chart-builder.js"></script>
 <script src="compute.js"></script>
+<script src="wider.js"></script>
 <script>
 /* Honest timing (December 2026): how often this tracker is checked, when it last was, and, worked out on the reader's own device,
    whether a check is late. The notice appears by itself, and disappears once the last-checked date is updated and the page rebuilt. */
@@ -294,7 +295,7 @@ if (DATA && DATA.meta && DATA.meta.preview) {            // a pull-request previ
   'use strict';
   var $ = function (s) { return document.querySelector(s); };
   function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
-  var TABS = [['cases', 'Cases'], ['policies', 'Policies'], ['compute', 'Compute'], ['compare', 'Compare'], ['updates', 'Updates'], ['review', 'Review'], ['visitors', 'Visitors'], ['method', 'Method']];
+  var TABS = [['cases', 'Cases'], ['policies', 'Policies'], ['compute', 'Compute'], ['wider', 'Wider Europe'], ['compare', 'Compare'], ['updates', 'Updates'], ['review', 'Review'], ['visitors', 'Visitors'], ['method', 'Method']];
   if (!(DATA.meta && DATA.meta.preview)) TABS = TABS.filter(function (t) { return t[0] !== 'review'; });   // Review shows only in pull-request previews
   var THEMES = ['deepfake-fraud', 'sexual-deepfakes', 'political-deepfakes', 'election-integrity', 'online-safety', 'general-ai', 'data-protection'];
   var PLACE_NAMES = {};
@@ -765,6 +766,7 @@ if (DATA && DATA.meta && DATA.meta.preview) {            // a pull-request previ
   function renderMethod() {
     $('#view').innerHTML = '<section class="panel"><h2>Method</h2>' +
       '<p><strong>The Compute tab.</strong> It records published facts about compute in the EU: the rules that use training compute (the AI Act\'s 10<sup>25</sup> threshold and its dates), data-centre reporting rules, public compute projects (the AI Factories and the AI Gigafactories call), and a profile of whether compute could be checked. Every row has an official source and the date it was checked; a profile cell that was not checked is shown as \u201cnot checked yet\u201d, never guessed. Capacity figures in megawatts are left out until they can be sourced to something a reader can open and check.</p>' +
+      '<p><strong>The Wider Europe tab.</strong> It covers 13 European countries outside the EU: the United Kingdom, Norway, Switzerland, Liechtenstein, Iceland, Ukraine, Moldova and the six Western Balkans. The scope is Council of Europe members outside the EU, plus Kosovo. Russia is not included because it stopped being a member in March 2022, and T\u00fcrkiye is covered in the MENAT tracker. These records have their own list and are never added to the EU totals. Rows that rest on a secondary source are marked as medium confidence.</p>' +
       '<p><strong>Verifiable-only.</strong> Every row has a source link to a primary or official source (the EU Official Journal, the European Commission, the EU AI Office, a member-state government or regulator). Anything unsure goes in the backlog, never into the data.</p>' +
       '<p><strong>What counts as a response.</strong> Any action by a government body or a person with official authority: statements, advisories, investigations, orders, fines, laws. Company, party, researcher and news statements do not count.</p>' +
       '<p><strong>Dates.</strong> An incident date is the earliest public record, with honest precision (day, month or year) and onset certainty (documented, approximate or unknown). A response dated before its incident is a build error.</p>' +
@@ -902,8 +904,8 @@ if (DATA && DATA.meta && DATA.meta.preview) {            // a pull-request previ
      * counted). The split is spelled out in the tab's tooltip and label. */
     var nSites = (DATA.compute && DATA.compute.sites) ? DATA.compute.sites.length : 0;
     var nMeasures = (DATA.compute && DATA.compute.measures) ? DATA.compute.measures.length : 0;
-    var counts = { cases: DATA.incidents.length, policies: DATA.instruments.length, compute: nSites + nMeasures };
-    var notes = { compute: nSites + ' AI Factory sites + ' + nMeasures + ' compute measures' };
+    var counts = { cases: DATA.incidents.length, policies: DATA.instruments.length, compute: nSites + nMeasures, wider: (DATA.wider || []).length };
+    var notes = { compute: nSites + ' AI Factory sites + ' + nMeasures + ' compute measures', wider: 'outside the EU totals' };
     $('#tabs').innerHTML = TABS.map(function (t) {
       var n = counts[t[0]] != null ? '<span class="tabn">' + counts[t[0]] + '</span>' : '';
       var note = notes[t[0]] ? ' title="' + notes[t[0]] + '" aria-label="' + t[1] + ', ' + counts[t[0]] + ' records: ' + notes[t[0]] + '"' : '';
@@ -1010,6 +1012,7 @@ if (DATA && DATA.meta && DATA.meta.preview) {            // a pull-request previ
     else if (state.tab === 'review') renderReview();
     else if (state.tab === 'visitors') renderVisitors();
     else if (state.tab === 'compute') { if (window.ComputeTab) window.ComputeTab.render(document.getElementById('view'), DATA); else $('#view').innerHTML = '<section class="panel"><p>The Compute tab could not load. Please reload the page.</p></section>'; }
+    else if (state.tab === 'wider') { if (window.WiderTab) window.WiderTab.render(document.getElementById('view'), DATA); else $('#view').innerHTML = '<section class="panel"><p>The Wider Europe tab could not load. Please reload the page.</p></section>'; }
     else renderMethod();
   }
   /* ------------------------------------------------ visitor counting (GoatCounter, no cookies), as on the ASEAN tracker

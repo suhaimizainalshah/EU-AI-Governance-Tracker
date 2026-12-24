@@ -693,6 +693,192 @@
      }
     ]
    }
+  },
+  {
+   "name": "wider-europe",
+   "path": "data/wider_europe.csv",
+   "profile": "tabular-data-resource",
+   "schema": {
+    "fields": [
+     {
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "pattern": "^WE-[A-Z]{2}-\\d{2}$"
+      },
+      "name": "id",
+      "type": "string"
+     },
+     {
+      "constraints": {
+       "required": true,
+       "enum": [
+        "GB",
+        "NO",
+        "CH",
+        "LI",
+        "IS",
+        "UA",
+        "MD",
+        "AL",
+        "BA",
+        "XK",
+        "ME",
+        "MK",
+        "RS"
+       ]
+      },
+      "name": "country",
+      "type": "string"
+     },
+     {
+      "constraints": {
+       "required": true,
+       "pattern": "^\\d{4}(-\\d{2})?(-\\d{2})?$"
+      },
+      "name": "date",
+      "type": "string"
+     },
+     {
+      "constraints": {
+       "required": true,
+       "enum": [
+        "day",
+        "month",
+        "year"
+       ]
+      },
+      "name": "date_precision",
+      "type": "string"
+     },
+     {
+      "constraints": {
+       "required": true,
+       "enum": [
+        "rule",
+        "guidance",
+        "strategy",
+        "institution",
+        "treaty",
+        "case",
+        "court",
+        "enforcement",
+        "publication",
+        "compute"
+       ]
+      },
+      "name": "kind",
+      "type": "string"
+     },
+     {
+      "constraints": {
+       "required": true,
+       "enum": [
+        "in_force",
+        "adopted",
+        "draft",
+        "proposed",
+        "signed",
+        "ratified",
+        "ongoing",
+        "final",
+        "recorded"
+       ]
+      },
+      "name": "status",
+      "type": "string"
+     },
+     {
+      "constraints": {
+       "required": true,
+       "enum": [
+        "yes",
+        "no"
+       ]
+      },
+      "name": "binding",
+      "type": "string"
+     },
+     {
+      "constraints": {
+       "required": true
+      },
+      "name": "title",
+      "type": "string"
+     },
+     {
+      "constraints": {
+       "required": true
+      },
+      "name": "summary",
+      "type": "string"
+     },
+     {
+      "constraints": {
+       "required": true
+      },
+      "name": "issuer",
+      "type": "string"
+     },
+     {
+      "constraints": {
+       "required": true
+      },
+      "name": "source_title",
+      "type": "string"
+     },
+     {
+      "constraints": {
+       "required": true,
+       "pattern": "^https://.+"
+      },
+      "name": "source_url",
+      "type": "string"
+     },
+     {
+      "constraints": {
+       "pattern": "^https://.+"
+      },
+      "name": "more_sources",
+      "type": "string"
+     },
+     {
+      "constraints": {
+       "required": true,
+       "enum": [
+        "high",
+        "medium",
+        "low"
+       ]
+      },
+      "name": "confidence",
+      "type": "string"
+     },
+     {
+      "constraints": {
+       "required": true,
+       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
+      "name": "verified_on",
+      "type": "string"
+     },
+     {
+      "constraints": {
+       "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
+      "name": "ratified_on",
+      "type": "string"
+     },
+     {
+      "name": "next_milestone",
+      "type": "string"
+     },
+     {
+      "name": "notes",
+      "type": "string"
+     }
+    ]
+   }
   }
  ],
  "title": "EU AI Governance Tracker — data"

@@ -6,6 +6,13 @@
  "description": "Updates to the EU AI Governance and Safety Tracker: new verified rows, corrections and releases.",
  "items": [
   {
+   "id": "https://suhaimizainalshah.github.io/EU-AI-Governance-Tracker/index.html#tab=updates-2026-12-24-WE-GB-01 to WE-RS-07",
+   "url": "https://aibenar.dev/EU-AI-Governance-Tracker/index.html#tab=updates",
+   "title": "Version 0.4: new Wider Europe tab with 108 records for 13 European countries outside the EU, starting with the United Kingdom, then Norwa…",
+   "content_text": "Version 0.4: new Wider Europe tab with 108 records for 13 European countries outside the EU, starting with the United Kingdom, then Norway, Switzerland, Liechtenstein, Iceland, Ukraine, Moldova and the Western Balkans. The tab shows who has signed and ratified the Council of Europe AI convention. The UK entry moved there from the Compute tab. EU counts are unchanged.",
+   "date_published": "2026-12-24T12:00:00+00:00"
+  },
+  {
    "id": "https://suhaimizainalshah.github.io/EU-AI-Governance-Tracker/index.html#tab=updates-2026-12-19-HU-P-02",
    "url": "https://aibenar.dev/EU-AI-Governance-Tracker/index.html#tab=updates",
    "title": "Version 0.3: homepage brought into line with the ASEAN and MENAT trackers — a question-led summary with headline counts and records compu…",

@@ -26,7 +26,7 @@ FEED_ID_BASE = "https://suhaimizainalshah.github.io/EU-AI-Governance-Tracker"
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data")
-VERSION = "0.3"
+VERSION = "0.4"
 # How often the tracker is checked, and when it last was. After EVERY check, set LAST_CHECKED to that day, even if nothing new was found:
 # the page says "Updated every two weeks. Last checked …" and shows an overdue notice by itself if a check is late.
 # (verified, worked out from the rows below, is the newest record; LAST_CHECKED never falls behind it.)
@@ -247,8 +247,30 @@ for r in compute_profile:
 for t, rows in (("measure", compute_measures), ("site", compute_sites), ("profile", compute_profile)):
     ids = [r.get("id") for r in rows]; check(len(ids) == len(set(ids)), f"compute {t}: every id must be unique")
 compute_measures.sort(key=lambda m: m["date"], reverse=True)
-if errors:                                         # the compute checks run after the main ones, so report their errors here too
-    print(f"{len(errors)} problem(s) in the compute data; nothing was written:", file=sys.stderr)
+
+# ---------- Wider Europe: countries outside the EU (0.4). Optional file, never added to the EU counts.
+W_PLACES = {"GB": "United Kingdom", "NO": "Norway", "CH": "Switzerland", "LI": "Liechtenstein", "IS": "Iceland", "UA": "Ukraine", "MD": "Moldova",
+            "AL": "Albania", "BA": "Bosnia and Herzegovina", "XK": "Kosovo", "ME": "Montenegro", "MK": "North Macedonia", "RS": "Serbia"}
+W_KIND = {"rule", "guidance", "strategy", "institution", "treaty", "case", "court", "enforcement", "publication", "compute"}
+W_STATUS = {"in_force", "adopted", "draft", "proposed", "signed", "ratified", "ongoing", "final", "recorded"}
+wider = read_optional("wider_europe.csv")
+for r in wider:
+    i = r.get("id", "?"); w = f"wider europe {i}"
+    check(r.get("country") in W_PLACES and re.match(rf"^WE-{r.get('country')}-\d{{2}}$", i), f"{w}: country must be one of {sorted(W_PLACES)} and match the id")
+    check(r.get("date_precision") in ("day", "month", "year") and valid_date(r.get("date", ""), r.get("date_precision", "")) and real_date(r.get("date", "")), f"{w}: date must be a real date matching its date_precision")
+    check(r.get("kind") in W_KIND, f"{w}: kind must be one of {sorted(W_KIND)}")
+    check(r.get("status") in W_STATUS, f"{w}: status must be one of {sorted(W_STATUS)}")
+    check(r.get("binding") in ("yes", "no"), f"{w}: binding must be yes or no")
+    check(r.get("confidence") in C_CONF, f"{w}: confidence must be high, medium or low")
+    check(all(r.get(k) for k in ("title", "summary", "issuer", "source_title")), f"{w}: title, summary, issuer and source_title are required")
+    check(valid_date(r.get("verified_on", ""), "day"), f"{w}: verified_on must be YYYY-MM-DD")
+    check((r.get("status") == "ratified") == bool(r.get("ratified_on")) and (not r.get("ratified_on") or valid_date(r["ratified_on"], "day")), f"{w}: ratified_on is needed, as YYYY-MM-DD, only when status is ratified")
+    check(r.get("source_url", "").startswith("https://"), f"{w}: a source link starting with https:// is required")
+    check(not r.get("more_sources") or r["more_sources"].startswith("https://"), f"{w}: more_sources must start with https://")
+_wids = [r.get("id") for r in wider]; check(len(_wids) == len(set(_wids)), "wider europe: every id must be unique")
+wider.sort(key=lambda r: r["date"], reverse=True)
+if errors:                                         # these checks run after the main ones, so report their errors here too
+    print(f"{len(errors)} problem(s) in the compute or Wider Europe data; nothing was written:", file=sys.stderr)
     for e in errors:
         print("  - " + e, file=sys.stderr)
     sys.exit(1)
@@ -270,6 +292,7 @@ data = {
     "places": [{"code": c, "name": n} for c, n in PLACES],
     "coverage": coverage,
     "compute": {"measures": compute_measures, "sites": compute_sites, "profile": compute_profile},
+    "wider": wider,
     "incidents": incidents,
     "responses": responses,
     "instruments": instruments,
@@ -302,7 +325,7 @@ with open(os.path.join(ROOT, "data.json"), "w", encoding="utf-8") as f:
 # One JSON file per row type, next to the CSVs they mirror.
 for name, rows in (("incidents", incidents), ("responses", responses),
                    ("instruments", instruments), ("backlog", backlog),
-                   ("changelog", changelog), ("events", events)):
+                   ("changelog", changelog), ("events", events), ("wider_europe", wider)):
     with open(os.path.join(DATA, f"{name}.json"), "w", encoding="utf-8") as f:
         json.dump(rows, f, ensure_ascii=False, indent=1)
 
@@ -346,6 +369,14 @@ for p in instruments:
 <p>{hesc(p['summary'])}</p>
 <p>Source: <a href="{hesc(p['source_url'])}">{hesc(p['source_title'] or p['source_url'])}</a></p>
 <p><a href="{row_anchor(p['id'], 'policies')}">Open this policy in the tracker</a></p>
+</article>""")
+for r in wider:
+    articles.append(f"""<article id="{hesc(r['id'])}">
+<h2>{hesc(r['title'])}</h2>
+<p><strong>Wider Europe (outside the EU totals) · {hesc(W_PLACES[r['country']])} · {hesc(r['date'])}</strong></p>
+<p>{hesc(r['summary'])}</p>
+<p>Source: <a href="{hesc(r['source_url'])}">{hesc(r['source_title'])}</a></p>
+<p><a href="{row_anchor(r['id'], 'wider')}">Open this record in the tracker</a></p>
 </article>""")
 rows_html = f"""<!doctype html>
 <html lang="en-GB">
