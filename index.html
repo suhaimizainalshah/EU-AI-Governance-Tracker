@@ -11,12 +11,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AI Benar">
 <meta property="og:title" content="EU AI Governance Tracker: AI Act Across 27 States">
-<meta property="og:description" content="A verifiable record of AI governance in the EU and its 27 member states: incidents, official responses, AI Act instruments and compute, all sourced.">
+<meta property="og:description" content="A verifiable record of AI governance in the EU and its 27 member states: cases, responses, policies and compute, all sourced.">
 <meta property="og:url" content="https://aibenar.dev/EU-AI-Governance-Tracker/">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="EU AI Governance Tracker: AI Act Across 27 States">
-<meta name="twitter:description" content="A verifiable record of AI governance in the EU and its 27 member states: incidents, official responses, AI Act instruments and compute, all sourced.">
-<meta name="description" content="A verifiable record of AI governance in the EU and its 27 member states: incidents, official responses, AI Act instruments and compute, all sourced.">
+<meta name="twitter:description" content="A verifiable record of AI governance in the EU and its 27 member states: cases, responses, policies and compute, all sourced.">
+<meta name="description" content="A verifiable record of AI governance in the EU and its 27 member states: cases, responses, policies and compute, all sourced.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%231b5e4f'/%3E%3Cpath d='M4.6 12V8.6M7 12V5.6M9.4 12V9M11.8 12V7.2' stroke='%23ffffff' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="alternate" type="application/rss+xml" title="EU AI Governance and Safety Tracker — updates" href="feed.xml">
 <link rel="alternate" type="application/feed+json" title="EU AI Governance and Safety Tracker — updates" href="feed.json">
@@ -242,7 +242,7 @@ html:not([data-theme="dark"]) header.site::before{background-image:url("data:ima
       <a class="mark" href="./" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true" focusable="false"><rect x="1" y="1" width="46" height="46" rx="11" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".55"/><path d="M13 36V27M20 36V16M27 36V28M34 36V22" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="34" cy="13" r="3.2" fill="currentColor"/></svg></a>
       <div class="head-text">
         <h1><a class="title-home" href="./" title="Back to the start of the tracker">EU AI Governance and Safety Tracker</a></h1>
-        <p class="lede">A public, verifiable record of AI governance and AI safety in the European Union: what went wrong, who officially responded and when, and which rules were already in place. All 27 member states plus EU-wide action — incidents, official responses, policy instruments and compute. Every entry has a source link.</p>
+        <p class="lede">A public, verifiable record of AI governance and AI safety in the European Union: what went wrong, who officially responded and when, and which rules were already in place. All 27 member states plus EU-wide action — cases, responses, policies and compute. Every entry has a source link.</p>
         <p class="meta-line"><span class="meta-counts counts" id="head-counts"></span><span class="meta-status" id="head-verified"></span></p>
         <div class="hsearch" id="pf-slot" role="search" aria-label="Search the tracker"></div>
       </div>
@@ -555,9 +555,9 @@ if (DATA && DATA.meta && DATA.meta.preview) {            // a pull-request previ
     var rowLink = function (id) { return '<a href="#tab=cases&row=' + encodeURIComponent(id) + '">' + esc(id) + '</a>'; };
     var card = function (n, l) { return '<div class="qcard"><span class="n">' + n + '</span><span class="l">' + l + '</span></div>'; };
     var records = [
-      mostCases ? '<li><b>Most incidents:</b> ' + esc(PLACE_NAMES[mostCases] || mostCases) + ' — ' + byCountry[mostCases] + '.</li>' : '',
+      mostCases ? '<li><b>Most cases:</b> ' + esc(PLACE_NAMES[mostCases] || mostCases) + ' — ' + byCountry[mostCases] + '.</li>' : '',
       maxResp ? '<li><b>Most responses on one incident:</b> ' + mostResp.map(rowLink).join(' and ') + ' — ' + maxResp + '.</li>' : '',
-      lags.length ? '<li><b>Fastest first response:</b> same day, in ' + sameDay + ' of ' + lags.length + ' incidents where both dates are known to the day.</li>' : '',
+      lags.length ? '<li><b>Fastest first response:</b> same day, in ' + sameDay + ' of ' + lags.length + ' cases where both dates are known to the day.</li>' : '',
       slowest ? '<li><b>Longest wait for a first response:</b> ' + rowLink(slowest.id) + ' — ' + slowest.lag + ' days.</li>' : '',
       topTheme ? '<li><b>Biggest theme:</b> ' + esc(THEME_LABELS[topTheme] || topTheme) + ' — ' + byTheme[topTheme] + ' of ' + INC.length + ' incidents.</li>' : '',
       firstCase ? '<li><b>Earliest incident:</b> ' + rowLink(firstCase.id) + ' — ' + esc(longDate(firstCase.date, firstCase.date_precision)) + '.</li>' : '',
@@ -565,16 +565,16 @@ if (DATA && DATA.meta && DATA.meta.preview) {            // a pull-request previ
     ].filter(Boolean).join('');
     return '<section class="qblock" aria-label="The tracker at a glance">' +
       '<p class="q">The AI Act is law — but who enforces it, and how fast?</p>' +
-      '<p class="a">Official responses attach to ' + answered + ' of the ' + INC.length + ' recorded incidents, with ' + bindR + ' binding actions among ' + RESP.length + ' responses in all, while ' + (DATA.backlog || []).length + ' further items are still queued for verification.</p>' +
+      '<p class="a">Official responses attach to ' + answered + ' of the ' + INC.length + ' recorded cases, with ' + bindR + ' binding actions among ' + RESP.length + ' responses in all, while ' + (DATA.backlog || []).length + ' further items are still queued for verification.</p>' +
       '<div class="qcards" role="group" aria-label="Headline counts">' +
-      card(INC.length, 'incidents — recorded across ' + nIncStates + ' member states and EU-wide, from ' + esc(longDate(firstCase.date, firstCase.date_precision)) + ' to ' + esc(longDate(lastCase.date, lastCase.date_precision)) + '.') +
-      card(RESP.length, 'official responses — ' + bindR + ' binding, ' + (RESP.length - bindR) + ' non-binding; ' + (INC.length - answered) + ' incidents have no recorded response.') +
-      card(POL.length, 'instruments — ' + inForce + ' in force and ' + bindP + ' binding, across ' + (nCovered === states.length ? 'all ' + states.length + ' member states' : nCovered + ' of the ' + states.length + ' member states') + ' and EU-wide' + (missing.length ? '; ' + missing.map(function (c) { return esc(PLACE_NAMES[c] || c); }).join(', ') + ' has no verified row yet' : '') + '.') +
+      card(INC.length, 'cases — recorded across ' + nIncStates + ' member states and EU-wide, from ' + esc(longDate(firstCase.date, firstCase.date_precision)) + ' to ' + esc(longDate(lastCase.date, lastCase.date_precision)) + '.') +
+      card(RESP.length, 'official responses — ' + bindR + ' binding, ' + (RESP.length - bindR) + ' non-binding; ' + (INC.length - answered) + ' cases have no recorded response.') +
+      card(POL.length, 'policies — ' + inForce + ' in force and ' + bindP + ' binding, across ' + (nCovered === states.length ? 'all ' + states.length + ' member states' : nCovered + ' of the ' + states.length + ' member states') + ' and EU-wide' + (missing.length ? '; ' + missing.map(function (c) { return esc(PLACE_NAMES[c] || c); }).join(', ') + ' has no verified row yet' : '') + '.') +
       card(msaForce + ' of ' + states.length, 'member states with a market surveillance designation in force — ' + msaBill + ' more in bills, ' + msaNone + ' not yet tracked. See Compare.') +
       card((DATA.backlog || []).length, 'queued for verification — ' + medQ + ' of them medium priority or above; nothing in the queue is asserted.') +
       '</div>' +
       '<div class="records"><h3>Records in this version</h3><ul>' + records + '</ul></div>' +
-      '<p class="src-line">Counts from the tracker&rsquo;s own rows, verified ' + esc(longDate(DATA.meta.verified, 'day')) + '. Incidents cover ' + esc(longDate(firstCase.date, firstCase.date_precision)) + ' to ' + esc(longDate(lastCase.date, lastCase.date_precision)) + '; the earliest instrument dates to ' + esc(longDate(firstPol.date, firstPol.date_precision)) + '.</p>' +
+      '<p class="src-line">Counts from the tracker&rsquo;s own rows, verified ' + esc(longDate(DATA.meta.verified, 'day')) + '. Cases cover ' + esc(longDate(firstCase.date, firstCase.date_precision)) + ' to ' + esc(longDate(lastCase.date, lastCase.date_precision)) + '; the earliest policy dates to ' + esc(longDate(firstPol.date, firstPol.date_precision)) + '.</p>' +
       '</section>';
   }
   function renderCases() {
@@ -790,6 +790,7 @@ if (DATA && DATA.meta && DATA.meta.preview) {            // a pull-request previ
       '<p><strong>The Compute tab.</strong> It records published facts about compute in the EU: the rules that use training compute (the AI Act\'s 10<sup>25</sup> threshold and its dates), data-centre reporting rules, public compute projects (the AI Factories and the AI Gigafactories call), and a profile of whether compute could be checked. Every row has an official source and the date it was checked; a profile cell that was not checked is shown as \u201cnot checked yet\u201d, never guessed. Capacity figures in megawatts are left out until they can be sourced to something a reader can open and check. The Compute tab count is the sites and the measures together: ' + ((DATA.compute && DATA.compute.sites) ? DATA.compute.sites.length : 0) + ' AI Factory sites + ' + ((DATA.compute && DATA.compute.measures) ? DATA.compute.measures.length : 0) + ' compute measures = ' + (((DATA.compute && DATA.compute.sites) ? DATA.compute.sites.length : 0) + ((DATA.compute && DATA.compute.measures) ? DATA.compute.measures.length : 0)) + '. The checkability profile cells are notes and are not counted in it.</p>' +
       '<p><strong>The Wider Europe tab.</strong> It covers 13 European countries outside the EU: the United Kingdom, Norway, Switzerland, Liechtenstein, Iceland, Ukraine, Moldova and the six Western Balkans. The scope is Council of Europe members outside the EU, plus Kosovo. Russia is not included because it stopped being a member in March 2022, and T\u00fcrkiye is covered in the MENAT tracker. These records have their own list and are never added to the EU totals. Rows that rest on a secondary source are marked as medium confidence.</p>' +
       '<p><strong>Verifiable-only.</strong> Every row has a source link to a primary or official source (the EU Official Journal, the European Commission, the EU AI Office, a member-state government or regulator). Anything unsure goes in the backlog, never into the data.</p>' +
+      '<p><strong>What the three counts mean.</strong> <strong>Cases</strong> are recorded AI incidents with a checked source. <strong>Responses</strong> are official responses to those cases. <strong>Policies</strong> are the policy instruments in place: laws, bills, regulations, strategies, guidelines and institutions, binding and non-binding. The downloadable data keeps the plainer file names <code>incidents</code> and <code>instruments</code> for the same rows.</p>' +
       '<p><strong>What counts as a response.</strong> Any action by a government body or a person with official authority: statements, advisories, investigations, orders, fines, laws. Company, party, researcher and news statements do not count.</p>' +
       '<p><strong>Dates.</strong> An incident date is the earliest public record, with honest precision (day, month or year) and onset certainty (documented, approximate or unknown). A response dated before its incident is a build error.</p>' +
       '<p><strong>Confidence.</strong> <em>High</em> means an official or primary source, or several agreeing sources. <em>Medium</em> means one secondary source or disagreement, explained in the notes.</p>' +
@@ -1194,7 +1195,7 @@ if (DATA && DATA.meta && DATA.meta.preview) {            // a pull-request previ
   });
   // header + theme
   var c = DATA.meta.counts;
-  document.getElementById('head-counts').textContent = c.incidents + ' incidents · ' + c.responses + ' responses · ' + c.instruments + ' instruments';
+  document.getElementById('head-counts').textContent = c.incidents + ' cases · ' + c.responses + ' responses · ' + c.instruments + ' policies';
   document.getElementById('head-verified').textContent = cadenceInfo(DATA.meta).label + ' Version ' + DATA.meta.version + '.';
   showCadence(DATA.meta, null, document.getElementById('overdue'));
   document.getElementById('credit').textContent = DATA.meta.credit;
