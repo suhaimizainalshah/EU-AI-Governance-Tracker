@@ -4,7 +4,7 @@ The data in this tracker (the CSV files under `data/`, and the dataset embedded 
 
 You are free to share and adapt the data, including for commercial use, provided you give appropriate credit, provide a link to the licence, and indicate if changes were made.
 
-Suggested attribution: "EU AI Governance Tracker, by Suhaimi Zainal Shah, licensed under CC BY 4.0."
+Suggested attribution: "EU AI Governance and Safety Tracker, AI Benar Advisory, licensed under CC BY 4.0."
 
 Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
 
