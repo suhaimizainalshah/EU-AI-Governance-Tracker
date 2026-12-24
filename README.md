@@ -2,7 +2,7 @@
 
 A public, verifiable record of **AI governance and AI safety** in the European Union: what went wrong, who officially responded and when, and which rules were already in place. All 27 member states plus EU-wide action — incidents, official responses, policy instruments and compute. Modelled on the [ASEAN AI Governance Tracker](https://aibenar.dev/ASEAN-AI-Governance-Tracker/) by the same author.
 
-**Status: Version 0.3 · 18 incidents · 33 responses · 72 instruments · 43 backlog items · data verified 19 December 2026 · market surveillance designations in force in 14 of 27 member states (8 bills, 5 not yet tracked).** Every row has a source link to a primary or official source.
+**Status: Version 0.3 · 18 incidents · 35 responses · 74 instruments · 44 backlog items · data verified 24 December 2026 · market surveillance designations in force in 14 of 27 member states (8 bills, 5 not yet tracked).** Every row has a source link to a primary or official source.
 
 ## Ask an AI about this tracker
 
@@ -86,7 +86,7 @@ Data: CC BY 4.0 (`DATA-LICENSE.md`). Code: MIT (`LICENSE`). Corrections: suhaimi
 
 Search is powered by [Pagefind](https://pagefind.app/) (MIT licence), a static full-text index built from the finished page. It runs entirely in the browser and is self-hosted in `pagefind/`.
 
-*Prepared by Suhaimi Zainal Shah with assistance from Muse and Claude AI (Anthropic). Version 0.3, data verified 19 December 2026.*
+*Prepared by Suhaimi Zainal Shah with assistance from Muse and Claude AI (Anthropic). Version 0.3, data verified 24 December 2026.*
 ## Addresses
 The tracker lives at **https://aibenar.dev/EU-AI-Governance-Tracker/**. Old `suhaimizainalshah.github.io` links redirect there automatically.
 The feeds' update IDs keep the old address on purpose (`FEED_ID_BASE` in `build.py`): an ID is a label, not a link, and changing it would make feed

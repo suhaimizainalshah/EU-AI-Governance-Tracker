@@ -1,8 +1,8 @@
 [
  {
-  "item": "National AI strategies for the remaining uncovered member states: Croatia, Slovakia",
+  "item": "National AI strategy for the remaining uncovered member state: Slovakia",
   "country": "all",
-  "why": "No verified row yet for either state; add only against official sources in a later run.",
+  "why": "No verified strategy row yet; add only against official sources in a later run.",
   "priority": "low"
  },
  {
@@ -22,12 +22,6 @@
   "country": "SK",
   "why": "Note the staging conflict: airegulationmap reports a first reading on 17 Sep 2026, while the Cybersecurity Database page (26 Nov 2026) says the bill was registered on 13 Mar 2026 for Government Legislative Council examination (file LRV-7651/2026).",
   "priority": "low"
- },
- {
-  "item": "Croatia National Plan for the Development of AI until 2032 (€932.1m, 33-measure action plan to 2028) — still a draft; entered 30-day public consultation 16 Oct 2026. Re-check after adoption.",
-  "country": "HR",
-  "why": "Consultation closed 15 Nov 2026; consultation report due 16 Dec 2026 and not located as of 15 Dec. The plan was presented on 8 Dec 2026 with updated figures (first action plan now 34 measures, EUR 386.1m to end-2028, EUR 936m to 2032; October draft: 33 measures, EUR 932.1m), but no government adoption decision or Narodne novine publication was located. Do not mark adopted; re-check after the consultation report.",
-  "priority": "medium"
  },
  {
   "item": "Croatia Act on Implementation of Regulation (EU) 2024/1689 — still being drafted by a ministry working group; no market surveillance or notifying authority designated.",
@@ -180,12 +174,6 @@
   "priority": "medium"
  },
  {
-  "item": "Sweden successor to the interim AI Act assignment from 1 January 2027 — whether the role transfers to the Swedish Digitalisation Authority is unconfirmed.",
-  "country": "SE",
-  "why": "Re-checked 15 Dec 2026: the successor authority is confirmed (Swedish Digitalisation Authority from 1 Jan 2027, SFS 2026:1769; PTS organisation number retained), but its instruction contains no AI Act market-surveillance designation and the interim assignment Fi2026/01365 expires 31 Dec 2026. Watch for a new government assignment or the SOU 2025:101 permanent law; SE-P-03 carries the detail, next check 5 Jan 2027.",
-  "priority": "medium"
- },
- {
   "item": "Sweden permanent supplementary AI Act law (SOU 2025:101, delivered 6 October 2025) — no government bill to the Riksdag located.",
   "country": "SE",
   "why": "",
@@ -256,5 +244,23 @@
   "country": "BE",
   "why": "Consultation page verified; the plan itself was not opened.",
   "priority": "low"
+ },
+ {
+  "item": "Dutch Data Protection Authority reports of 18 December 2026",
+  "country": "NL",
+  "why": "Seen in a secondary weekly digest only; open the authority's own pages before drafting: https://pitch.law/academy/news/2026-12-last-week-in-eu-ai-14-20-december-2026",
+  "priority": "medium"
+ },
+ {
+  "item": "Scientific Panel opinion on automation of AI research and development (17 December 2026)",
+  "country": "all",
+  "why": "Seen in the same secondary digest, just before the 19 December window. Find the primary text before drafting: https://pitch.law/academy/news/2026-12-last-week-in-eu-ai-14-20-december-2026",
+  "priority": "medium"
+ },
+ {
+  "item": "Draft Danish order designating AI Act market surveillance authorities",
+  "country": "DK",
+  "why": "Consultation reported on hoeringsportalen.dk; date and text not verified. Would settle the authority named against DK-P-03.",
+  "priority": "high"
  }
 ]
