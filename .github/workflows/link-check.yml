@@ -52,6 +52,10 @@ jobs:
       - name: Check links
         uses: lycheeverse/lychee-action@v2
         with:
+          # Pull requests accept timeouts, so one slow government site can't block a merge; they still fail
+          # on real breakage (404s, missing sites). The weekly run stays strict. Same rule and pinned
+          # version as the ASEAN tracker (24 Dec 2026: gov.pl and monitorpolski.gov.pl timed out).
+          lycheeVersion: v0.24.2
           # Retry transient failures: the EC's Interoperable Europe portal
           # (EE-P-01's source) intermittently returns 429/503 to automated
           # requests — seen as a 429 during the 23 Nov 2026 PR #5 checks and
@@ -64,7 +68,7 @@ jobs:
           # failing persistently, exclude it in .lycheeignore instead.
           # --timeout 30 (26 Nov 2026): slow government sites get 30 seconds per attempt instead of 20.
           args: >-
-            --verbose --no-progress
+            --verbose --no-progress ${{ github.event_name == 'pull_request' && '--accept-timeouts' || '' }}
             --max-retries 5 --retry-wait-time 10
             --timeout 30
             --root-dir ${{ env.SITE_ROOT }}

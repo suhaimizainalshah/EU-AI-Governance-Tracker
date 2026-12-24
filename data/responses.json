@@ -644,24 +644,5 @@
   "confidence": "high",
   "verified_on": "2026-12-24",
   "notes": "Report dated 21 Dec 2026, announced 22 Dec. The EDPS supervises AI used by EU institutions. It gives advice within the pilot and is not an enforcement action."
- },
- {
-  "id": "IT-R-06",
-  "incident_id": "",
-  "date": "2026-12-22",
-  "date_precision": "day",
-  "actor": "National Cybersecurity Agency (ACN)",
-  "actor_role": "Cybersecurity agency (Italy)",
-  "type": "advisory",
-  "binding": "no",
-  "legal_basis": "not_applicable",
-  "instrument_id": "",
-  "summary": "The ACN renewed its warning about cyber attacks carried out with agentic AI ahead of the holiday period.",
-  "source_title": "ACN: festivita natalizie, l'Agenzia rilancia l'allerta sugli attacchi fatti con l'intelligenza artificiale agentica",
-  "source_url": "https://www.acn.gov.it/portale/w/festivita-natalizie-l-agenzia-per-la-cybersicurezza-nazionale-rilancia-l-allerta-sugli-attacchi-fatti-con-l-intelligenza-artificiale-agentica-",
-  "more_sources": "",
-  "confidence": "high",
-  "verified_on": "2026-12-24",
-  "notes": "The ACN also holds an AI Act role under IT-P-03, but this is a cybersecurity alert and not AI Act enforcement."
  }
 ]

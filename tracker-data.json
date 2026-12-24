@@ -8,8 +8,8 @@
   "credit": "Prepared by Suhaimi Zainal Shah with assistance from Muse and Claude AI (Anthropic).",
   "counts": {
    "incidents": 18,
-   "responses": 35,
-   "instruments": 74,
+   "responses": 34,
+   "instruments": 73,
    "backlog": 44
   }
  },
@@ -267,10 +267,10 @@
    "name": "Italy",
    "incidents": 4,
    "incidents_with_response": 1,
-   "responses": 6,
+   "responses": 5,
    "binding": 5,
-   "instruments": 4,
-   "total": 14
+   "instruments": 3,
+   "total": 12
   },
   "LV": {
    "name": "Latvia",
@@ -401,6 +401,23 @@
     "confidence": "high"
    },
    {
+    "id": "CM-EU-12",
+    "jurisdiction": "EU",
+    "date": "2026-11-25",
+    "date_precision": "day",
+    "kind": "public_investment",
+    "actor": "EuroHPC Joint Undertaking",
+    "title": "AI Gigafactories deadline extended for Lot 2",
+    "summary": "The deadline for Lot 2 tenders (large-scale AI Gigafactories) was extended from 3 December to 30 December 2026 to give tenderers more time. Lot 1 still closes on 4 February 2027.",
+    "binding": "no",
+    "source_title": "EuroHPC JU: AI Gigafactories call for tenders",
+    "source_url": "https://eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en",
+    "more_sources": "",
+    "source_language": "en",
+    "verified_on": "2026-12-24",
+    "confidence": "high"
+   },
+   {
     "id": "CM-EU-09",
     "jurisdiction": "EU",
     "date": "2026-11-05",
@@ -408,7 +425,7 @@
     "kind": "public_investment",
     "actor": "EuroHPC Joint Undertaking",
     "title": "AI Gigafactories deadline extended for Lot 1",
-    "summary": "The deadline for Lot 1 tenders was extended to 4 February 2027 so member states can complete budget procedures; Lot 2 still closes on 3 December 2026.",
+    "summary": "The deadline for Lot 1 tenders was extended to 4 February 2027 so member states can complete budget procedures; Lot 2 was unchanged at that point and was extended later (see CM-EU-12).",
     "binding": "no",
     "source_title": "EuroHPC JU: AI Gigafactories call for tenders",
     "source_url": "https://eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en",
@@ -1990,25 +2007,6 @@
    "confidence": "high",
    "verified_on": "2026-12-24",
    "notes": "Report dated 21 Dec 2026, announced 22 Dec. The EDPS supervises AI used by EU institutions. It gives advice within the pilot and is not an enforcement action."
-  },
-  {
-   "id": "IT-R-06",
-   "incident_id": "",
-   "date": "2026-12-22",
-   "date_precision": "day",
-   "actor": "National Cybersecurity Agency (ACN)",
-   "actor_role": "Cybersecurity agency (Italy)",
-   "type": "advisory",
-   "binding": "no",
-   "legal_basis": "not_applicable",
-   "instrument_id": "",
-   "summary": "The ACN renewed its warning about cyber attacks carried out with agentic AI ahead of the holiday period.",
-   "source_title": "ACN: festivita natalizie, l'Agenzia rilancia l'allerta sugli attacchi fatti con l'intelligenza artificiale agentica",
-   "source_url": "https://www.acn.gov.it/portale/w/festivita-natalizie-l-agenzia-per-la-cybersicurezza-nazionale-rilancia-l-allerta-sugli-attacchi-fatti-con-l-intelligenza-artificiale-agentica-",
-   "more_sources": "",
-   "confidence": "high",
-   "verified_on": "2026-12-24",
-   "notes": "The ACN also holds an AI Act role under IT-P-03, but this is a cybersecurity alert and not AI Act enforcement."
   }
  ],
  "instruments": [
@@ -3813,31 +3811,6 @@
    "notes": "Added during the 15 Dec 2026 MSA follow-up because it is the EU framework for the national sandboxes the follow-up covers; verified on EUR-Lex."
   },
   {
-   "id": "IT-P-04",
-   "jurisdiction": "IT",
-   "date": "2026-12-22",
-   "date_precision": "day",
-   "effective_date": "2027-01-01",
-   "title": "Italy: notaries' professional conduct rules on the use of AI (Articles 62 to 66)",
-   "short_title": "Italian notaries AI conduct rules",
-   "instrument_type": "regulation",
-   "layer": "Binding AI law",
-   "binding": "yes",
-   "status": "adopted",
-   "themes": "general-ai",
-   "names_risk": "no",
-   "issuer": "National Council of Notaries (Consiglio Nazionale del Notariato)",
-   "summary": "New professional conduct rules let notaries use AI only as support for their work, under human control, with notice to clients and a training duty. Approved on 27 November 2026, published in Gazzetta Ufficiale No. 297 on 22 December 2026 and effective from 1 January 2027.",
-   "source_title": "Gazzetta Ufficiale No. 297, 22 Dec 2026",
-   "source_url": "https://www.gazzettaufficiale.it/eli/id/2026/12/22/26A06672/sg",
-   "more_sources": "",
-   "confidence": "high",
-   "verified_on": "2026-12-24",
-   "next_milestone": "Effective 1 January 2027",
-   "next_check": "2027-01-05",
-   "notes": "Dated to Gazzetta publication; approved by resolution 3-50 of 27 Nov 2026. These rules bind one profession and do not implement the EU AI Act. Inclusion and layer are for review."
-  },
-  {
    "id": "HR-P-01",
    "jurisdiction": "HR",
    "date": "2026-12-17",
@@ -4227,8 +4200,8 @@
   },
   {
    "date": "2026-12-24",
-   "change": "Update 2026-12-24, covering 19 to 24 December 2026: 2 new responses (EU-R-09 EDPS sandbox pilot report; IT-R-06 Italian cybersecurity warning on agentic AI), 2 new instruments (IT-P-04 notaries' AI conduct rules; HR-P-01 Croatia's national AI plan, adopted 17 December and promoted from the backlog). Updated: DK-P-03 adopted 17 December, act number pending; DK-P-04 published as Act No. 1302; SE-P-03 interim designations extended to 1 September 2027. All 27 member states now have a verified row. No AI Act fine or formal enforcement action, final Commission high-risk guidelines or new cited standard was found in the window. MSA table unchanged at 14 in force / 8 not yet in force / 5 not tracked. Counts: 18 incidents, 35 responses, 74 instruments; backlog 44.",
-   "rows": "EU-R-09;IT-R-06;IT-P-04;HR-P-01;DK-P-03;DK-P-04;SE-P-03"
+   "change": "Update 2026-12-24, covering 19 to 24 December 2026: 1 new response (EU-R-09 EDPS sandbox pilot report), 1 new instrument (HR-P-01 Croatia's national AI plan, adopted 17 December and promoted from the backlog). Updated: DK-P-03 adopted 17 December, act number pending; DK-P-04 published as Act No. 1302; SE-P-03 interim designations extended to 1 September 2027. All 27 member states now have a verified row. No AI Act fine or formal enforcement action, final Commission high-risk guidelines or new cited standard was found in the window. MSA table unchanged at 14 in force / 8 not yet in force / 5 not tracked. Counts: 18 incidents, 34 responses, 73 instruments; backlog 44. Compute tab: Lot 2 deadline for AI Gigafactories corrected to 30 December 2026 and recorded as CM-EU-12; the Compute count is now 33.",
+   "rows": "EU-R-09;HR-P-01;DK-P-03;DK-P-04;SE-P-03; CM-EU-09; CM-EU-12"
   }
  ],
  "events": [
