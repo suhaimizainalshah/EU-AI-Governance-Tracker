@@ -2,7 +2,7 @@
  "about": "Archived copies of this tracker's sources, in the Internet Archive's Wayback Machine. Updated by scripts/archive_sources.py.",
  "updated": "2026-12-24",
  "sources": 341,
- "archived": 265,
+ "archived": 266,
  "links": {
   "http://digital.gov.pt/pt/documentos/resolucao-do-conselho-de-ministros-2-2026": {
    "checked": "2026-12-16",
@@ -152,6 +152,12 @@
    "checked": "2026-12-24",
    "how": "already in the archive"
   },
+  "https://balkaninsight.com/2024/07/04/serbia-reacts-fast-over-ai-deepfake-video-of-pm-unlike-other-cases/bi/": {
+   "snapshot": "https://web.archive.org/web/20261115191042/https://balkaninsight.com/2024/07/04/serbia-reacts-fast-over-ai-deepfake-video-of-pm-unlike-other-cases/bi/",
+   "timestamp": "20261115191042",
+   "checked": "2026-12-24",
+   "how": "already in the archive"
+  },
   "https://bank.gov.ua/admin_uploads/article/Discussion_paper_AI-2026-03-24_eng.pdf?v=16": {
    "checked": "2026-12-24",
    "attempts": 1,
@@ -191,6 +197,11 @@
    "timestamp": "20260722163228",
    "checked": "2026-11-30",
    "how": "already in the archive"
+  },
+  "https://bosa.belgium.be/en/themes/digital-administration/digital-strategy-and-policy/national-convergence-plan-development-artificial-intelligence": {
+   "checked": "2026-12-24",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599": {
    "snapshot": "https://web.archive.org/web/20261214033535/https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599",
