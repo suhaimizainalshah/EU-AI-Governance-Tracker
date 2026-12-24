@@ -2,7 +2,7 @@
 
 A public, verifiable record of **AI governance and AI safety** in the European Union: what went wrong, who officially responded and when, and which rules were already in place. All 27 member states plus EU-wide action — incidents, official responses, policy instruments and compute. Modelled on the [ASEAN AI Governance Tracker](https://aibenar.dev/ASEAN-AI-Governance-Tracker/) by the same author.
 
-**Status: Version 0.3 · 18 incidents · 34 responses · 73 instruments · 44 backlog items · data verified 24 December 2026 · market surveillance designations in force in 14 of 27 member states (8 bills, 5 not yet tracked).** Every row has a source link to a primary or official source.
+**Status: Version 0.4 · 18 incidents · 34 responses · 73 instruments · 44 backlog items · data verified 24 December 2026 · market surveillance designations in force in 14 of 27 member states (8 bills, 5 not yet tracked).** Every row has a source link to a primary or official source.
 
 ## Ask an AI about this tracker
 
