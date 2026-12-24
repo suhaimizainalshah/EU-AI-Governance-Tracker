@@ -45,7 +45,7 @@ header.site .wrap { padding-top:1.25rem; padding-bottom:1.15rem; }
 .title-row .meta-line { margin:.8rem 0 0; }
 @media (max-width:600px){ .title-row { gap:.8rem; margin-top:1.1rem; } .title-row .lede { font-size:.98rem; margin-top:.5rem; } .title-row .meta-line { font-size:.86rem; margin-top:.55rem; } }
 .counts { font-weight:600; }
-.meta-line { color:var(--muted); font-size:.9rem; }
+.meta-line { color:var(--muted); font-size:.9rem; line-height:1.55; } .meta-line .meta-counts,.meta-line .meta-status{display:block} .meta-line .meta-counts{font-weight:600;color:#fff}
 button.theme-toggle { font:inherit; font-weight:600; color:inherit; background:transparent; border:1.5px solid var(--border); border-radius:999px; padding:.32rem .85rem; cursor:pointer; }
 button.theme-toggle:hover { border-color:currentColor; }
 /* Tabs: underline style with counts, as on the MENAT tracker, in a bar
@@ -243,7 +243,7 @@ html:not([data-theme="dark"]) header.site::before{background-image:url("data:ima
       <div class="head-text">
         <h1><a class="title-home" href="./" title="Back to the start of the tracker">EU AI Governance and Safety Tracker</a></h1>
         <p class="lede">A public, verifiable record of AI governance and AI safety in the European Union: what went wrong, who officially responded and when, and which rules were already in place. All 27 member states plus EU-wide action — incidents, official responses, policy instruments and compute. Every entry has a source link.</p>
-        <p class="meta-line"><span class="counts" id="head-counts"></span> · <span id="head-verified"></span></p>
+        <p class="meta-line"><span class="meta-counts counts" id="head-counts"></span><span class="meta-status" id="head-verified"></span></p>
         <div class="hsearch" id="pf-slot" role="search" aria-label="Search the tracker"></div>
       </div>
     </div>
@@ -257,7 +257,7 @@ html:not([data-theme="dark"]) header.site::before{background-image:url("data:ima
 <div class="wrap"><p class="abbr-tip" data-noabbr>Words with a <span class="abbr-demo">dotted underline</span> are short forms or organisations. Hover over one to see what it means, or tap it on a touchscreen. The <a href="#tab=method">Method tab</a> lists them all.</p></div>
 <main id="main">
 <div class="overdue" id="overdue" role="status" hidden></div>
-  <div class="wrap"><p class="poc"><strong>Proof of concept, version <span id="poc-version">0.4</span>.</strong> A curated sample, not a full census: only items with a checked source are included, and every entry links to its source. “No response recorded” means none was found. The <a href="#tab=method">Method tab</a> shows coverage, and the Updates tab lists what is still queued.</p></div>
+  <div class="wrap"><p class="poc"><strong>Proof of concept.</strong> A curated sample, not a full census: only items with a checked source are included, and every entry links to its source. “No response recorded” means none was found. The <a href="#tab=method">Method tab</a> shows coverage, and the Updates tab lists what is still queued.</p></div>
   <div class="wrap layout">
     <aside id="rail" aria-label="Filters"></aside>
     <div id="view"></div>
@@ -1196,7 +1196,6 @@ if (DATA && DATA.meta && DATA.meta.preview) {            // a pull-request previ
   var c = DATA.meta.counts;
   document.getElementById('head-counts').textContent = c.incidents + ' incidents · ' + c.responses + ' responses · ' + c.instruments + ' instruments';
   document.getElementById('head-verified').textContent = cadenceInfo(DATA.meta).label + ' Version ' + DATA.meta.version + '.';
-  var pocV = document.getElementById('poc-version'); if (pocV) pocV.textContent = DATA.meta.version;
   showCadence(DATA.meta, null, document.getElementById('overdue'));
   document.getElementById('credit').textContent = DATA.meta.credit;
   var savedTheme = null;
