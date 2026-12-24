@@ -98,11 +98,11 @@
         could be confirmed from official pages; the others will be added once checked. Selection is not the same as operation: they are coming into service gradually during 2026.</p>
         ${C.sites.length ? sites(C.sites) : '<p class="muted">No projects recorded yet.</p>'}
         <div class="cp-note"><h4>AI Gigafactories: no site chosen yet</h4><p>A call for tenders for up to seven much larger <strong>AI Gigafactories</strong> opened on 30 July 2026.
-          Lot 2 closes on <strong>3 December 2026</strong> and Lot 1 on <strong>4 February 2027</strong>; selection is expected in early 2027. They will be added here when sites are named.
+          Lot 2 closes on <strong>30 December 2026</strong> and Lot 1 on <strong>4 February 2027</strong>; selection is expected in early 2027. They will be added here when sites are named.
           ${link("https://eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en", "EuroHPC call page")}</p></div></section>
 
       <section id="cp-wider" tabindex="-1" aria-labelledby="cp-h2b"><h3 id="cp-h2b">Wider Europe: outside the EU totals</h3>
-        <p>This section is separate from the EU totals above. Nothing here is counted in the <strong>19 AI Factories</strong>, the <strong>16 member states</strong> or the <strong>13 measures</strong>.
+        <p>This section is separate from the EU totals above. Nothing here is counted in the <strong>19 AI Factories</strong>, the <strong>16 member states</strong> or the <strong>14 measures</strong>.
         It covers the rest of Europe, starting with the United Kingdom, because the UK is the biggest AI actor in Europe outside the EU and the place where distributed training is already being demonstrated across supercomputers.
         Norway is next in scope; no Norwegian row is added yet. The anchor is the Council of Europe Framework Convention on AI, which both the UK and Norway signed.</p>
         <ol class="cp-ml"><li class="cp-m">

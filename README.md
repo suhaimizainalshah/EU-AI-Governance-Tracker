@@ -2,7 +2,7 @@
 
 A public, verifiable record of **AI governance and AI safety** in the European Union: what went wrong, who officially responded and when, and which rules were already in place. All 27 member states plus EU-wide action — incidents, official responses, policy instruments and compute. Modelled on the [ASEAN AI Governance Tracker](https://aibenar.dev/ASEAN-AI-Governance-Tracker/) by the same author.
 
-**Status: Version 0.3 · 18 incidents · 33 responses · 72 instruments · 43 backlog items · data verified 19 December 2026 · market surveillance designations in force in 14 of 27 member states (8 bills, 5 not yet tracked).** Every row has a source link to a primary or official source.
+**Status: Version 0.3 · 18 incidents · 34 responses · 73 instruments · 44 backlog items · data verified 24 December 2026 · market surveillance designations in force in 14 of 27 member states (8 bills, 5 not yet tracked).** Every row has a source link to a primary or official source.
 
 ## Ask an AI about this tracker
 
@@ -31,7 +31,7 @@ VS Code and Cursor take the same block: add an MCP server with type `http` and t
 
 ## Coverage in this release
 
-Sixteen member states have a verified row (Austria, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Ireland, Italy, Luxembourg, Netherlands, Poland, Portugal, Spain, Sweden) plus the EU-wide entry. Eleven member states have no verified row yet — Belgium, Bulgaria, Croatia, Cyprus, Hungary, Latvia, Lithuania, Malta, Romania, Slovakia and Slovenia — that is a finding about this release, not about those states. A follow-up pass will target their national AI strategies and data-protection actions. Unsure items are in `data/backlog.csv`, never in the data.
+All 27 member states have at least one verified row, plus the EU-wide entry (24 December 2026). Coverage is uneven: one row does not mean a state has been fully checked. Unsure items are in `data/backlog.csv`, never in the data.
 
 ## Compute tab (new in 0.2)
 
@@ -41,7 +41,7 @@ AI governance and safety depend on compute: the chips and data centres that trai
 - **Public compute projects** (`data/compute_sites.csv`): the 19 AI Factories selected so far, across 16 member states. AI Gigafactory sites are added once selected (expected early 2027).
 - **Can it be checked?** (`data/compute_profile.csv`): three questions for the EU and four large markets (Germany, France, Ireland, the Netherlands): a public list of data centres, energy reporting, and official figures. A cell that was not checked has no row and shows as "not checked yet".
 
-The Compute tab's headline count (32) covers the sites and the measures together: 19 AI Factory sites + 13 compute measures. The profile cells are checkability notes and are not counted in it.
+The Compute tab's headline count (33) covers the sites and the measures together: 19 AI Factory sites + 14 compute measures. The profile cells are checkability notes and are not counted in it.
 
 `build.py` checks every compute row (places, kinds, statuses, dates, https sources, unique ids, one profile row per place and question). Megawatt capacity figures are left out until they can be sourced to something a reader can open and check. The ASEAN tracker has a matching Compute tab, so the two can be compared.
 
@@ -86,7 +86,7 @@ Data: CC BY 4.0 (`DATA-LICENSE.md`). Code: MIT (`LICENSE`). Corrections: suhaimi
 
 Search is powered by [Pagefind](https://pagefind.app/) (MIT licence), a static full-text index built from the finished page. It runs entirely in the browser and is self-hosted in `pagefind/`.
 
-*Prepared by Suhaimi Zainal Shah with assistance from Muse and Claude AI (Anthropic). Version 0.3, data verified 19 December 2026.*
+*Prepared by Suhaimi Zainal Shah with assistance from Muse and Claude AI (Anthropic). Version 0.3, data verified 24 December 2026.*
 ## Addresses
 The tracker lives at **https://aibenar.dev/EU-AI-Governance-Tracker/**. Old `suhaimizainalshah.github.io` links redirect there automatically.
 The feeds' update IDs keep the old address on purpose (`FEED_ID_BASE` in `build.py`): an ID is a label, not a link, and changing it would make feed
