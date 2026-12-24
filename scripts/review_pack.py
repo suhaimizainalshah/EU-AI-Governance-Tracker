@@ -122,6 +122,7 @@ def main(argv):
     comp_b, comp_h = base.get("compute", {}), head.get("compute", {})
     for kind, name in COMPUTE_KINDS:
         counts.append((name, len(comp_b.get(kind, [])), len(comp_h.get(kind, []))))
+    counts.append(("Wider Europe", len(base.get("wider", [])), len(head.get("wider", []))))
     counts.append(("Events", len(base.get("events", [])), len(head.get("events", []))))
 
     out = [f"# Review pack — {args.date} ({args.title})", "",
@@ -193,6 +194,11 @@ def main(argv):
                 lambda r, k=kind: f"**{r.get('id')}** {clean(r.get('title') or r.get('name') or r.get('question'))} "
                 f"({clean(r.get('jurisdiction') or r.get('country'), 40)}, {r.get('date', r.get('checked_on', 'no date'))})."
                 + (f" [{clean(r.get('source_title') or 'Source', 70)}]({r['source_url']})" if r.get('source_url') else " (no source link)"))
+
+    added, changed, removed = diff_rows(base.get("wider", []), head.get("wider", []))
+    section(out, "Wider Europe records (outside the EU totals)", added, changed, removed,
+            lambda r: f"**{r.get('id')}** {clean(r.get('title'))} ({clean(r.get('country'), 40)}, {r.get('date', 'no date')}, {r.get('confidence')} confidence). {clean(r.get('summary'), 400)}"
+            f" [{clean(r.get('source_title'), 70)}]({r.get('source_url')})")
 
     added, changed, removed = diff_rows(base.get("events", []), head.get("events", []))
     section(out, "Events", added, changed, removed,

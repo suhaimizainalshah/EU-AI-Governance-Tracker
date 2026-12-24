@@ -1,5 +1,10 @@
 [
  {
+  "date": "2026-12-24",
+  "change": "Version 0.4: new Wider Europe tab with 108 records for 13 European countries outside the EU, starting with the United Kingdom, then Norway, Switzerland, Liechtenstein, Iceland, Ukraine, Moldova and the Western Balkans. The tab shows who has signed and ratified the Council of Europe AI convention. The UK entry moved there from the Compute tab. EU counts are unchanged.",
+  "rows": "WE-GB-01 to WE-RS-07"
+ },
+ {
   "date": "2026-12-19",
   "change": "Version 0.3: homepage brought into line with the ASEAN and MENAT trackers — a question-led summary with headline counts and records computed from the rows, counts on the tabs (the Compute count, 32, covers the 19 AI Factory sites and the 13 compute measures), a proof-of-concept banner, a how-to-cite note in the Method, and freshness dates now derived from the data (the 15 December update had not moved them). HU-P-02's source re-verified against the official njt.jog.gov.hu text of Act LXXV of 2025.",
   "rows": "HU-P-02"

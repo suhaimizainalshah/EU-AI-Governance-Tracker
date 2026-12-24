@@ -45,9 +45,19 @@ The Compute tab's headline count (33) covers the sites and the measures together
 
 `build.py` checks every compute row (places, kinds, statuses, dates, https sources, unique ids, one profile row per place and question). Megawatt capacity figures are left out until they can be sourced to something a reader can open and check. The ASEAN tracker has a matching Compute tab, so the two can be compared.
 
+## Wider Europe tab (new in 0.4)
+
+`data/wider_europe.csv` covers 13 European countries outside the EU: the United Kingdom, Norway, Switzerland, Liechtenstein, Iceland, Ukraine, Moldova, Albania, Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia and Serbia. **These records are never added to the EU totals.**
+
+- **Scope.** Council of Europe members outside the EU, plus Kosovo as part of the Western Balkans. Russia is not included because it stopped being a member on 16 March 2022. Belarus is not a member. Türkiye is in the MENAT tracker. Andorra, Armenia, Azerbaijan, Georgia, Monaco and San Marino are not covered yet.
+- **Kinds.** `rule`, `guidance`, `strategy`, `institution`, `treaty`, `case`, `court`, `enforcement`, `publication`, `compute`.
+- **Statuses.** `in_force`, `adopted` (adopted or announced), `draft`, `proposed`, `signed`, `ratified`, `ongoing`, `final` (a ruling has been given), `recorded` (an event or report, with no legal status).
+- **Confidence.** `medium` means the row, or its date, rests on a secondary source, an unofficial text or a calculation. The `notes` column says which.
+- **Ids.** `WE-`, the country code and a number, such as `WE-GB-01`. Kosovo uses `XK`. `ratified_on` is filled only for a ratified treaty.
+
 ## How to use it
 
-Open `index.html` (or the GitHub Pages site). Use the tabs: Cases, Policies, Compare, Updates, Review, Method. Filter by place, theme or search; download the filtered rows as CSV; copy a link to any filtered view. Every row has a stable link — use the "Copy link to this row" button on any card. Full-text search (top of the filter rail) covers every case, response and policy. The Review tab lists every row verified on the latest date with tick boxes, for checking an update before it is merged.
+Open `index.html` (or the GitHub Pages site). Use the tabs: Cases, Policies, Compute, Wider Europe, Compare, Updates, Review, Method. Filter by place, theme or search; download the filtered rows as CSV; copy a link to any filtered view. Every row has a stable link — use the "Copy link to this row" button on any card. Full-text search (top of the filter rail) covers every case, response and policy. The Review tab lists every row verified on the latest date with tick boxes, for checking an update before it is merged.
 
 The data is reusable: the full dataset is `data.json`, with one JSON file per row type under `data/` (e.g. `data/incidents.json`), and `rows.html` lists every row as plain text. Updates are available as [RSS](feed.xml) and [JSON Feed](feed.json), generated from the changelog at every build.
 
@@ -86,7 +96,7 @@ Data: CC BY 4.0 (`DATA-LICENSE.md`). Code: MIT (`LICENSE`). Corrections: suhaimi
 
 Search is powered by [Pagefind](https://pagefind.app/) (MIT licence), a static full-text index built from the finished page. It runs entirely in the browser and is self-hosted in `pagefind/`.
 
-*Prepared by Suhaimi Zainal Shah with assistance from Muse and Claude AI (Anthropic). Version 0.3, data verified 24 December 2026.*
+*Prepared by Suhaimi Zainal Shah with assistance from Muse and Claude AI (Anthropic). Version 0.4, data verified 24 December 2026.*
 ## Addresses
 The tracker lives at **https://aibenar.dev/EU-AI-Governance-Tracker/**. Old `suhaimizainalshah.github.io` links redirect there automatically.
 The feeds' update IDs keep the old address on purpose (`FEED_ID_BASE` in `build.py`): an ID is a label, not a link, and changing it would make feed

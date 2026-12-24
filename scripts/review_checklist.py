@@ -17,7 +17,7 @@ import sys
 import urllib.request
 
 MARK = "<!-- review-checklist -->"
-KINDS = [("incidents", "cases"), ("responses", "official responses"), ("instruments", "policies")]
+KINDS = [("incidents", "cases"), ("responses", "official responses"), ("instruments", "policies"), ("wider", "Wider Europe records")]
 ROW = re.compile(r"- \[[xX]\] .*?<!-- row:([A-Za-z0-9_.:-]+?):([0-9a-f]{10}) -->")
 
 
@@ -36,7 +36,7 @@ def describe(kind, r):
     elif kind == "responses":
         what, where = f"{r.get('actor', '')}: {r.get('summary', '')}", f"on case {r.get('incident_id', '')}"
     else:
-        what, where = r.get("short_title") or r.get("title"), r.get("jurisdiction")
+        what, where = r.get("short_title") or r.get("title"), r.get("jurisdiction") or r.get("country")
     src = r.get("source_url")
     link = f" [{clean(r.get('source_title') or 'Source', 70)}]({src})" if src else " (no source link)"
     return f"**{r.get('id')}** {clean(what)} ({clean(where, 40)}, {r.get('date', 'no date')}).{link}"

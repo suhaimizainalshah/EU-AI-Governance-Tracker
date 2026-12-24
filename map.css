@@ -150,7 +150,7 @@ html[data-theme="dark"] .tile:hover, html[data-theme="dark"] .tile:focus-visible
 .cp-key{border:1px solid var(--border);border-radius:12px;padding:.8rem 1rem;margin:.6rem 0 1rem;background:var(--surface)}
 .cp-big{font-size:2rem;font-weight:800;margin:0 0 .3rem;line-height:1.1}.cp-big span{font-size:1rem;font-weight:600;color:var(--muted)}
 .cp-more{margin:.5rem 0}.cp-more>summary{cursor:pointer;font-weight:700;color:var(--accent)}.cp-more>summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
-.cp-ml{padding-left:0;list-style:none}.cp-m{border-top:1px solid var(--border);padding:.7rem 0}.cp-m p{margin:.3rem 0}
+.cp-ml{padding-left:0;list-style:none}.cp-m{border-top:1px solid var(--border);padding:.7rem .9rem}.cp-m p{margin:.3rem 0}
 .cp-mh{display:flex;flex-wrap:wrap;gap:.4rem .6rem;align-items:center;font-size:.88rem}.cp-date{font-weight:700}
 .cp-kind,.cp-bind{border:1px solid var(--border);border-radius:999px;padding:.05rem .55rem;font-size:.8rem}.cp-bind{background:var(--accent);color:#fff;border-color:var(--accent)}
 .cp-note{border-left:4px solid var(--accent);padding:.4rem .9rem;margin:1rem 0;background:var(--surface);border-radius:0 10px 10px 0}
