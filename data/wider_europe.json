@@ -610,14 +610,14 @@
   "title": "New data protection law, with a rule on automated decisions",
   "summary": "Law 195 of 25 July 2024 took effect two years after it was published. Article 22 gives people a right not to face certain decisions made only by automated means.",
   "issuer": "Parliament of Moldova",
-  "source_title": "Law 195/2024, English text in the ILO NATLEX database",
-  "source_url": "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/117478/MDA-117478.pdf",
+  "source_title": "National Centre for Personal Data Protection, law 195/2024 in English",
+  "source_url": "https://datepersonale.md/wp-content/uploads/2024/09/Law-no.-195-2024-on-personal-data-protection-1.pdf",
   "more_sources": "",
   "confidence": "medium",
   "verified_on": "2026-12-24",
   "ratified_on": "",
   "next_milestone": "",
-  "notes": "The start date is worked out from the text: 24 months after publication on 23 August 2024. The English text is not the official version."
+  "notes": "The start date is worked out from the text: 24 months after publication on 23 August 2024. The English text is the regulator's translation. The official text is in Romanian."
  },
  {
   "id": "WE-CH-03",
@@ -1650,14 +1650,14 @@
   "title": "Data protection law with a rule on automated decisions",
   "summary": "Article 24 gives people a right not to face certain decisions made only by automated means. The law began to apply 210 days after it entered into force.",
   "issuer": "Parliamentary Assembly of Bosnia and Herzegovina",
-  "source_title": "Official Gazette 12/25, English text",
-  "source_url": "https://bhas.gov.ba/data/Dokumenti/pdf/Zakon_o_zastiti_licnih_podataka_12-25_EN.pdf",
-  "more_sources": "",
+  "source_title": "Official Gazette 12/25, copy on the Bosnia and Herzegovina judiciary portal",
+  "source_url": "https://portalfo1.pravosudje.ba/vstvfo-api/vijest/download/142521",
+  "more_sources": "https://bhas.gov.ba/data/Dokumenti/pdf/Zakon_o_zastiti_licnih_podataka_12-25_EN.pdf",
   "confidence": "high",
   "verified_on": "2026-12-24",
   "ratified_on": "",
   "next_milestone": "",
-  "notes": "The date is when the law was published."
+  "notes": "The date is when the law was published. The second link is an English text on a government site, which was slow or offline when rechecked."
  },
  {
   "id": "WE-LI-03",

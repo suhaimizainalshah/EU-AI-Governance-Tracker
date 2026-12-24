@@ -153,3 +153,17 @@ https://njt\.jog\.gov\.hu/jogszabaly/2025-75-00-00
 # to automated runners; do not re-source to a third-party mirror, as
 # CERT-EU is the primary source for its own advisory.
 https://www\.cert\.europa\.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex
+
+# Wider Europe sources that return 403 to automated checkers (PR #29
+# link-check run 51616365853, 24 Dec 2026). Every page listed in that run
+# was opened on 24 Dec 2026 and showed the expected title and content.
+# Checker limit, not dead links. These patterns also hide a real 404 on
+# the same sites, so re-check these links by hand at each update.
+https://bills\.parliament\.uk/bills/
+https://publications\.parliament\.uk/pa/
+https://ico\.org\.uk/about-the-ico/
+https://www\.ofcom\.org\.uk/online-safety/
+https://www\.admin\.ch/en/
+https://www\.regjeringen\.no/
+https://www\.coe\.int/en-GB/web/conventions/
+https://www\.undp\.org/bosnia-herzegovina/news/
