@@ -167,3 +167,21 @@ https://www\.admin\.ch/en/
 https://www\.regjeringen\.no/
 https://www\.coe\.int/en-GB/web/conventions/
 https://www\.undp\.org/bosnia-herzegovina/news/
+
+# rows.html link-check failures, 24 Dec 2026. All four are primary sources,
+# verified live by search/title on 24 Dec 2026; none has moved. Checker
+# limits only, exact paths so other links on these hosts still check:
+# commission.europa.eu Industrial AI Blueprint (EU-P-13) returns 429 Too
+# Many Requests to automated checkers, reproduced with curl 24 Dec 2026.
+https://commission\.europa\.eu/topics/artificial-intelligence/industrial-ai-blueprint_en
+# island.is AI in healthcare roadmap (WE-IS-02) returned 503 to lychee;
+# curl with a browser user-agent returns 200 (24 Dec 2026).
+https://island\.is/en/o/digital-health/news/ai-in-healthcare-roadmap-and-action-plan-released
+# monitorpolski.gov.pl Monitor Polski 2021 item 23 PDF (PL-P-01) timed
+# out for lychee and returns an empty reply to curl (24 Dec 2026). Official
+# gazette PDF stays as source; do not re-source to a third-party mirror.
+https://monitorpolski\.gov\.pl/M2021000002301\.pdf
+# www.gov.pl Ministry of Digital Affairs AI Act page timed out for lychee
+# and returns an empty reply to curl (24 Dec 2026); page verified live by
+# title/content search. Primary source stays.
+https://www\.gov\.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia
