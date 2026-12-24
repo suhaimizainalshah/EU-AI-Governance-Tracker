@@ -1,8 +1,8 @@
 {
  "about": "Archived copies of this tracker's sources, in the Internet Archive's Wayback Machine. Updated by scripts/archive_sources.py.",
- "updated": "2026-12-23",
- "sources": 199,
- "archived": 165,
+ "updated": "2026-12-24",
+ "sources": 209,
+ "archived": 171,
  "links": {
   "http://digital.gov.pt/pt/documentos/resolucao-do-conselho-de-ministros-2-2026": {
    "checked": "2026-12-16",
@@ -69,8 +69,8 @@
    "how": "already in the archive"
   },
   "https://autoriteitpersoonsgegevens.nl/actueel/toezichthouders-bieden-begeleiding-bij-innovatieve-ai-ontwikkeling": {
-   "checked": "2026-12-17",
-   "attempts": 1,
+   "checked": "2026-12-24",
+   "attempts": 2,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://autoriteitpersoonsgegevens.nl/documenten/boete-belastingdienst-kinderopvangtoeslag": {
@@ -133,14 +133,14 @@
    "how": "saved by this tracker"
   },
   "https://dars.rdi.nl/over-dars": {
-   "checked": "2026-12-17",
-   "attempts": 1,
-   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+   "checked": "2026-12-24",
+   "attempts": 2,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://dars.rdi.nl/over-dars/aanmelden-dars": {
-   "checked": "2026-12-17",
-   "attempts": 1,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "checked": "2026-12-24",
+   "attempts": 2,
+   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   "https://data.consilium.europa.eu/doc/document/ST-13444-2026-INIT/en/pdf": {
    "snapshot": "https://web.archive.org/web/20261123144023/https://data.consilium.europa.eu/doc/document/ST-13444-2026-INIT/en/pdf",
@@ -487,11 +487,21 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://mpudt.gov.hr/digital-transformation/national-artificial-intelligence-development-plan-2032-and-acompanying-action-plan-until-2028/31302": {
+   "checked": "2026-12-24",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
   "https://mundo-ia.es/article/la-conspiraci%C3%B3n-del": {
    "snapshot": "https://web.archive.org/web/20261130054523/https://mundo-ia.es/article/la-conspiraci%C3%B3n-del",
    "timestamp": "20261130054523",
    "checked": "2026-11-30",
    "how": "saved by this tracker"
+  },
+  "https://narodne-novine.nn.hr/eli/sluzbeni/2026/147/pdf": {
+   "checked": "2026-12-24",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://njt.jog.gov.hu/jogszabaly/2025-75-00-00": {
    "snapshot": "https://web.archive.org/web/20261020105225/https://njt.jog.gov.hu/jogszabaly/2025-75-00-00",
@@ -547,8 +557,8 @@
    "how": "already in the archive"
   },
   "https://pdf.epi.sk/pdf.ashx?guid=acb89ee0-4e35-4adc-bf68-7c9bfbb7c31e&rnd=616195235": {
-   "checked": "2026-12-17",
-   "attempts": 1,
+   "checked": "2026-12-24",
+   "attempts": 2,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://pisrs.si/api/datoteke/integracije/393613844": {
@@ -586,9 +596,14 @@
    "checked": "2026-11-30",
    "how": "already in the archive"
   },
-  "https://rokovania.gov.sk/download.dat?id=2651CA95D0984B7AA3F703EED7A6184D-9CAB34F9E868C023AC52BFC0C872C6EA": {
-   "checked": "2026-12-17",
+  "https://retsinformation.dk/eli/ft/202613L00003/dan/xml": {
+   "checked": "2026-12-24",
    "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://rokovania.gov.sk/download.dat?id=2651CA95D0984B7AA3F703EED7A6184D-9CAB34F9E868C023AC52BFC0C872C6EA": {
+   "checked": "2026-12-24",
+   "attempts": 2,
    "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://strategy.bg/index.php/bg/strategy-documents/1356/export": {
@@ -626,9 +641,14 @@
    "how": "already in the archive"
   },
   "https://valtioneuvosto.fi/en/-/1410877/government-proposes-establishing-ai-regulatory-sandbox": {
-   "checked": "2026-12-17",
-   "attempts": 1,
+   "checked": "2026-12-24",
+   "attempts": 2,
    "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://vlada.gov.hr/donesen-nacionalni-plan-za-razvoj-umjetne-inteligencije-do-2032-godine/47771": {
+   "checked": "2026-12-24",
+   "attempts": 1,
+   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
   },
   "https://warningshots.ai/i/spain-pp-deepfake-campaign-ad/": {
    "snapshot": "https://web.archive.org/web/20261130054400/https://warningshots.ai/i/spain-pp-deepfake-campaign-ad/",
@@ -667,9 +687,10 @@
    "how": "already in the archive"
   },
   "https://www.autoriteitpersoonsgegevens.nl/documenten/rapportage-ai-algoritmes-nederland-ran-7-december-2026": {
-   "checked": "2026-12-17",
-   "attempts": 1,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261217190334/https://www.autoriteitpersoonsgegevens.nl/documenten/rapportage-ai-algoritmes-nederland-ran-7-december-2026",
+   "timestamp": "20261217190334",
+   "checked": "2026-12-24",
+   "how": "already in the archive"
   },
   "https://www.autoriteitpersoonsgegevens.nl/en/current/ap-advises-against-purchasing-ai-camera-glasses-serious-risks-for-users-and-bystanders": {
    "snapshot": "https://web.archive.org/web/20261126010237/https://www.autoriteitpersoonsgegevens.nl/en/current/ap-advises-against-purchasing-ai-camera-glasses-serious-risks-for-users-and-bystanders",
@@ -797,10 +818,22 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
-  "https://www.eduskunta.fi/valtiopaivaasiat/HE+270/2026": {
-   "checked": "2026-12-17",
+  "https://www.edps.europa.eu/press-publications/publications/newsletters/newsletter-118_en": {
+   "snapshot": "https://web.archive.org/web/20260414212107/https://www.edps.europa.eu/press-publications/publications/newsletters/newsletter-118_en",
+   "timestamp": "20260414212107",
+   "checked": "2026-12-24",
+   "how": "already in the archive"
+  },
+  "https://www.edps.europa.eu/system/files/2026-12/26-12-21_edps_ai_regulatory_sandbox_pilot_project_exit_report_0.pdf": {
+   "checked": "2026-12-24",
    "attempts": 1,
    "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "https://www.eduskunta.fi/valtiopaivaasiat/HE+270/2026": {
+   "snapshot": "https://web.archive.org/web/20261224151125/https://www.eduskunta.fi/asiat-ja-aanestykset/valtiopaivaasiat/HE%20270%2F2026%20vp",
+   "timestamp": "20261224151125",
+   "checked": "2026-12-24",
+   "how": "saved by this tracker"
   },
   "https://www.eerstekamer.nl/nonav/overig/20191008/strategisch_actieplan_voor/document": {
    "snapshot": "https://web.archive.org/web/20261130054840/https://www.eerstekamer.nl/nonav/overig/20191008/strategisch_actieplan_voor/document",
@@ -851,9 +884,14 @@
    "how": "already in the archive"
   },
   "https://www.ft.dk/ripdf/samling/20261/lovforslag/l49/20261_l49_som_vedtaget.pdf": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-24",
+   "attempts": 2,
+   "error": "Save Page Now refused it (HTTP 200): {\"url\":\"https://www.ft.dk/ripdf/samling/20261/lovforslag/l49/20261_l49_som_vedtaget.pdf\",\"job_id\":null,\"message\":\"The same snapshot had been made 409 hours, 23 "
+  },
+  "https://www.ft.dk/samling/20261/lovforslag/l3/index.htm": {
+   "checked": "2026-12-24",
    "attempts": 1,
-   "error": "Save Page Now refused it (HTTP 200): {\"url\":\"https://www.ft.dk/ripdf/samling/20261/lovforslag/l49/20261_l49_som_vedtaget.pdf\",\"job_id\":null,\"message\":\"The same snapshot had been made 245 hours, 20 "
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.garanteprivacy.it/garante/doc.jsp?ID=10097450": {
    "checked": "2026-12-16",
@@ -1051,9 +1089,10 @@
    "how": "already in the archive"
   },
   "https://www.rdi.nl/actueel/nieuws/2026/12/09/dutch-ai-regulatory-sandbox-biedt-ontwikkelaars-duidelijkheid-over-ai-regels": {
-   "checked": "2026-12-17",
-   "attempts": 1,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261218195632/https://www.rdi.nl/actueel/nieuws/2026/12/09/dutch-ai-regulatory-sandbox-biedt-ontwikkelaars-duidelijkheid-over-ai-regels",
+   "timestamp": "20261218195632",
+   "checked": "2026-12-24",
+   "how": "already in the archive"
   },
   "https://www.recht.bund.de/eli/bund/bgbl-1/2026/223": {
    "checked": "2026-12-16",
@@ -1078,6 +1117,12 @@
    "checked": "2026-11-30",
    "how": "already in the archive"
   },
+  "https://www.regeringen.se/regeringsuppdrag/2026/12/forlangd-tid-for-uppdraget-att-vara-nationella-behoriga-myndigheter-enligt-al-forordningen/": {
+   "snapshot": "https://web.archive.org/web/20261220234641/https://www.regeringen.se/regeringsuppdrag/2026/12/forlangd-tid-for-uppdraget-att-vara-nationella-behoriga-myndigheter-enligt-al-forordningen/",
+   "timestamp": "20261220234641",
+   "checked": "2026-12-24",
+   "how": "already in the archive"
+  },
   "https://www.research.gov.ro/wp-content/uploads/2024/03/HG-SN-IA-2024-2027.pdf": {
    "snapshot": "https://web.archive.org/web/20250624072942/https://www.research.gov.ro/wp-content/uploads/2024/03/HG-SN-IA-2024-2027.pdf",
    "timestamp": "20250624072942",
@@ -1089,6 +1134,17 @@
    "timestamp": "20261201094931",
    "checked": "2026-12-01",
    "how": "saved by this tracker"
+  },
+  "https://www.retsinformation.dk/eli/lta/2026/1302": {
+   "snapshot": "https://web.archive.org/web/20261221092854/https://www.retsinformation.dk/eli/lta/2026/1302",
+   "timestamp": "20261221092854",
+   "checked": "2026-12-24",
+   "how": "already in the archive"
+  },
+  "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svar-pa-skriftlig-fraga/utvecklingen-av-de-mest-kraftfulla-ai-systemen_he1241/": {
+   "checked": "2026-12-24",
+   "attempts": 1,
+   "error": "<urlopen error [Errno 111] Connection refused>"
   },
   "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-20261769-med-instruktion-for_sfs-2026-1769/": {
    "snapshot": "https://web.archive.org/web/20261111181615/https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-20261769-med-instruktion-for_sfs-2026-1769/",
