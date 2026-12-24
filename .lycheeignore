@@ -185,3 +185,23 @@ https://monitorpolski\.gov\.pl/M2021000002301\.pdf
 # and returns an empty reply to curl (24 Dec 2026); page verified live by
 # title/content search. Primary source stays.
 https://www\.gov\.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia
+
+# rows.html link-check run, 24 Dec 2026 (second screenshot batch). Sources
+# verified live 24 Dec 2026; checker limits only, exact paths so other
+# links on these hosts still check:
+# The Register Quantum Systems drones article (DE-I-01) returned 403 to
+# lychee; curl with a browser user-agent returns 200. Bot protection.
+https://www\.theregister\.com/security/2026/11/13/quantum-systems-drones-back-in-the-air-after-malware-scare/5309658
+# BOE official gazette entries (ES-P-01, ES-P-03) timed out for lychee;
+# both return 200 to curl. Slow official-gazette host.
+https://www\.boe\.es/buscar/doc\.php\?id=BOE-A-2023-18911
+https://www\.boe\.es/buscar/doc\.php\?id=BOE-A-2023-22767
+# Gazzetta Ufficiale entries (IT-P-01, IT-P-02, IT-P-03) timed out for
+# lychee; all return 200 to curl (one after an empty reply on first try).
+# Slow official-gazette host.
+https://www\.gazzettaufficiale\.it/eli/id/2025/09/25/25G00143/sg
+https://www\.gazzettaufficiale\.it/eli/id/2026/09/15/26G00179/sg
+https://www\.gazzettaufficiale\.it/eli/id/2026/10/08/26G00200/sg
+# La Moncloa council press conference page (ES-P-02) timed out for lychee
+# and returns an empty reply to curl (24 Dec 2026); official source stays.
+https://www\.lamoncloa\.gob\.es/lang/en/gobierno/councilministers/Paginas/2024/20240514-council-press-conference\.aspx
