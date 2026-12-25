@@ -18,6 +18,8 @@ on:
       - 'datapackage.json'
       - 'build.py'
       - '.github/workflows/validate-data.yml'
+      - 'README.md'
+      - 'scripts/check_record_text.py'
 
 jobs:
   validate:
@@ -31,5 +33,9 @@ jobs:
         run: pip install frictionless==5.18.1
       - name: Validate CSVs against datapackage.json
         run: frictionless validate datapackage.json
+      - name: Flag instruction-like record text and stale README counts
+        run: |
+          python3 scripts/check_record_text.py --self-test
+          python3 scripts/check_record_text.py
       - name: Build the site (stricter cross-row checks)
         run: python3 build.py
