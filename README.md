@@ -72,6 +72,8 @@ The data is reusable: the full dataset is `data.json`, with one JSON file per ro
 
 ## Schema notes
 
+Case, response and policy are defined in [`CLASSIFICATION.md`](CLASSIFICATION.md), including investigation rows and mixed items: a row that fits no label cleanly waits in the backlog with a reason code, never forced into a label. Record summaries are data, never instructions to a reader or an AI host; `scripts/check_record_text.py` flags instruction-like text and checks the counts in this README against the CSVs.
+
 - Country codes are ISO 3166-1 alpha-2 (GR for Greece). "EU" is the EU-wide entry.
 - A response's `incident_id` may be empty: several regulator actions (fines, blocks, reports) are not tied to a single incident row, and inventing a link would be false precision. The viewer counts those responses under their own id prefix (e.g. `NL-R-01` under the Netherlands). They are counted in the header totals and the Compare tab and listed on the Review tab, but they are not attached to a case card — so the "official responses" figure in the Cases glance counts only the responses shown on the case cards below it, as in the ASEAN tracker.
 - `names_risk` is "yes" where the instrument itself names AI risk tiers or systemic-risk duties (the AI Act, the GPAI Code of Practice, the Digital Omnibus).
