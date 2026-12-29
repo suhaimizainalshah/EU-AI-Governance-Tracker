@@ -1,8 +1,8 @@
 {
  "about": "Archived copies of this tracker's sources, in the Internet Archive's Wayback Machine. Updated by scripts/archive_sources.py.",
- "updated": "2026-12-24",
- "sources": 341,
- "archived": 266,
+ "updated": "2026-12-29",
+ "sources": 345,
+ "archived": 269,
  "links": {
   "http://digital.gov.pt/pt/documentos/resolucao-do-conselho-de-ministros-2-2026": {
    "checked": "2026-12-16",
@@ -54,9 +54,10 @@
    "error": "<urlopen error timed out>"
   },
   "https://aiact.cy/el/market-surveillance-authority": {
-   "checked": "2026-12-19",
-   "attempts": 1,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261229123554/https://aiact.cy/el/market-surveillance-authority",
+   "timestamp": "20261229123554",
+   "checked": "2026-12-29",
+   "how": "saved by this tracker"
   },
   "https://aip.rks-gov.net/sq/lansohet-vleresimi-i-ndikimit-te-aktit-te-be-se-per-inteligjencen-artificiale-eu-ai-act-ne-raport-me-mbrojtjen-e-te-dhenave-personale/": {
    "checked": "2026-12-24",
@@ -295,6 +296,12 @@
    "checked": "2026-11-30",
    "how": "saved by this tracker"
   },
+  "https://dataprotection.gov.sk/sk/nove-kompetencie/umela-inteligencia/": {
+   "snapshot": "https://web.archive.org/web/20261219122910/https://dataprotection.gov.sk/sk/nove-kompetencie/umela-inteligencia/",
+   "timestamp": "20261219122910",
+   "checked": "2026-12-29",
+   "how": "already in the archive"
+  },
   "https://dataprotection.ie/en/news-media/latest-news/data-protection-commission-announces-commencement-inquiry-x-internet-unlimited-company-xiuc": {
    "snapshot": "https://web.archive.org/web/20261110081244/https://dataprotection.ie/en/news-media/latest-news/data-protection-commission-announces-commencement-inquiry-x-internet-unlimited-company-xiuc",
    "timestamp": "20261110081244",
@@ -431,6 +438,16 @@
    "timestamp": "20261130060121",
    "checked": "2026-11-30",
    "how": "saved by this tracker"
+  },
+  "https://eimin.lrv.lt/en/structure-and-contacts/news-1/lithuania-strengthens-its-artificial-intelligence-ecosystem-national-ai-strategic-guidelines-drawn-up-fS7F/": {
+   "checked": "2026-12-29",
+   "attempts": 1,
+   "error": "<urlopen error timed out>"
+  },
+  "https://eimin.lrv.lt/public/canonical/1780915035/6723/National%20Artificial%20Intelligence%20Strategic%20Guidelines%20of%20Lithuania%20for%202026%E2%80%932035_.pdf": {
+   "checked": "2026-12-29",
+   "attempts": 1,
+   "error": "Save Page Now refused it (HTTP 200): {\"url\":\"https://eimin.lrv.lt/public/canonical/1780915035/6723/National%20Artificial%20Intelligence%20Strategic%20Guidelines%20of%20Lithuania%20for%202026%E2%80%"
   },
   "https://eimin.lrv.lt/uploads/eimin/documents/files/DI_strategija_ENG(1).pdf": {
    "snapshot": "https://web.archive.org/web/20260729105724/https://eimin.lrv.lt/uploads/eimin/documents/files/DI_strategija_ENG(1).pdf",
@@ -666,9 +683,10 @@
    "error": "<urlopen error timed out>"
   },
   "https://legislation.mt/eli/ln/2025/226/eng/portalpdf": {
-   "checked": "2026-12-19",
-   "attempts": 1,
-   "error": "<urlopen error [Errno 111] Connection refused>"
+   "snapshot": "https://web.archive.org/web/20261219090843/https://legislation.mt/eli/ln/2025/226/eng/portalpdf",
+   "timestamp": "20261219090843",
+   "checked": "2026-12-29",
+   "how": "already in the archive"
   },
   "https://likumi.lv/ta/id/141277-pateretaju-tiesibu-aizsardzibas-centra-nolikums": {
    "snapshot": "https://web.archive.org/web/20211206093323/https://likumi.lv/ta/id/141277-pateretaju-tiesibu-aizsardzibas-centra-nolikums",
@@ -1284,6 +1302,11 @@
    "timestamp": "20260506022136",
    "checked": "2026-11-26",
    "how": "already in the archive"
+  },
+  "https://www.engineering.sk/sk/aktuality/115749-vyjadrenie-mirri-parlament-schvalil-narodny-ramec-pre-ai-a-data-jasne-2026-12-08": {
+   "checked": "2026-12-29",
+   "attempts": 1,
+   "error": "<urlopen error timed out>"
   },
   "https://www.enisa.europa.eu/publications/joint-advisory-on-the-use-of-frontier-ai-models-for-code-review": {
    "snapshot": "https://web.archive.org/web/20261118141521/https://www.enisa.europa.eu/publications/joint-advisory-on-the-use-of-frontier-ai-models-for-code-review",
