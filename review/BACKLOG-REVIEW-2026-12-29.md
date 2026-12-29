@@ -9,7 +9,10 @@ This PR changes no tracker records. It gives Suhaimi a short review queue. For e
 - Country or scope: all
 - Priority: low
 - Why held: The dataprotection.gov.sk page is about the Slovak data protection authority becoming a sectoral market surveillance authority under the law approved 8 December 2026, effective 1 January 2027. It is not Slovakia's national AI strategy. Slovakia has digital transformation strategies and a 2025 AI Vision, but OECD said it did not have a dedicated AI strategy. Decide separately whether to add the AI Vision, the implementation law, or the DPA competence page.
-- Check: [Slovak DPA AI competences](https://dataprotection.gov.sk/sk/nove-kompetencie/umela-inteligencia/) · [OECD Slovakia note](https://www.oecd.org/en/publications/progress-in-implementing-the-european-un-coordinated-plan-on-artificial-intelligence-volume-1_6d530a88-en/slovak-republic_5b824a40-en.html)
+- Check: [Tentative source](https://dataprotection.gov.sk/sk/nove-kompetencie/umela-inteligencia/)
+- Source type: Official primary
+- What it proves: DPA sectoral authority from 1 Jan 2027, not AI strategy
+- Recommendation: Promote corrected
 - [ ] Promote with primary source
 - [ ] Hold
 - [ ] Reject
@@ -19,7 +22,10 @@ This PR changes no tracker records. It gives Suhaimi a short review queue. For e
 - Country or scope: FI
 - Priority: low
 - Why held: The julkaisut.valtioneuvosto.fi URL returned 403 to the crawler on 23 Nov 2026 and again on 1 Dec 2026; the row was verified via AIPolicyTracker against that official source, but the direct link should be confirmed to resolve for readers.
-- Check: [Search for primary source](https://www.google.com/search?q=Finland+AI+strategy+%282017%29%3A+re-check+the+official+publications+URL)
+- Check: [Tentative source](https://julkaisut.valtioneuvosto.fi/handle/10024/160391)
+- Source type: Official primary
+- What it proves: Finland 2017 AI strategy record, handle may 403, URN 978-952-327-290-3
+- Recommendation: Promote
 - [ ] Promote with primary source
 - [ ] Hold
 - [ ] Reject
@@ -29,7 +35,10 @@ This PR changes no tracker records. It gives Suhaimi a short review queue. For e
 - Country or scope: HR
 - Priority: low
 - Why held: Re-checked 29 Dec 2026: still being drafted, no market surveillance authority designated, and no primary Croatian source was found in the window.
-- Check: [Search for primary source](https://www.google.com/search?q=Croatia+Act+on+Implementation+of+Regulation+%28EU%29+2024%2F1689+%E2%80%94+still+being+drafted+by+a+ministry+working+group%3B+no+market+surveillance+or+notifying+authority+designated.)
+- Check: [Tentative source](https://mpudt.gov.hr/pristup-informacijama-6341/savjetovanja-sa-zainteresiranom-javnoscu/otvorena-savjetovanja-6230/6230)
+- Source type: Official primary
+- What it proves: Croatia drafting implementation act
+- Recommendation: Promote narrowed
 - [ ] Promote with primary source
 - [ ] Hold
 - [ ] Reject
@@ -39,7 +48,10 @@ This PR changes no tracker records. It gives Suhaimi a short review queue. For e
 - Country or scope: ES
 - Priority: low
 - Why held: The People's Party won the 29 Nov 2026 election (132 seats; 184 with Vox, above the 176 majority) and its leader Alberto Núñez Feijóo is set to form a government; no new AI bill has been tabled yet. Watch for a bill from the incoming government. Re-checked 29 Dec 2026: no new bill; the Cortes was constituted on 23 Dec 2026 and a fresh bill would need a new government.
-- Check: [Search for primary source](https://www.google.com/search?q=Spain+AI+governance+bill+lapsed+after+the+Cortes+was+dissolved+5+Oct+2026%2C+leaving+AESIA%27s+AI+Act+fining+power+in+doubt+%E2%80%94+watch+for+a+new+bill+after+the+29+Nov+2026+election.)
+- Check: [Tentative source](https://www.boe.es/eli/es/rd/2026/10/05/806)
+- Source type: Official primary
+- What it proves: Cortes dissolved and election called, bill lapsed context
+- Recommendation: Promote lapsed/watch
 - [ ] Promote with primary source
 - [ ] Hold
 - [ ] Reject
@@ -49,7 +61,10 @@ This PR changes no tracker records. It gives Suhaimi a short review queue. For e
 - Country or scope: PL
 - Priority: low
 - Why held: The 28 Oct 2026 first meeting is corroborated by the Cybersecurity Database transposition page (26 Nov 2026); the direct gov.pl release still has not been retrieved.
-- Check: [Search for primary source](https://www.google.com/search?q=Poland+KRiBSI+%E2%80%94+retrieve+the+direct+gov.pl+release+for+the+28+Oct+2026+first+meeting.)
+- Check: [Tentative source](https://www.gov.pl/web/kribsi/pierwsze-posiedzenie-komisji-rozwoju-i-bezpieczenstwa-sztucznej-inteligencji)
+- Source type: Official primary
+- What it proves: KRiBSI first meeting 28 Oct 2026
+- Recommendation: Promote
 - [ ] Promote with primary source
 - [ ] Hold
 - [ ] Reject
@@ -59,19 +74,58 @@ This PR changes no tracker records. It gives Suhaimi a short review queue. For e
 - Country or scope: ES
 - Priority: low
 - Why held: 
-- Check: [Search for primary source](https://www.google.com/search?q=ANACOM+AI-literacy+guidance%2C+final+version+%E2%80%94+only+the+draft+consultation+%28contributions+until+1+June+2026%29+is+evidenced%2C+via+secondary+sources.)
-- Check: [Search for primary source](https://www.google.com/search?q=Portugal+AI+Act+execution%2Fpenalties+bill+%E2%80%94+no+bill+before+parliament+verified.)
-- Check: [Search for primary source](https://www.google.com/search?q=Portugal+formal+designation+diploma+for+ANACOM+under+Article+70+%E2%80%94+no+Council+of+Ministers+resolution+or+law+found+in+Diario+da+Republica.)
-- Check: [Search for primary source](https://www.google.com/search?q=Cyprus+National+AI+Strategy+2032+%E2%80%94+reported+adopted%2Fpresented+autumn+2026%3B+verify+against+a+primary+source.)
-- Check: [Search for primary source](https://www.google.com/search?q=Cyprus+draft+Artificial+Intelligence+Law+of+2026+%E2%80%94+public+consultation+16+August%E2%80%9316+September+2026%3B+confirm+dates+against+the+e-Consultation+platform+and+watch+for+enactment.)
-- Check: [Search for primary source](https://www.google.com/search?q=Austrian+Data+Protection+Authority+circular+on+AI%2C+14+January+2026+%E2%80%94+reported+by+secondary+trackers%3B+verify+against+the+DSB+source.)
-- Check: [Search for primary source](https://www.google.com/search?q=EDPB%E2%80%93Commission+joint+guidance+on+applying+the+AI+Act+alongside+the+GDPR+%E2%80%94+delayed+to+early+2027+%28announced+by+the+EDPB+secretariat+head%2C+19+Nov+2026%3B+originally+expected+before+end+of+2026%29.+Row+when+published.)
-- Check: [Search for primary source](https://www.google.com/search?q=Microsoft+Copilot%2FOutlook%2FTeams+global+outage%2C+13+Nov+2026+%2812%2B+hours%2C+affecting+governments%2C+financial+institutions+and+businesses+worldwide+including+in+Europe%29+%E2%80%94+possible+EU+incident%3B+verify+EU-specific+impact+and+the+AI+link+%28Copilot+among+the+affected+services%29+before+adding.)
-- Check: [Search for primary source](https://www.google.com/search?q=Slovenia+National+Council+for+Ethics+in+AI+%E2%80%94+members+appointed+May+2026+under+ZIUDHPUI.+Verify+against+gov.si+before+adding+as+an+institution+row.)
-- Check: [Search for primary source](https://www.google.com/search?q=Lithuania+Act+XV-105+%2814+Jan+2025%2C+Law+on+Technology+and+Innovation+amendments%29+%E2%80%94+Innovation+Agency+as+notifying+authority%2C+statutory+AI+regulatory+sandbox%2C+in+force+1+Apr+2025.+Verify+against+e-tar.lt+before+adding+as+a+historical+instrument.)
-- Check: [Search for primary source](https://www.google.com/search?q=Italy+Garante+Meta+%E2%82%AC805m+fine+%28decision+13+Nov+2026%2C+announced+14+Nov%29+%E2%80%94+EXCLUDED+from+this+run%3A+the+Garante+states+expressly+that+AI-training+use+was+not+in+scope.+Watch+the+Garante%27s+separate+look+at+the+2026+cloud-processing+feature.)
-- Check: [Search for primary source](https://www.google.com/search?q=Spain+AEPD+case+AI%2F00009%2F2026+%E2%80%94+retrieve+the+official+AEPD+register+entry.)
-- Check: [Search for primary source](https://www.google.com/search?q=Spain+JEC+Acuerdo+393%2F2026+text+%E2%80%94+retrieve+the+official+JEC+publication+%28row+currently+cites+reporting%29.)
+- Check: [Tentative source](https://www.juntaelectoralcentral.es/cs/jec/doctrina/acuerdos?anyosesion=2026&idacuerdoinstruccion=156361&idsesion=1122&template=Doctrina/JEC_Detalle)
+- Source type: Official primary
+- What it proves: JEC Acuerdo 393/2026 fact-specific decision
+- Recommendation: Promote with limits
+- Check: [Tentative source](https://www.aepd.es/documento/ai-00009-2026-advertencia.pdf)
+- Source type: Official primary
+- What it proves: AEPD preventive warning, not fine
+- Recommendation: Promote as warning
+- Check: [Tentative source](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10321455)
+- Source type: Official primary
+- What it proves: Meta fine, AI training not assessed
+- Recommendation: Promote with exclusion
+- Check: [Tentative source](https://e-seimas.lrs.lt/portal/legalAct/lt/TAP/e62387b0915211f1bf37e5db4f3861c1)
+- Source type: Official primary
+- What it proves: Lithuania deepfake bill, not adopted
+- Recommendation: Promote as bill
+- Check: [Tentative source](https://www.e-tar.lt/rs/actualedition/303806a0869411e8af589337bf1eb893/hJlUmKDlJn/format/ISO_PDF/)
+- Source type: Official primary
+- What it proves: Act XV-105 notifying/sandbox functions
+- Recommendation: Promote corrected
+- Check: [Tentative source](https://knjiznicarske-novice.si/wp-content/uploads/2026/08/2026-6-29-nacionalni-svet-za-etiko-v-umetni-inteligenci.pdf)
+- Source type: Secondary reproduction
+- What it proves: Slovenia council appointments, exact gov.si missing
+- Recommendation: Hold
+- Check: [Tentative source](https://www.reuters.com/business/finance/faxes-phones-bluetooth-microsoft-outage-forces-businesses-find-fixes-2026-11-13/)
+- Source type: Reputable secondary
+- What it proves: Microsoft outage 12-13 Nov, European impact
+- Recommendation: Promote labelled secondary
+- Check: [Tentative source](https://www.edpb.europa.eu/news/edpb-work-programme-2026-2027-easing-compliance-and-strengthening-cooperation-across-the_en)
+- Source type: Official primary
+- What it proves: Joint guidance in work programme, delay not official date
+- Recommendation: Promote labelled
+- Check: [Tentative source](https://www.parlament.gv.at/gegenstand/XXVIII/ME/174)
+- Source type: Official primary
+- What it proves: Austria draft in consultation to 27 Jan 2027
+- Recommendation: Promote as draft
+- Check: [Tentative source](https://dsb.gv.at/aktuelles/informationen-der-datenschutzbehoerde-zum-verhaeltnis-zwischen-der-dsgvo-und-der-verordnung-eu-ueber-kuenstliche-inteligencz-ki-vo-fuer-verantwortliche-des-oeffentlichen-bereichs)
+- Source type: Official primary
+- What it proves: DSB guidance, date/document mismatch
+- Recommendation: Hold
+- Check: [Tentative source](https://www.lachambre.be/doc/CCRI/html/56/ic465x.html)
+- Source type: Official primary
+- What it proves: Belgium BIPT designation pending
+- Recommendation: Promote pending only
+- Check: [Tentative source](https://www.parliament.bg/bg/bills/ID/167569)
+- Source type: Official primary
+- What it proves: Bulgaria bill record, committee rejection corroborated
+- Recommendation: Promote committee rejection
+- Check: [Tentative source](https://www.strategy.bg/bg/legislative-programs/5364)
+- Source type: Official primary
+- What it proves: Bulgaria legislative programme item
+- Recommendation: Promote programme only
 - [ ] Promote with primary source
 - [ ] Hold
 - [ ] Reject
@@ -99,7 +153,10 @@ This PR changes no tracker records. It gives Suhaimi a short review queue. For e
 - Country or scope: LT
 - Priority: medium
 - Why held: First vote 104-2-6 (Sep 2026). The bill was scheduled to return to the Seimas on 15 Dec 2026; a sitting took place that day but no return or vote outcome was located in reporting available at check time on 15 Dec. Verify against the e-seimas record before adding; not adopted or rejected as far as located. Re-checked 29 Dec 2026: no Seimas outcome or adoption evidence for the scheduled 15 Dec return was located.
-- Check: [Search for primary source](https://www.google.com/search?q=Lithuania+Criminal+Code+bill+XVP-1774+%E2%80%94+criminal+liability+for+creating+or+distributing+realistic+sexual+deepfakes+without+consent+%28up+to+1+year%3B+2+years+for+producing+or+acquiring+with+intent+to+distribute%29%3B+first+vote+104%E2%80%932%E2%80%936%3B+scheduled+to+return+to+the+Seimas+15+Dec+2026.+Verify+against+the+Seimas+record+before+adding.)
+- Check: [Tentative source](https://strategy.bg/download/1295909)
+- Source type: Official primary
+- What it proves: Decision 398 Article 77 bodies
+- Recommendation: Promote
 - [ ] Promote with primary source
 - [ ] Hold
 - [ ] Reject
@@ -145,7 +202,10 @@ This PR changes no tracker records. It gives Suhaimi a short review queue. For e
 - Country or scope: AT
 - Priority: low
 - Why held: Chancellor's reply 5056/AB to parliamentary question 5639/J was not retrieved directly in this pass.
-- Check: [Search for primary source](https://www.google.com/search?q=Austria+draft+AI+implementation+act+%28KI-Durchfuhrungsgesetz%29+%E2%80%94+reported+in+interministerial+coordination+as+of+June+2026%3B+no+draft+published.)
+- Check: [Tentative source](https://www.gov.cy/dmrid/en/regulation-eu-2024-1689-establishing-harmonised-rules-on-artificial-intelligence-ai-act/)
+- Source type: Official primary
+- What it proves: Cyprus designations, number corroborated by parliament PDF
+- Recommendation: Promote both links
 - [ ] Promote with primary source
 - [ ] Hold
 - [ ] Reject
@@ -164,7 +224,10 @@ This PR changes no tracker records. It gives Suhaimi a short review queue. For e
 - Country or scope: BE
 - Priority: low
 - Why held: Minister Vanessa Matz told the Chamber's Economy Committee on 6 October 2026 that Belgium has not yet made the formal designation (reported; Chamber record not retrieved). The federal government agreement of 31 January 2025 names BIPT for AI Act control, but that is policy, not a statutory designation.
-- Check: [Search for primary source](https://www.google.com/search?q=Belgium+AI+Act+governance+bill+formally+designating+BIPT+as+market+surveillance+authority+%E2%80%94+announced%2C+expected+first+half+of+2027%3B+no+bill+tabled+yet.)
+- Check: [Tentative source](https://e-consultation.gov.cy/diavouleuseis/%CE%BF-%CF%80%CE%B5%CF%81%CE%B9-%CF%84%CE%B7%CF%83-%CF%84%CE%B5%CF%87%CE%BD%CE%B7%CF%84%CE%B7%CF%83-%CE%BD%CE%BF%CE%BC%CE%BF%CF%83-%CF%84)
+- Source type: Official primary
+- What it proves: Cyprus draft consultation dates
+- Recommendation: Promote draft only
 - [ ] Promote with primary source
 - [ ] Hold
 - [ ] Reject
@@ -174,7 +237,10 @@ This PR changes no tracker records. It gives Suhaimi a short review queue. For e
 - Country or scope: BG
 - Priority: low
 - Why held: Rejection reported by BTA via secondary summaries; the National Assembly bill page could not be retrieved cleanly.
-- Check: [Search for primary source](https://www.google.com/search?q=Bulgaria+bill+52-654-01-151+on+the+use+and+development+of+AI+%E2%80%94+rejected+in+committee+4+November+2026+%285+in+favour%2C+9+abstentions%29%3B+verify+against+the+parliament.bg+record.)
+- Check: [Tentative source](https://www.gov.cy/en/speeches/welcome-address-by-the-chief-scientist-for-research-innovation-and-technology-of-the-republic-of-cyprus-mr-demetris-skourides-at-the-cyprus-fintech-summit-2026-12-november-2026/)
+- Source type: Official primary
+- What it proves: Cyprus AI Strategy approved 10 Nov 2026
+- Recommendation: Promote adopted
 - [ ] Promote with primary source
 - [ ] Hold
 - [ ] Reject
@@ -184,7 +250,10 @@ This PR changes no tracker records. It gives Suhaimi a short review queue. For e
 - Country or scope: BG
 - Priority: low
 - Why held: Programme entry and draft text not retrieved directly.
-- Check: [Search for primary source](https://www.google.com/search?q=Bulgaria+government+AI+implementing+law+%E2%80%94+in+preparation%2C+listed+in+the+Council+of+Ministers+legislative+programme+July%E2%80%93December+2026.)
+- Check: [Tentative source](https://www.anacom.pt/render.jsp?contentId=1817086)
+- Source type: Official primary
+- What it proves: ANACOM chosen, formal designation pending
+- Recommendation: Hold formal
 - [ ] Promote with primary source
 - [ ] Hold
 - [ ] Reject
@@ -194,7 +263,10 @@ This PR changes no tracker records. It gives Suhaimi a short review queue. For e
 - Country or scope: BG
 - Priority: low
 - Why held: Consistently reported; Council portal record not retrieved directly. Not an MSA designation in any case.
-- Check: [Search for primary source](https://www.google.com/search?q=Bulgaria+Council+of+Ministers+Decision+No.+398+of+18+June+2025+designating+seven+Article+77+fundamental-rights+bodies.)
+- Check: [Tentative source](http://www.parlamento.pt:80/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377446)
+- Source type: Official primary
+- What it proves: Draft resolution, no government bill proven
+- Recommendation: Reject as stated
 - [ ] Promote with primary source
 - [ ] Hold
 - [ ] Reject
@@ -204,7 +276,10 @@ This PR changes no tracker records. It gives Suhaimi a short review queue. For e
 - Country or scope: CY
 - Priority: low
 - Why held: Designation itself verified via ai.cy and the Commission; the number comes from a law-firm summary.
-- Check: [Search for primary source](https://www.google.com/search?q=Cyprus+Council+of+Ministers+Decision+No.+97.539+%2822+January+2025%29+%E2%80%94+decision+number+not+verified+against+a+primary+source.)
+- Check: [Tentative source](https://www.anacom.pt/render.jsp?contentId=1839581)
+- Source type: Official primary
+- What it proves: ANACOM draft literacy guidance consultation
+- Recommendation: Hold final
 - [ ] Promote with primary source
 - [ ] Hold
 - [ ] Reject
