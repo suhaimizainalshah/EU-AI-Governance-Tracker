@@ -7586,6 +7586,21 @@
    "tagged_by": "Muse pilot",
    "tagged_on": "2026-12-29",
    "reviewed_by": ""
+  },
+  {
+   "record_id": "SI-P-03",
+   "jurisdiction": "SI",
+   "loc_degree": "not_applicable",
+   "loc_basis": "inferred",
+   "dap_elements": "none",
+   "preparedness_functions": "coordinate",
+   "agent_relevance": "none",
+   "compute_relevance": "none",
+   "tagging_confidence": "medium",
+   "tagging_notes": "Ethics council institution rather than a loss-of-control control; coded not applicable for the pilot.",
+   "tagged_by": "Muse",
+   "tagged_on": "2026-12-29",
+   "reviewed_by": ""
   }
  ]
 }
