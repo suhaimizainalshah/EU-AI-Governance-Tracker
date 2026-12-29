@@ -1,0 +1,6 @@
+# Hand-checked 29 Dec 2026. These hosts block automated checkers or have TLS chains the checker does not trust.
+exclude = [
+  "knjiznicarske-novice\\.si",
+  "urn\\.fi",
+  "juntaelectoralcentral\\.es",
+]
