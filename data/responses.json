@@ -524,12 +524,12 @@
   "legal_basis": "existing_law",
   "instrument_id": "",
   "summary": "Spain's Central Electoral Board dismissed a complaint about an AI-generated campaign video, finding electoral law does not prohibit AI propaganda and that the video's AI-content label met the AI Act transparency duty, while warning that AI use without adequate safeguards could breach the transparency principle.",
-  "source_title": "Spain's Electoral Board Upholds PP's AI Video and Rejects RTVE Complaint",
-  "source_url": "https://particle.news/story/spains-electoral-board-upholds-pps-ai-video-and-rejects-rtve-complaint",
+  "source_title": "Junta Electoral Central, Acuerdo 393/2026",
+  "source_url": "https://www.juntaelectoralcentral.es/cs/jec/doctrina/acuerdos?anyosesion=2026&idacuerdoinstruccion=156361&idsesion=1122&template=Doctrina/JEC_Detalle",
   "more_sources": "https://mundo-ia.es/article/la-conspiraci%C3%B3n-del",
-  "confidence": "medium",
-  "verified_on": "2026-11-30",
-  "notes": "JEC's own Acuerdo 393/2026 text was not retrieved — verify against the official JEC publication before import. The Board also opened a separate sanction file against the PP secretary-general for pre-campaign vote solicitation, not for the AI content itself."
+  "confidence": "high",
+  "verified_on": "2026-12-29",
+  "notes": "Official JEC text retrieved and promoted by Suhaimi review 29 Dec 2026. Decision is fact-specific to labelled AI satire/criticism on official profiles."
  },
  {
   "id": "ES-R-02",
