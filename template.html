@@ -630,9 +630,10 @@ if (DATA && DATA.meta && DATA.meta.preview) {            // a pull-request previ
     PT: 'ANACOM (coordinating 14 sectoral authorities)', // PT-P-03
     RO: 'ANCOM (with sectoral authorities)', // RO-P-02
     SE: 'PTS (coordinating); IMY, Finansinspektionen, Läkemedelsverket', // SE-P-03
+    SK: 'MIRRI (general); sectoral authorities', // SK-P-02
     SI: 'Five sectoral authorities (AKOS single point of contact)' // SI-P-01
   };
-  var MSA_STATUS = { in_force: 'In force', proposed: 'Bill', draft: 'Draft' };
+  var MSA_STATUS = { in_force: 'In force', adopted: 'Adopted', proposed: 'Bill', draft: 'Draft' };
   function foldSaved(id, dflt) { try { var v = sessionStorage.getItem('fold:' + id); return v === null ? dflt : v === '1'; } catch (e) { return dflt; } }
   function foldSave(id, open) { try { sessionStorage.setItem('fold:' + id, open ? '1' : '0'); } catch (e) {} }
   function foldCompare(root, mountChart) {

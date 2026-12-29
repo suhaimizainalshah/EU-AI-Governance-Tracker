@@ -869,10 +869,10 @@
   "source_url": "https://eimin.lrv.lt/uploads/eimin/documents/files/DI_strategija_ENG(1).pdf",
   "more_sources": "https://www.oecd.org/en/publications/progress-in-implementing-the-european-union-coordinated-plan-on-artificial-intelligence-volume-1_6d530a88-en/lithuania_295757f3-en.html",
   "confidence": "high",
-  "verified_on": "2026-12-01",
-  "next_milestone": "Updated Strategic Guidelines for AI 2026-2035 reported adopted April 2026; verify against ministry source",
+  "verified_on": "2026-12-29",
+  "next_milestone": "Superseded in practice by the National Strategic Guidelines 2026-2035 (LT-P-04)",
   "next_check": "2027-03-31",
-  "notes": "Law No. XV-1250 implementing the EU AI Act was adopted 5 Nov 2026 and takes effect 1 Dec 2026; see LT-P-02, the lead Lithuanian instrument."
+  "notes": "Law No. XV-1250 implementing the EU AI Act was adopted 5 Nov 2026 and takes effect 1 Dec 2026; see LT-P-02, the lead Lithuanian instrument. Update 29 Dec 2026: the reported Strategic Guidelines for AI 2026-2035 were verified against the ministry source and added as LT-P-04."
  },
  {
   "id": "RO-P-01",
@@ -1244,10 +1244,10 @@
   "source_url": "https://24eesti.eu/news/lithuanian-parliament-advances-bill-banning-deceptive-ai-generated-content",
   "more_sources": "https://www.straitsai.institute/state-of-applied-ai/lithuania",
   "confidence": "medium",
-  "verified_on": "2026-12-15",
+  "verified_on": "2026-12-29",
   "next_milestone": "10 Dec 2026: plenary vote",
-  "next_check": "2026-12-29",
-  "notes": "Advanced on 8 Oct 2026 (51 for, 5 against, 11 abstentions) to the Culture Committee. The e-seimas and e-tar sites return 403 to automated checkers; re-source against the official record when accessible. Re-checked 15 Dec 2026: last confirmed step is advancement to the Culture Committee on 8 Oct 2026 (51-5-11); no outcome of the expected 10 Dec plenary step was located (e-seimas and e-tar return 403 to fetchers). Not marked adopted or rejected."
+  "next_check": "2027-01-05",
+  "notes": "Advanced on 8 Oct 2026 (51 for, 5 against, 11 abstentions) to the Culture Committee. The e-seimas and e-tar sites return 403 to automated checkers; re-source against the official record when accessible. Re-checked 15 Dec 2026: last confirmed step is advancement to the Culture Committee on 8 Oct 2026 (51-5-11); no outcome of the expected 10 Dec plenary step was located (e-seimas and e-tar return 403 to fetchers). Not marked adopted or rejected. Update 29 Dec 2026: the outcome of the reported 10 Dec 2026 plenary vote could not be verified against a Seimas record or credible reporting, so no outcome is recorded."
  },
  {
   "id": "DK-P-03",
@@ -1269,10 +1269,10 @@
   "source_url": "https://www.retsinformation.dk/api/pdf/257974",
   "more_sources": "https://www.ft.dk/samling/20261/lovforslag/l3/index.htm;https://retsinformation.dk/eli/ft/202613L00003/dan/xml;https://www.zigmaneural.com/ai-in/denmark",
   "confidence": "high",
-  "verified_on": "2026-12-24",
+  "verified_on": "2026-12-29",
   "next_milestone": "Publication in Lovtidende with an act number; in force the day after publication",
-  "next_check": "2027-01-15",
-  "notes": "Introduced 7 Oct 2026 by Minister Christina Egelund; first reading 5 Nov 2026. Would replace Act 467/2025. Re-checked 15 Dec 2026 on ft.dk: the bill was referred back to committee at second reading on 8 Dec 2026 and the third reading is scheduled for 17 Dec 2026, not 10 Dec as previously expected. Update 24 Dec 2026: adopted at third reading on 17 Dec 2026 by 108 votes to 3 (Folketing record). It repeals Act 467/2025. No act number was located as of 24 Dec 2026, so it is not marked in force."
+  "next_check": "2027-01-05",
+  "notes": "Introduced 7 Oct 2026 by Minister Christina Egelund; first reading 5 Nov 2026. Would replace Act 467/2025. Re-checked 15 Dec 2026 on ft.dk: the bill was referred back to committee at second reading on 8 Dec 2026 and the third reading is scheduled for 17 Dec 2026, not 10 Dec as previously expected. Update 24 Dec 2026: adopted at third reading on 17 Dec 2026 by 108 votes to 3 (Folketing record). It repeals Act 467/2025. No act number was located as of 24 Dec 2026, so it is not marked in force. Update 29 Dec 2026: no act number or Lovtidende promulgation for the act adopted on 17 Dec 2026 was found through 29 Dec."
  },
  {
   "id": "DK-P-04",
@@ -1344,10 +1344,10 @@
   "source_url": "https://www.gov.si/assets/ministrstva/MNZJU/MDP/Dokumenti/Umetna-inteligenca/NsUI2030_ang.pdf",
   "more_sources": "",
   "confidence": "high",
-  "verified_on": "2026-12-15",
+  "verified_on": "2026-12-29",
   "next_milestone": "Action plan due 5 Dec 2026",
-  "next_check": "2026-12-29",
-  "notes": "Adopted by the Government on 5 Mar 2026; the Ministry of Digital Transformation was instructed to prepare the action plan within nine months. Not yet published as of 1 Dec 2026. Re-checked 15 Dec 2026: the NsUI 2030 action plan required within nine months of the 5 Mar 2026 government decision (by 5 Dec 2026) had not been located on gov.si or ministry sources; recorded as unpublished as far as located."
+  "next_check": "2027-01-05",
+  "notes": "Adopted by the Government on 5 Mar 2026; the Ministry of Digital Transformation was instructed to prepare the action plan within nine months. Not yet published as of 1 Dec 2026. Re-checked 15 Dec 2026: the NsUI 2030 action plan required within nine months of the 5 Mar 2026 government decision (by 5 Dec 2026) had not been located on gov.si or ministry sources; recorded as unpublished as far as located. Update 29 Dec 2026: the action plan due by 5 Dec 2026 was not found published; recorded as overdue and unpublished on current evidence, not confirmed non-existent."
  },
  {
   "id": "HU-P-02",
@@ -1519,10 +1519,10 @@
   "source_url": "https://aiact.cy/el/market-surveillance-authority",
   "more_sources": "European Commission, Market Surveillance Authorities under the AI Act, https://digital-strategy.ec.europa.eu/en/node/14020/printable/pdf; European Commission AI Act Service Desk, National resources, https://ai-act-service-desk.ec.europa.eu/en/national-resources",
   "confidence": "high",
-  "verified_on": "2026-12-15",
+  "verified_on": "2026-12-29",
   "next_milestone": "Enactment of the Artificial Intelligence Law of 2026",
-  "next_check": "2026-12-29",
-  "notes": "Commission lists Cyprus with an asterisk, meaning the national designation decision is still pending final adoption; the draft Artificial Intelligence Law of 2026 completed public consultation on 16 September 2026 and has not been enacted. The Commissioner for Personal Data Protection is also a market surveillance authority for certain Annex III high-risk systems. Decision number (reported as 97.539) not verified against a primary source. Re-checked 15 Dec 2026: ai.cy still assigns the market-surveillance role to the Commissioner of Communications and the Commissioner for Personal Data Protection; no enactment of the Artificial Intelligence Law of 2026 announced; EC asterisk remains."
+  "next_check": "2027-01-05",
+  "notes": "Commission lists Cyprus with an asterisk, meaning the national designation decision is still pending final adoption; the draft Artificial Intelligence Law of 2026 completed public consultation on 16 September 2026 and has not been enacted. The Commissioner for Personal Data Protection is also a market surveillance authority for certain Annex III high-risk systems. Decision number (reported as 97.539) not verified against a primary source. Re-checked 15 Dec 2026: ai.cy still assigns the market-surveillance role to the Commissioner of Communications and the Commissioner for Personal Data Protection; no enactment of the Artificial Intelligence Law of 2026 announced; EC asterisk remains. Update 29 Dec 2026: no enactment of the Artificial Intelligence Law of 2026 was found; December commentary still described it as a bill."
  },
  {
   "id": "EE-P-02",
@@ -1544,10 +1544,10 @@
   "source_url": "https://digital-strategy.ec.europa.eu/en/policies/market-surveillance-authorities-under-ai-act",
   "more_sources": "https://ttja.ee/ariklient/ohutus/tooted-teenused/tehisintellektisusteemid",
   "confidence": "high",
-  "verified_on": "2026-12-15",
+  "verified_on": "2026-12-29",
   "next_milestone": "National implementing act naming the Authority and setting penalties adopted",
-  "next_check": "2026-12-29",
-  "notes": "Date is the earliest dated version of the Commission list showing TTJA (7 September 2026); the notification itself carries no public date. No Estonian implementing bill has been identified; the act remains in preparation. Re-checked 15 Dec 2026: TTJA's AI page is guidance only (restating the 2 Dec 2026 prohibitions date); no implementing act or designation instrument located; EC lists TTJA with asterisk."
+  "next_check": "2027-01-05",
+  "notes": "Date is the earliest dated version of the Commission list showing TTJA (7 September 2026); the notification itself carries no public date. No Estonian implementing bill has been identified; the act remains in preparation. Re-checked 15 Dec 2026: TTJA's AI page is guidance only (restating the 2 Dec 2026 prohibitions date); no implementing act or designation instrument located; EC lists TTJA with asterisk. Update 29 Dec 2026: no implementing act naming the Authority and setting penalties was found; TTJA guidance, last updated 23 Dec 2026, remains future-tense."
  },
  {
   "id": "NL-P-02",
@@ -1594,10 +1594,10 @@
   "source_url": "https://digital-strategy.ec.europa.eu/en/policies/market-surveillance-authorities-under-ai-act",
   "more_sources": "https://mailchi.mp/anacom/noticias_anacom_edicao_129; https://aman-alliance.org/Home/ContentDetail/95021",
   "confidence": "high",
-  "verified_on": "2026-12-15",
+  "verified_on": "2026-12-29",
   "next_milestone": "Adoption of national law formalising ANACOM's designation and penalties",
-  "next_check": "2026-12-29",
-  "notes": "Designation announced 19 Sep 2025; no diploma published in Diario da Republica as of Nov 2026 and no AI Act bill before parliament verified; EC lists ANACOM with asterisk (pending final adoption). Re-checked 15 Dec 2026: ANACOM still acts on the 19 Sep 2025 announcement; no diploma in Diario da Republica located; EC asterisk remains. Nothing new since 2 Dec 2026."
+  "next_check": "2027-01-05",
+  "notes": "Designation announced 19 Sep 2025; no diploma published in Diario da Republica as of Nov 2026 and no AI Act bill before parliament verified; EC lists ANACOM with asterisk (pending final adoption). Re-checked 15 Dec 2026: ANACOM still acts on the 19 Sep 2025 announcement; no diploma in Diario da Republica located; EC asterisk remains. Nothing new since 2 Dec 2026. Update 29 Dec 2026: no law formalising ANACOM's designation was found; ANACOM said in December 2026 that it had not been formally designated."
  },
  {
   "id": "RO-P-02",
@@ -1619,10 +1619,10 @@
   "source_url": "https://www.ancom.ro/en/about-us/media-en/press-releases/artificial-intelligence-act-in-romania-current-state-of-the-implementation-framework/",
   "more_sources": "https://digital-strategy.ec.europa.eu/en/policies/market-surveillance-authorities-under-ai-act",
   "confidence": "high",
-  "verified_on": "2026-12-15",
+  "verified_on": "2026-12-29",
   "next_milestone": "National implementing legislation entering into force and conferring inspection and sanction powers",
-  "next_check": "2026-12-29",
-  "notes": "Government memorandum only; ANCOM states enforcement powers await implementing legislation still being drafted. EC lists ANCOM with asterisk (pending final adoption). Re-checked 15 Dec 2026: ANCOM's AI page confirms the national framework setting market surveillance authorities and sanctions is still being drafted; no implementing law and no enforcement powers yet. Nothing new since 2 Dec 2026."
+  "next_check": "2027-01-05",
+  "notes": "Government memorandum only; ANCOM states enforcement powers await implementing legislation still being drafted. EC lists ANCOM with asterisk (pending final adoption). Re-checked 15 Dec 2026: ANCOM's AI page confirms the national framework setting market surveillance authorities and sanctions is still being drafted; no implementing law and no enforcement powers yet. Nothing new since 2 Dec 2026. Update 29 Dec 2026: no implementing legislation was found; ANCOM states it cannot verify or sanction until a national penalties law enters into force, and that law was still being drafted in late December checks."
  },
  {
   "id": "SE-P-03",
@@ -1644,10 +1644,10 @@
   "source_url": "https://www.regeringen.se/contentassets/0377f932c1b74404895c0bbdaa5abb08/uppdrag-att-vara-nationella-behoriga-myndigheter-enligt-ai-forordningen.pdf",
   "more_sources": "https://pts.se/ai/ai-forordningen/; https://www.imy.se/nyheter/imy-blir-marknadskontrollmyndighet-for-ai-forordningen/; https://pts.se/en/about-us/from-pts-to-the-swedish-digitalisation-authority--practical-information/; https://pts.se/nyheter-och-pressmeddelanden/snart-blir-vi-digitaliseringsmyndigheten--sa-kontaktar-du-oss-efter-arsskiftet/; https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-20261769-med-instruktion-for_sfs-2026-1769/; https://digital-strategy.ec.europa.eu/en/policies/market-surveillance-authorities-under-ai-act; https://www.regeringen.se/regeringsuppdrag/2026/12/forlangd-tid-for-uppdraget-att-vara-nationella-behoriga-myndigheter-enligt-al-forordningen/; https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svar-pa-skriftlig-fraga/utvecklingen-av-de-mest-kraftfulla-ai-systemen_he1241/",
   "confidence": "high",
-  "verified_on": "2026-12-24",
+  "verified_on": "2026-12-29",
   "next_milestone": "Permanent supplementary law (SOU 2025:101) or a further assignment before 1 September 2027",
-  "next_check": "2027-06-01",
-  "notes": "Interim assignment only, first set to expire 31 Dec 2026 and now extended to 1 Sep 2027; SOU 2025:101 permanent law not adopted; EC lists PTS with asterisk (pending final adoption). Successor verified 15 Dec 2026: PTS and Digg merge into the Swedish Digitalisation Authority on 1 Jan 2027 (PTS notice published 2 Dec 2026; Digg's tasks are incorporated into PTS and the PTS organisation number 202100-4359 is retained). Ordinance (2026:1769) with instruction for the new authority, issued 3 Sep 2026 and in force 1 Jan 2027, gives it AI guidance tasks (section 19) but no Article 70 market-surveillance or single-point-of-contact designation and no Article 57 sandbox task; no extension of the interim assignment was located as of 15 Dec 2026. Update 24 Dec 2026: extension Fi2026/02276 published 17 Dec 2026. The minister's written answer of 22 Dec 2026 (2026/27:41) confirms that PTS, which becomes the Swedish Digitalisation Authority at the new year, is market surveillance authority, contact point and sandbox lead."
+  "next_check": "2027-01-05",
+  "notes": "Interim assignment only, first set to expire 31 Dec 2026 and now extended to 1 Sep 2027; SOU 2025:101 permanent law not adopted; EC lists PTS with asterisk (pending final adoption). Successor verified 15 Dec 2026: PTS and Digg merge into the Swedish Digitalisation Authority on 1 Jan 2027 (PTS notice published 2 Dec 2026; Digg's tasks are incorporated into PTS and the PTS organisation number 202100-4359 is retained). Ordinance (2026:1769) with instruction for the new authority, issued 3 Sep 2026 and in force 1 Jan 2027, gives it AI guidance tasks (section 19) but no Article 70 market-surveillance or single-point-of-contact designation and no Article 57 sandbox task; no extension of the interim assignment was located as of 15 Dec 2026. Update 24 Dec 2026: extension Fi2026/02276 published 17 Dec 2026. The minister's written answer of 22 Dec 2026 (2026/27:41) confirms that PTS, which becomes the Swedish Digitalisation Authority at the new year, is market surveillance authority, contact point and sandbox lead. Update 29 Dec 2026: the extension of the interim designations to 1 September 2027 (Fi2026/02276, 17 Dec 2026) was re-verified, so there is no designation gap on 1 January 2027 when PTS continues as the Swedish Digitalisation Authority."
  },
  {
   "id": "FI-P-03",
@@ -1669,10 +1669,10 @@
   "source_url": "https://www.traficom.fi/en/news/requirement-mark-ai-generated-content-will-be-extended-december",
   "more_sources": "",
   "confidence": "high",
-  "verified_on": "2026-12-15",
+  "verified_on": "2026-12-29",
   "next_milestone": "",
-  "next_check": "2026-12-29",
-  "notes": "Date 30 November 2026 confirmed via the Finnish version's news listing and Finnish reporting; the English page itself carries no date. Re-checked 15 Dec 2026: Traficom's 30 Nov 2026 notice stands; no AI enforcement or complaint follow-up found in Traficom news for 4-14 Dec 2026."
+  "next_check": "2027-01-05",
+  "notes": "Date 30 November 2026 confirmed via the Finnish version's news listing and Finnish reporting; the English page itself carries no date. Re-checked 15 Dec 2026: Traficom's 30 Nov 2026 notice stands; no AI enforcement or complaint follow-up found in Traficom news for 4-14 Dec 2026. Update 29 Dec 2026: no enforcement follow-up to the marking notice was found in the window."
  },
  {
   "id": "PL-P-03",
@@ -1694,10 +1694,10 @@
   "source_url": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia",
   "more_sources": "",
   "confidence": "high",
-  "verified_on": "2026-12-15",
+  "verified_on": "2026-12-29",
   "next_milestone": "",
-  "next_check": "2026-12-29",
-  "notes": "Date 27 November 2026 confirmed from the page source; secondary reports differed (27 vs 28 November). Re-checked 15 Dec 2026: the 2 Dec 2026 duties are in force; no inspection, proceeding or complaint outcome located since 2 Dec (December activity found is 2027 budget resourcing)."
+  "next_check": "2027-01-05",
+  "notes": "Date 27 November 2026 confirmed from the page source; secondary reports differed (27 vs 28 November). Re-checked 15 Dec 2026: the 2 Dec 2026 duties are in force; no inspection, proceeding or complaint outcome located since 2 Dec (December activity found is 2027 budget resourcing). Update 29 Dec 2026: no enforcement follow-up to the 2 December notice was found in the window."
  },
  {
   "id": "NL-P-03",
@@ -1764,15 +1764,15 @@
   "themes": "general-ai",
   "names_risk": "no",
   "issuer": "National Council of the Slovak Republic",
-  "summary": "Act No. 318/2025 Coll. amends Act No. 56/2018 on product conformity assessment to bring in EU AI Act duties, effective 1 January 2026. Under the amended act the Slovak Office of Standards, Metrology and Testing (UNMS) is the notifying authority for AI Act conformity assessment bodies (implementing Article 28(1)), and section 28(6)(a) empowers it to fine authorised bodies at the levels set by Article 99(4) and (6) of the AI Act for the breaches listed in Article 99(4)(f). Slovakia's general Article 70 authority designation was still being finalised as of December 2026; a separate draft Act on State Administration in the Field of AI (parliamentary print 1447) remains a bill.",
+  "summary": "Act No. 318/2025 Coll. amends Act No. 56/2018 on product conformity assessment to bring in EU AI Act duties, effective 1 January 2026. Under the amended act the Slovak Office of Standards, Metrology and Testing (UNMS) is the notifying authority for AI Act conformity assessment bodies (implementing Article 28(1)), and section 28(6)(a) empowers it to fine authorised bodies at the levels set by Article 99(4) and (6) of the AI Act for the breaches listed in Article 99(4)(f). Slovakia's general Article 70 designation followed in Act No. 343/2026 Coll. (SK-P-02), effective 1 January 2027.",
   "source_title": "Zbierka zakonov — consolidated text of Act No. 56/2018 Coll. (version 1 Jan 2026, listing 318/2025 among amendments)",
   "source_url": "https://pdf.epi.sk/pdf.ashx?guid=acb89ee0-4e35-4adc-bf68-7c9bfbb7c31e&rnd=616195235",
   "more_sources": "https://rokovania.gov.sk/download.dat?id=2651CA95D0984B7AA3F703EED7A6184D-9CAB34F9E868C023AC52BFC0C872C6EA",
   "confidence": "medium",
-  "verified_on": "2026-12-15",
-  "next_milestone": "Retrieve the direct slov-lex.sk text of Act No. 318/2025; general Article 70 market-surveillance designation finalised",
+  "verified_on": "2026-12-29",
+  "next_milestone": "Retrieve the direct slov-lex.sk texts of Acts No. 318/2025 and No. 343/2026",
   "next_check": "2027-01-31",
-  "notes": "Promoted from backlog. The amendment text and 1 Jan 2026 effect are confirmed in the Zbierka zakonov consolidated text and government sources, but a direct slov-lex.sk page for 318/2025 was not retrieved on 15 Dec 2026, so confidence is medium and the slov-lex retrieval remains an open check. Slovakia's first verified row; Croatia remains without one."
+  "notes": "Promoted from backlog. The amendment text and 1 Jan 2026 effect are confirmed in the Zbierka zakonov consolidated text and government sources, but a direct slov-lex.sk page for 318/2025 was not retrieved on 15 Dec 2026, so confidence is medium and the slov-lex retrieval remains an open check. Slovakia's first verified row; Croatia remains without one. Update 29 Dec 2026: the general Article 70 designation is now in law as Act No. 343/2026 Coll. (SK-P-02), approved 8 Dec 2026 and effective 1 Jan 2027, with MIRRI as general market surveillance authority. The earlier summary line saying the designation was still being finalised and print 1447 remained a bill is superseded."
  },
  {
   "id": "EU-P-14",
@@ -1823,5 +1823,55 @@
   "next_milestone": "",
   "next_check": "",
   "notes": "Adopted 17 Dec 2026 and published in Narodne novine 147 on 18 Dec (item 1857), just before this update window. Promoted from the backlog as Croatia's first row. It does not name AI Act authorities; the implementing act is still being drafted."
+ },
+ {
+  "id": "SK-P-02",
+  "jurisdiction": "SK",
+  "date": "2026-12-08",
+  "date_precision": "day",
+  "effective_date": "2027-01-01",
+  "title": "Act No. 343/2026 Coll. on state administration in the field of artificial intelligence and European data regulation (AI Act market surveillance designation)",
+  "short_title": "Act No. 343/2026 Coll. (Slovak AI administration act)",
+  "instrument_type": "law",
+  "layer": "Binding AI law",
+  "binding": "yes",
+  "status": "adopted",
+  "themes": "general-ai",
+  "names_risk": "no",
+  "issuer": "National Council of the Slovak Republic",
+  "summary": "Slovakia's national framework for applying the EU AI Act, the Data Governance Act and the Data Act. The Ministry of Investments, Regional Development and Informatization (MIRRI) is the general market surveillance authority and single point of contact, with sectoral market surveillance by the Ministry of Justice for court AI systems, the Inspection Service Office, the Office for Personal Data Protection and the National Security Authority for the high-risk systems assigned to each. It also provides for a National Centre for AI and Data within MIRRI and a regulatory sandbox. Parliament approved the act on 8 December 2026, it was promulgated on 19 December 2026, and the AI provisions take effect on 1 January 2027.",
+  "source_title": "Office for Personal Data Protection of the Slovak Republic: artificial intelligence, new competences under the act approved 8 Dec 2026",
+  "source_url": "https://dataprotection.gov.sk/sk/nove-kompetencie/umela-inteligencia/",
+  "more_sources": "https://www.engineering.sk/sk/aktuality/115749-vyjadrenie-mirri-parlament-schvalil-narodny-ramec-pre-ai-a-data-jasne-2026-12-08",
+  "confidence": "high",
+  "verified_on": "2026-12-29",
+  "next_milestone": "Entry into force 1 January 2027; national sandbox operational by 2 August 2027",
+  "next_check": "2027-01-05",
+  "notes": "Promoted from the backlog (parliamentary print 1447), where it sat as a draft; the 15 and 24 Dec updates had not captured its approval. The direct slov-lex.sk text of Act No. 343/2026 is still to retrieve, as with Act No. 318/2025 (SK-P-01). Slovakia moves from not tracked to adopted in the market surveillance table."
+ },
+ {
+  "id": "LT-P-04",
+  "jurisdiction": "LT",
+  "date": "2026-04-23",
+  "date_precision": "day",
+  "effective_date": "",
+  "title": "National Strategic Guidelines for Artificial Intelligence 2026-2035",
+  "short_title": "Lithuania AI Strategic Guidelines 2026-2035",
+  "instrument_type": "strategy",
+  "layer": "Strategy or declaration",
+  "binding": "no",
+  "status": "adopted",
+  "themes": "general-ai",
+  "names_risk": "no",
+  "issuer": "Ministry of the Economy and Innovation of the Republic of Lithuania (EIMIN)",
+  "summary": "National strategic guidelines for AI for 2026 to 2035, drawn up by the Ministry of the Economy and Innovation and announced on 23 April 2026. Four priorities: AI competencies and empowering people; technology infrastructure and data as the foundation for a breakthrough; AI for the public good; and AI as a driving force behind the economy. The Innovation Agency is to prepare an action plan of specific measures, and implementation is expected to support business compliance with the EU AI Act.",
+  "source_title": "EIMIN: Lithuania strengthens its AI ecosystem, National AI Strategic Guidelines drawn up, 23 Apr 2026",
+  "source_url": "https://eimin.lrv.lt/en/structure-and-contacts/news-1/lithuania-strengthens-its-artificial-intelligence-ecosystem-national-ai-strategic-guidelines-drawn-up-fS7F/",
+  "more_sources": "https://eimin.lrv.lt/public/canonical/1780915035/6723/National%20Artificial%20Intelligence%20Strategic%20Guidelines%20of%20Lithuania%20for%202026%E2%80%932035_.pdf",
+  "confidence": "high",
+  "verified_on": "2026-12-29",
+  "next_milestone": "Innovation Agency action plan of specific measures",
+  "next_check": "2027-03-31",
+  "notes": "Promoted from the backlog after the ministry source was verified on 29 Dec 2026. The ministry says the guidelines were drawn up; a formal government adoption decision was not located, so the status records the ministry's own account."
  }
 ]
