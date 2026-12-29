@@ -4,12 +4,12 @@ Backlog items: 46.
 
 This PR changes no tracker records. It gives Suhaimi a short review queue. For each item choose promote only with a primary source, hold for more evidence, or reject as out of scope or duplicate.
 
-## 1. National AI strategy for the remaining uncovered member state: Slovakia
+## 1. Slovakia AI governance machinery, not a national AI strategy
 
 - Country or scope: all
 - Priority: low
-- Why held: No verified strategy row yet; add only against official sources in a later run.
-- Check: [Search for primary source](https://www.google.com/search?q=National+AI+strategy+for+the+remaining+uncovered+member+state%3A+Slovakia)
+- Why held: The dataprotection.gov.sk page is about the Slovak data protection authority becoming a sectoral market surveillance authority under the law approved 8 December 2026, effective 1 January 2027. It is not Slovakia's national AI strategy. Slovakia has digital transformation strategies and a 2025 AI Vision, but OECD said it did not have a dedicated AI strategy. Decide separately whether to add the AI Vision, the implementation law, or the DPA competence page.
+- Check: [Slovak DPA AI competences](https://dataprotection.gov.sk/sk/nove-kompetencie/umela-inteligencia/) · [OECD Slovakia note](https://www.oecd.org/en/publications/progress-in-implementing-the-european-un-coordinated-plan-on-artificial-intelligence-volume-1_6d530a88-en/slovak-republic_5b824a40-en.html)
 - [ ] Promote with primary source
 - [ ] Hold
 - [ ] Reject
