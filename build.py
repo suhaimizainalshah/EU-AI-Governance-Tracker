@@ -275,6 +275,8 @@ if errors:                                         # these checks run after the 
         print("  - " + e, file=sys.stderr)
     sys.exit(1)
 
+loc_dap_path = os.path.join(DATA, "loc_dap_tags.csv")
+loc_dap = read("loc_dap_tags.csv") if os.path.exists(loc_dap_path) else []
 verified = max(r["verified_on"] for r in incidents + responses + instruments)
 LAST_CHECKED = max(LAST_CHECKED, verified)
 
@@ -299,6 +301,7 @@ data = {
     "backlog": backlog,
     "changelog": changelog,
     "events": events,
+    "loc_dap": loc_dap,
 }
 
 with open(os.path.join(ROOT, "template.html"), encoding="utf-8") as f:

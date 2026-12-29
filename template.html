@@ -1396,6 +1396,10 @@ if (DATA && DATA.meta && DATA.meta.preview) {            // a pull-request previ
     var n = rows.filter(function(r){return t[1].test([r.title,r.summary,r.themes,r.instrument_type,r.layer].join(' '));}).length;
     return [t[0], n];
   }).filter(function(t){return t[1]>0;});
+  var locDap = Array.isArray(D.loc_dap) ? D.loc_dap : [];
+  var locCounts = {}; locDap.forEach(function(r){ locCounts[r.loc_degree]=(locCounts[r.loc_degree]||0)+1; });
+  var bounded = locDap.filter(function(r){return r.loc_degree==='bounded';});
+  var policyById = {}; policies.forEach(function(r){policyById[r.id]=r;});
   var backlog = Array.isArray(D.backlog) ? D.backlog.length : null;
   var medium = rows.filter(function(r){return r.confidence==='medium';}).length;
   var secondary = hasTier ? total - primary : null;
@@ -1425,6 +1429,10 @@ if (DATA && DATA.meta && DATA.meta.preview) {            // a pull-request previ
       'Check the effective date and the primary source on each row before relying on it.</p>' +
     '<h3>Safety-adjacent tags</h3><p>Derived from record titles, summaries and themes, to help you find governance records that touch safety work. They are finding aids, not new classifications of the underlying records.</p><div class="trk-chips">' +
       tagCounts.map(function(t){return '<span class="trk-chip">'+esc(t[0])+': '+t[1]+'</span>';}).join('') + '</div>' +
+    (locDap.length ? '<h3 id="loc-dap">AI safety: loss-of-control and DAP pilot</h3><p>All '+locDap.length+' policies are tagged by loss-of-control degree addressed (Deviation, Bounded, Strict, Multiple or Not applicable) and by DAP element regulated (Deployment context, Affordances, Permissions). Tags are analyst coding over verified rows, not legal findings. Strict requires explicit maximally severe and permanent text.</p><div class="trk-chips">' +
+      ['deviation','bounded','strict','multiple','not_applicable'].map(function(k){return '<span class="trk-chip">'+esc(k.replace('_',' '))+': '+(locCounts[k]||0)+'</span>';}).join('') + '</div>' +
+      (bounded.length ? '<p><strong>Bounded-coded:</strong> '+bounded.map(function(r){var p=policyById[r.record_id]; return esc(r.record_id)+' '+esc(p?p.short_title||p.title:'');}).join('; ')+'.</p>' : '') +
+      '<p>Method and data: <a href="https://github.com/suhaimizainalshah/EU-AI-Governance-Tracker/blob/main/LOC-DAP.md">LOC-DAP.md</a> and <a href="https://github.com/suhaimizainalshah/EU-AI-Governance-Tracker/blob/main/data/loc_dap_tags.csv">loc_dap_tags.csv</a>.</p>' : '') +
     '<h3 id="gaps">Gaps and stale records</h3><ul>' +
       (backlog!=null ? '<li>'+backlog+' items are queued for verification; nothing in the queue is asserted as a record.</li>' : '<li>No backlog file is kept here: unverifiable items are held back and never listed.</li>') +
       (medium ? '<li>'+medium+' records are medium confidence: one secondary source, or sources that disagree, explained in the row notes.</li>' : '') +
