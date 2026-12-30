@@ -591,13 +591,13 @@
   "issuer": "Ministry of Economic Affairs and Employment (Finland)",
   "summary": "Finland's first national AI strategy, adopted 23 October 2017 by the Ministry of Economic Affairs and Employment, setting eight key actions to make Finland a leader in applying AI — covering business, public services, skills and the legal environment — and launching the national AI programme continued in the 2019 final report and the AI 4.0 programme.",
   "source_title": "Ministry of Economic Affairs and Employment (Finland), 'Finland's Age of Artificial Intelligence'",
-  "source_url": "https://julkaisut.valtioneuvosto.fi/handle/10024/160391",
+  "source_url": "https://urn.fi/URN:ISBN:978-952-327-290-3",
   "more_sources": "",
   "confidence": "high",
-  "verified_on": "2026-11-23",
+  "verified_on": "2026-12-29",
   "next_milestone": "",
   "next_check": "",
-  "notes": "Direct fetch of the source URL returned 403 (bot-blocked) on 23 Nov 2026; the record was verified via AIPolicyTracker, which cites this official source (verified 26 Sep 2026)."
+  "notes": "Direct fetch of the source URL returned 403 (bot-blocked) on 23 Nov 2026; the record was verified via AIPolicyTracker, which cites this official source (verified 26 Sep 2026). Official publication record checked 29 Dec 2026; handle page returned 403 to crawler, URN used as stable link."
  },
  {
   "id": "EE-P-01",
@@ -1873,5 +1873,30 @@
   "next_milestone": "Innovation Agency action plan of specific measures",
   "next_check": "2027-03-31",
   "notes": "Promoted from the backlog after the ministry source was verified on 29 Dec 2026. The ministry says the guidelines were drawn up; a formal government adoption decision was not located, so the status records the ministry's own account."
+ },
+ {
+  "id": "SI-P-03",
+  "jurisdiction": "SI",
+  "date": "2026-05-21",
+  "date_precision": "day",
+  "effective_date": "2026-05-21",
+  "title": "Slovenia — National Council for Ethics in Artificial Intelligence",
+  "short_title": "National Council for Ethics in AI",
+  "instrument_type": "institution",
+  "layer": "Institution",
+  "binding": "no",
+  "status": "in_force",
+  "themes": "general-ai",
+  "names_risk": "yes",
+  "issuer": "Government of Slovenia",
+  "summary": "Members of the National Council for Ethics in Artificial Intelligence were appointed on 21 May 2026 under ZIUDHPUI for a five-year term.",
+  "source_title": "National Council for Ethics in AI appointment announcement, reproduced 2026",
+  "source_url": "https://knjiznicarske-novice.si/wp-content/uploads/2026/08/2026-6-29-nacionalni-svet-za-etiko-v-umetni-inteligenci.pdf",
+  "more_sources": "",
+  "confidence": "medium",
+  "verified_on": "2026-12-29",
+  "next_milestone": "",
+  "next_check": "2027-06-29",
+  "notes": "Promoted by Suhaimi review 29 Dec 2026. Exact gov.si URL still to capture; source is a reproduction of the official announcement."
  }
 ]

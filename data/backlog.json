@@ -6,12 +6,6 @@
   "priority": "low"
  },
  {
-  "item": "Finland AI strategy (2017): re-check the official publications URL",
-  "country": "FI",
-  "why": "The julkaisut.valtioneuvosto.fi URL returned 403 to the crawler on 23 Nov 2026 and again on 1 Dec 2026; the row was verified via AIPolicyTracker against that official source, but the direct link should be confirmed to resolve for readers.",
-  "priority": "low"
- },
- {
   "item": "Croatia Act on Implementation of Regulation (EU) 2024/1689 — still being drafted by a ministry working group; no market surveillance or notifying authority designated.",
   "country": "HR",
   "why": "Re-checked 29 Dec 2026: still being drafted, no market surveillance authority designated, and no primary Croatian source was found in the window.",
@@ -27,12 +21,6 @@
   "item": "Poland KRiBSI — retrieve the direct gov.pl release for the 28 Oct 2026 first meeting.",
   "country": "PL",
   "why": "The 28 Oct 2026 first meeting is corroborated by the Cybersecurity Database transposition page (26 Nov 2026); the direct gov.pl release still has not been retrieved.",
-  "priority": "low"
- },
- {
-  "item": "Spain JEC Acuerdo 393/2026 text — retrieve the official JEC publication (row currently cites reporting).",
-  "country": "ES",
-  "why": "",
   "priority": "low"
  },
  {
@@ -56,12 +44,6 @@
  {
   "item": "Lithuania Act XV-105 (14 Jan 2025, Law on Technology and Innovation amendments) — Innovation Agency as notifying authority, statutory AI regulatory sandbox, in force 1 Apr 2025. Verify against e-tar.lt before adding as a historical instrument.",
   "country": "LT",
-  "why": "",
-  "priority": "low"
- },
- {
-  "item": "Slovenia National Council for Ethics in AI — members appointed May 2026 under ZIUDHPUI. Verify against gov.si before adding as an institution row.",
-  "country": "SI",
   "why": "",
   "priority": "low"
  },

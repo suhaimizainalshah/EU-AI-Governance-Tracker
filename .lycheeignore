@@ -207,3 +207,8 @@ https://www\.gazzettaufficiale\.it/eli/id/2026/10/08/26G00200/sg
 https://www\.lamoncloa\.gob\.es/lang/en/gobierno/councilministers/Paginas/2024/20240514-council-press-conference\.aspx
 # Lithuania EIMIN news page returns 403 to automated checkers; verified by hand 29 Dec 2026.
 https://eimin.lrv.lt/en/structure-and-contacts/news-1/lithuania-strengthens-its-artificial-intelligence-ecosystem-national-ai-strategic-guidelines-drawn-up-fS7F/
+
+# Hand-checked 29 Dec 2026. Links work in browser; checker gets TLS/403.
+https://knjiznicarske-novice\.si/
+https://urn\.fi/
+https://www\.juntaelectoralcentral\.es/

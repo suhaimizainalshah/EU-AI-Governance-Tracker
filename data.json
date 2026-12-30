@@ -9,8 +9,8 @@
   "counts": {
    "incidents": 18,
    "responses": 34,
-   "instruments": 75,
-   "backlog": 46
+   "instruments": 76,
+   "backlog": 43
   }
  },
  "places": [
@@ -359,8 +359,8 @@
    "incidents_with_response": 0,
    "responses": 0,
    "binding": 0,
-   "instruments": 2,
-   "total": 2
+   "instruments": 3,
+   "total": 3
   },
   "ES": {
    "name": "Spain",
@@ -4049,12 +4049,12 @@
    "legal_basis": "existing_law",
    "instrument_id": "",
    "summary": "Spain's Central Electoral Board dismissed a complaint about an AI-generated campaign video, finding electoral law does not prohibit AI propaganda and that the video's AI-content label met the AI Act transparency duty, while warning that AI use without adequate safeguards could breach the transparency principle.",
-   "source_title": "Spain's Electoral Board Upholds PP's AI Video and Rejects RTVE Complaint",
-   "source_url": "https://particle.news/story/spains-electoral-board-upholds-pps-ai-video-and-rejects-rtve-complaint",
+   "source_title": "Junta Electoral Central, Acuerdo 393/2026",
+   "source_url": "https://www.juntaelectoralcentral.es/cs/jec/doctrina/acuerdos?anyosesion=2026&idacuerdoinstruccion=156361&idsesion=1122&template=Doctrina/JEC_Detalle",
    "more_sources": "https://mundo-ia.es/article/la-conspiraci%C3%B3n-del",
-   "confidence": "medium",
-   "verified_on": "2026-11-30",
-   "notes": "JEC's own Acuerdo 393/2026 text was not retrieved — verify against the official JEC publication before import. The Board also opened a separate sanction file against the PP secretary-general for pre-campaign vote solicitation, not for the AI content itself."
+   "confidence": "high",
+   "verified_on": "2026-12-29",
+   "notes": "Official JEC text retrieved and promoted by Suhaimi review 29 Dec 2026. Decision is fact-specific to labelled AI satire/criticism on official profiles."
   },
   {
    "id": "ES-R-02",
@@ -4764,13 +4764,13 @@
    "issuer": "Ministry of Economic Affairs and Employment (Finland)",
    "summary": "Finland's first national AI strategy, adopted 23 October 2017 by the Ministry of Economic Affairs and Employment, setting eight key actions to make Finland a leader in applying AI — covering business, public services, skills and the legal environment — and launching the national AI programme continued in the 2019 final report and the AI 4.0 programme.",
    "source_title": "Ministry of Economic Affairs and Employment (Finland), 'Finland's Age of Artificial Intelligence'",
-   "source_url": "https://julkaisut.valtioneuvosto.fi/handle/10024/160391",
+   "source_url": "https://urn.fi/URN:ISBN:978-952-327-290-3",
    "more_sources": "",
    "confidence": "high",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-12-29",
    "next_milestone": "",
    "next_check": "",
-   "notes": "Direct fetch of the source URL returned 403 (bot-blocked) on 23 Nov 2026; the record was verified via AIPolicyTracker, which cites this official source (verified 26 Sep 2026)."
+   "notes": "Direct fetch of the source URL returned 403 (bot-blocked) on 23 Nov 2026; the record was verified via AIPolicyTracker, which cites this official source (verified 26 Sep 2026). Official publication record checked 29 Dec 2026; handle page returned 403 to crawler, URN used as stable link."
   },
   {
    "id": "EE-P-01",
@@ -6046,6 +6046,31 @@
    "next_milestone": "Innovation Agency action plan of specific measures",
    "next_check": "2027-03-31",
    "notes": "Promoted from the backlog after the ministry source was verified on 29 Dec 2026. The ministry says the guidelines were drawn up; a formal government adoption decision was not located, so the status records the ministry's own account."
+  },
+  {
+   "id": "SI-P-03",
+   "jurisdiction": "SI",
+   "date": "2026-05-21",
+   "date_precision": "day",
+   "effective_date": "2026-05-21",
+   "title": "Slovenia — National Council for Ethics in Artificial Intelligence",
+   "short_title": "National Council for Ethics in AI",
+   "instrument_type": "institution",
+   "layer": "Institution",
+   "binding": "no",
+   "status": "in_force",
+   "themes": "general-ai",
+   "names_risk": "yes",
+   "issuer": "Government of Slovenia",
+   "summary": "Members of the National Council for Ethics in Artificial Intelligence were appointed on 21 May 2026 under ZIUDHPUI for a five-year term.",
+   "source_title": "National Council for Ethics in AI appointment announcement, reproduced 2026",
+   "source_url": "https://knjiznicarske-novice.si/wp-content/uploads/2026/08/2026-6-29-nacionalni-svet-za-etiko-v-umetni-inteligenci.pdf",
+   "more_sources": "",
+   "confidence": "medium",
+   "verified_on": "2026-12-29",
+   "next_milestone": "",
+   "next_check": "2027-06-29",
+   "notes": "Promoted by Suhaimi review 29 Dec 2026. Exact gov.si URL still to capture; source is a reproduction of the official announcement."
   }
  ],
  "backlog": [
@@ -6053,12 +6078,6 @@
    "item": "National AI strategy for the remaining uncovered member state: Slovakia",
    "country": "all",
    "why": "No verified strategy row yet; add only against official sources in a later run.",
-   "priority": "low"
-  },
-  {
-   "item": "Finland AI strategy (2017): re-check the official publications URL",
-   "country": "FI",
-   "why": "The julkaisut.valtioneuvosto.fi URL returned 403 to the crawler on 23 Nov 2026 and again on 1 Dec 2026; the row was verified via AIPolicyTracker against that official source, but the direct link should be confirmed to resolve for readers.",
    "priority": "low"
   },
   {
@@ -6077,12 +6096,6 @@
    "item": "Poland KRiBSI — retrieve the direct gov.pl release for the 28 Oct 2026 first meeting.",
    "country": "PL",
    "why": "The 28 Oct 2026 first meeting is corroborated by the Cybersecurity Database transposition page (26 Nov 2026); the direct gov.pl release still has not been retrieved.",
-   "priority": "low"
-  },
-  {
-   "item": "Spain JEC Acuerdo 393/2026 text — retrieve the official JEC publication (row currently cites reporting).",
-   "country": "ES",
-   "why": "",
    "priority": "low"
   },
   {
@@ -6106,12 +6119,6 @@
   {
    "item": "Lithuania Act XV-105 (14 Jan 2025, Law on Technology and Innovation amendments) — Innovation Agency as notifying authority, statutory AI regulatory sandbox, in force 1 Apr 2025. Verify against e-tar.lt before adding as a historical instrument.",
    "country": "LT",
-   "why": "",
-   "priority": "low"
-  },
-  {
-   "item": "Slovenia National Council for Ethics in AI — members appointed May 2026 under ZIUDHPUI. Verify against gov.si before adding as an institution row.",
-   "country": "SI",
    "why": "",
    "priority": "low"
   },
@@ -7577,6 +7584,21 @@
    "tagging_confidence": "medium",
    "tagging_notes": "Promotion or strategy instrument rather than a loss-of-control control; coded not applicable for the pilot.",
    "tagged_by": "Muse pilot",
+   "tagged_on": "2026-12-29",
+   "reviewed_by": ""
+  },
+  {
+   "record_id": "SI-P-03",
+   "jurisdiction": "SI",
+   "loc_degree": "not_applicable",
+   "loc_basis": "inferred",
+   "dap_elements": "none",
+   "preparedness_functions": "coordinate",
+   "agent_relevance": "none",
+   "compute_relevance": "none",
+   "tagging_confidence": "medium",
+   "tagging_notes": "Ethics council institution rather than a loss-of-control control; coded not applicable for the pilot.",
+   "tagged_by": "Muse",
    "tagged_on": "2026-12-29",
    "reviewed_by": ""
   }
