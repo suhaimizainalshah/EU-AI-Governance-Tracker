@@ -1,8 +1,8 @@
 {
  "about": "Archived copies of this tracker's sources, in the Internet Archive's Wayback Machine. Updated by scripts/archive_sources.py.",
  "updated": "2026-12-30",
- "sources": 345,
- "archived": 269,
+ "sources": 346,
+ "archived": 270,
  "links": {
   "http://digital.gov.pt/pt/documentos/resolucao-do-conselho-de-ministros-2-2026": {
    "checked": "2026-12-16",
@@ -660,6 +660,12 @@
    "checked": "2026-11-26",
    "how": "already in the archive"
   },
+  "https://knjiznicarske-novice.si/wp-content/uploads/2026/08/2026-6-29-nacionalni-svet-za-etiko-v-umetni-inteligenci.pdf": {
+   "snapshot": "https://web.archive.org/web/20261230102021/https://knjiznicarske-novice.si/wp-content/uploads/2026/08/2026-6-29-nacionalni-svet-za-etiko-v-umetni-inteligenci.pdf",
+   "timestamp": "20261230102021",
+   "checked": "2026-12-30",
+   "how": "saved by this tracker"
+  },
   "https://knowledge4policy.ec.europa.eu/sites/default/files/sweden-ai-strategy-report.pdf": {
    "snapshot": "https://web.archive.org/web/20250805150642/https://knowledge4policy.ec.europa.eu/sites/default/files/sweden-ai-strategy-report.pdf",
    "timestamp": "20250805150642",
@@ -1002,6 +1008,11 @@
    "timestamp": "20261011103747",
    "checked": "2026-12-02",
    "how": "already in the archive"
+  },
+  "https://urn.fi/URN:ISBN:978-952-327-290-3": {
+   "checked": "2026-12-30",
+   "attempts": 1,
+   "error": "Save Page Now refused it (HTTP 200): {\"url\":\"https://urn.fi/URN:ISBN:978-952-327-290-3\",\"job_id\":null,\"message\":\"The same snapshot had been made 287 hours, 30 minutes ago. You can make new capture "
   },
   "https://valtioneuvosto.fi/en/-/1410877/government-proposes-establishing-ai-regulatory-sandbox": {
    "checked": "2026-12-24",
@@ -1585,6 +1596,11 @@
    "timestamp": "20261203184013",
    "checked": "2026-12-24",
    "how": "already in the archive"
+  },
+  "https://www.juntaelectoralcentral.es/cs/jec/doctrina/acuerdos?anyosesion=2026&idacuerdoinstruccion=156361&idsesion=1122&template=Doctrina/JEC_Detalle": {
+   "checked": "2026-12-30",
+   "attempts": 1,
+   "error": "The target server blocks access to https://www.juntaelectoralcentral.es/cs/jec/doctrina/acuerdos?anyosesion=2026&idacuerdoinstruccion=156361&idsesion=1122&template=Doctrina/JEC_Detalle. (HTTP status=4"
   },
   "https://www.ki-strategie-deutschland.de/": {
    "snapshot": "https://web.archive.org/web/20261124075550/https://www.ki-strategie-deutschland.de/",
