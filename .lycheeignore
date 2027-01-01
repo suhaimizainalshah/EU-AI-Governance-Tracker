@@ -212,3 +212,13 @@ https://eimin.lrv.lt/en/structure-and-contacts/news-1/lithuania-strengthens-its-
 https://knjiznicarske-novice\.si/
 https://urn\.fi/
 https://www\.juntaelectoralcentral\.es/
+
+# Hand-checked 2027-01-01. Official sources stay; checker limits only,
+# exact paths so other links on these hosts still check:
+# legislation.gov.uk Data (Use and Access) Act 2025 section 80 returned
+# 503 to lychee; section verified as the automated decision-making
+# provision in the official Act. Checker limit, not a dead link.
+https://www\.legislation\.gov\.uk/ukpga/2025/18/section/80
+# Slovak DPA AI competences page returned an HTTP/2 protocol error to
+# lychee; page hand-verified live 2027-01-01. Checker limit.
+https://dataprotection\.gov\.sk/sk/nove-kompetencie/umela-inteligencia/
