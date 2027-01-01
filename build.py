@@ -17,6 +17,7 @@ from collections import Counter, defaultdict
 from datetime import date, datetime, time
 from email.utils import format_datetime
 from html import escape as hesc
+from urllib.parse import quote as urlquote, urlsplit
 from xml.sax.saxutils import escape as xesc
 
 SITE_URL = "https://aibenar.dev/EU-AI-Governance-Tracker"
@@ -59,6 +60,18 @@ LAYERS = {"Voluntary AI guidance", "Institution", "Strategy or declaration",
           "Data protection", "Binding AI law", "law"}
 STATUSES = {"in_force", "adopted", "draft", "proposed", "superseded"}
 DATE_RE = re.compile(r"^\d{4}-\d{2}(-\d{2})?$")
+# Contributor-supplied IDs end up in HTML id attributes and tracker links, so
+# keep them to a plain slug. Anything else is rejected at build time rather
+# than escaped into a page where a quote could break out of an attribute.
+ID_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_-]*$")
+
+def safe_url(u):
+    """Return u only if it is a plain http(s) URL, else a dead link."""
+    u = (u or "").strip()
+    if not u or any(c in u for c in '"<>\\ \t\r\n') or any(ord(c) < 32 for c in u):
+        return "#"
+    parts = urlsplit(u)
+    return u if parts.scheme in ("http", "https") and parts.netloc else "#"
 
 errors = []
 
@@ -95,6 +108,7 @@ events = read("events.csv")
 seen = set()
 for r in incidents:
     check(r["id"] and r["id"] not in seen, f"incident duplicate/empty id: {r['id']}")
+    check(bool(ID_RE.match(r["id"] or "")), f"incident id must be letters, digits, hyphens or underscores: {r['id']}")
     seen.add(r["id"])
     check(r["country"] in PLACE_CODES, f"{r['id']}: unknown country {r['country']}")
     check(valid_date(r["date"], r["date_precision"]), f"{r['id']}: bad date {r['date']} ({r['date_precision']})")
@@ -115,6 +129,7 @@ inc_by_id = {r["id"]: r for r in incidents}
 seen = set()
 for r in responses:
     check(r["id"] and r["id"] not in seen, f"response duplicate/empty id: {r['id']}")
+    check(bool(ID_RE.match(r["id"] or "")), f"response id must be letters, digits, hyphens or underscores: {r['id']}")
     seen.add(r["id"])
     check(valid_date(r["date"], r["date_precision"]), f"{r['id']}: bad date {r['date']} ({r['date_precision']})")
     check(r["actor"], f"{r['id']}: missing actor")
@@ -137,6 +152,7 @@ for r in responses:
 seen = set()
 for r in instruments:
     check(r["id"] and r["id"] not in seen, f"instrument duplicate/empty id: {r['id']}")
+    check(bool(ID_RE.match(r["id"] or "")), f"instrument id must be letters, digits, hyphens or underscores: {r['id']}")
     seen.add(r["id"])
     check(r["jurisdiction"] in PLACE_CODES, f"{r['id']}: unknown jurisdiction {r['jurisdiction']}")
     check(valid_date(r["date"], r["date_precision"]), f"{r['id']}: bad date {r['date']} ({r['date_precision']})")
@@ -159,7 +175,7 @@ for r in backlog:
     check(r["country"] in PLACE_CODES or r["country"] == "all", f"backlog: unknown country {r['country']}")
     check(r["priority"] in ("high", "medium", "low"), f"backlog: bad priority {r['priority']}")
 for r in events:
-    check(r["id"], "event: empty id")
+    check(bool(ID_RE.match(r["id"] or "")), f"event id must be letters, digits, hyphens or underscores: {r['id']}")
     check(valid_date(r["onset"], r["onset_precision"]), f"event {r['id']}: bad onset")
 
 if errors:
@@ -338,7 +354,8 @@ for name, rows in (("incidents", incidents), ("responses", responses),
 # engine) can index the actual row text. Each article carries the row id
 # as its HTML id and links back to the row on the tracker.
 def row_anchor(row_id, tab):
-    return f"index.html#tab={tab}&row={row_id}"
+    tab = tab if tab in ("cases", "policies", "wider") else "cases"
+    return f"index.html#tab={tab}&row={urlquote(row_id or '', safe='-._~')}"
 
 place_name = dict(PLACES)
 articles = []
@@ -347,7 +364,7 @@ for i in incidents:
 <h2>{hesc(i['title'])}</h2>
 <p><strong>Case · {hesc(i['country'])} — {hesc(place_name.get(i['country'], i['country']))} · {hesc(i['date'])}</strong></p>
 <p>{hesc(i['summary'])}</p>
-<p>Source: <a href="{hesc(i['source_url'])}">{hesc(i['source_title'] or i['source_url'])}</a></p>
+<p>Source: <a href="{hesc(safe_url(i['source_url']))}">{hesc(i['source_title'] or i['source_url'])}</a></p>
 <p><a href="{row_anchor(i['id'], 'cases')}">Open this case in the tracker</a></p>
 </article>""")
 resp_by_id = {r["id"]: r for r in responses}
@@ -362,15 +379,15 @@ for r in responses:
 <h2>{hesc(r['actor'])} — {hesc(r['type'])}</h2>
 <p><strong>Official response · {hesc(r['date'])} · binding: {hesc(r['binding'])}</strong></p>
 <p>{hesc(r['summary'])}</p>
-<p>Source: <a href="{hesc(r['source_url'])}">{hesc(r['source_title'] or r['source_url'])}</a></p>
-<p><a href="{target}">{target_text}</a></p>
+<p>Source: <a href="{hesc(safe_url(r['source_url']))}">{hesc(r['source_title'] or r['source_url'])}</a></p>
+<p><a href="{hesc(target)}">{target_text}</a></p>
 </article>""")
 for p in instruments:
     articles.append(f"""<article id="{hesc(p['id'])}">
 <h2>{hesc(p['title'])}</h2>
 <p><strong>Policy · {hesc(p['jurisdiction'])} — {hesc(place_name.get(p['jurisdiction'], p['jurisdiction']))} · {hesc(p['date'])} · {hesc(p['status'].replace('_', ' '))}</strong></p>
 <p>{hesc(p['summary'])}</p>
-<p>Source: <a href="{hesc(p['source_url'])}">{hesc(p['source_title'] or p['source_url'])}</a></p>
+<p>Source: <a href="{hesc(safe_url(p['source_url']))}">{hesc(p['source_title'] or p['source_url'])}</a></p>
 <p><a href="{row_anchor(p['id'], 'policies')}">Open this policy in the tracker</a></p>
 </article>""")
 for r in wider:
@@ -378,7 +395,7 @@ for r in wider:
 <h2>{hesc(r['title'])}</h2>
 <p><strong>Wider Europe (outside the EU totals) · {hesc(W_PLACES[r['country']])} · {hesc(r['date'])}</strong></p>
 <p>{hesc(r['summary'])}</p>
-<p>Source: <a href="{hesc(r['source_url'])}">{hesc(r['source_title'])}</a></p>
+<p>Source: <a href="{hesc(safe_url(r['source_url']))}">{hesc(r['source_title'])}</a></p>
 <p><a href="{row_anchor(r['id'], 'wider')}">Open this record in the tracker</a></p>
 </article>""")
 rows_html = f"""<!doctype html>
