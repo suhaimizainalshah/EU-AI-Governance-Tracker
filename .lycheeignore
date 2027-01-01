@@ -222,3 +222,22 @@ https://www\.legislation\.gov\.uk/ukpga/2025/18/section/80
 # Slovak DPA AI competences page returned an HTTP/2 protocol error to
 # lychee; page hand-verified live 2027-01-01. Checker limit.
 https://dataprotection\.gov\.sk/sk/nove-kompetencie/umela-inteligencia/
+
+# Hand-checked 2027-01-01, PR #45 link-check run. Official sources stay;
+# checker or server limits only, exact paths so other links still check:
+# Kosovo Ministry of Economy Digital Agenda 2030 document returned
+# HostUnreachable to lychee. Agenda approval corroborated by Kosovo
+# Government and Ministry of Economy pages found by search 2027-01-01.
+https://me\.rks-gov\.net/wp-content/uploads/2023/07/Digital-Agenda-of-Kosovo-2030\.docx
+# Kosovo MDAP AI policy validation workshop page timed out for lychee and
+# direct fetch. Workshop and Minister Jagxhiu participation corroborated
+# by search 2027-01-01; other MDAP pages are indexed normally.
+https://mdap\.rks-gov\.net/en/news/minister-jagxhiu-participated-in-the-opening-of-the-workshop-on-validation-of-artificial-intelligence-policies/
+# legislation.gov.uk Crime and Policing Act 2026 section 99 returned 503
+# to lychee. Section verified by search as purported intimate image
+# generators provision in official Act. Checker limit, not a dead link.
+https://www\.legislation\.gov\.uk/ukpga/2026/20/section/99
+# legislation.gov.uk SI 2026/31 made data page returned 503 to lychee.
+# Instrument verified by search as Data (Use and Access) Act 2025
+# (Commencement No. 5) Regulations, made 15 January 2026.
+https://www\.legislation\.gov\.uk/uksi/2026/31/made/data\.html
